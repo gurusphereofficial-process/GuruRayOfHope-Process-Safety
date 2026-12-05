@@ -72,6 +72,51 @@ footer a{color:#e5b94f}
 .container{padding:38px 16px}
 .panel{padding:20px}
 }
+  
+/* Social Media Button Design */
+.social-connect a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 210px;
+    min-height: 64px;
+    padding: 14px 20px !important;
+    box-sizing: border-box;
+    background: #1261b5 !important;
+    color: #ffffff !important;
+    border: 2px solid #287bd1;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.social-connect a:hover {
+    background: #073b78 !important;
+    border-color: #e5b94f;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Touch Effect */
+.social-connect a:active {
+    background: #e5b94f !important;
+    color: #07182d !important;
+    transform: scale(0.94);
+    box-shadow: 0 0 18px rgba(229,185,79,0.8);
+}
+
+/* Mobile Alignment */
+@media (max-width: 600px) {
+    .social-connect a {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+  
 </style>
 </head>
 
