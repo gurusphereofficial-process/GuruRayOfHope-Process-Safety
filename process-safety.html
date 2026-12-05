@@ -4,297 +4,338 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Learn Process Safety Management, HAZOP, HIRA, MOC, LOPA and process hazard prevention for chemical industries.">
-<title>Process Safety | GuruRayOfHope Academy</title>
+<meta name="description" content="Comprehensive Process Safety Knowledge Hub covering PSM, HAZOP, HIRA, chemical hazards, fire and explosion prevention, SIS, mechanical integrity, emergency response and process safety engineering.">
+<title>Process Safety Knowledge Hub | GuruRayOfHope</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;color:#26364a;line-height:1.7}
+body{font-family:Arial,sans-serif;color:#26364a;line-height:1.7;background:#fff}
 a{text-decoration:none;color:inherit}
-header{background:#07182d;color:white;padding:18px 5%}
-.brand{font-size:21px;font-weight:bold}
-.brand span{display:block;color:#e5b94f;font-size:10px;letter-spacing:2px}
-nav{display:flex;flex-wrap:wrap;gap:19px;margin-top:15px}
-nav a{font-size:13px;color:white}
-nav a:hover{color:#e5b94f}
-.hero{background:linear-gradient(120deg,#07182d,#174267);color:white;padding:75px 7%}
+header{background:#07182d;color:#fff;padding:0 3%}
+.topbar{max-width:1250px;min-height:92px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand-link{display:flex;align-items:center;gap:12px;min-width:230px}
+.brand-link img{width:62px;height:62px;object-fit:contain}
+.brand-text{display:flex;flex-direction:column;gap:3px}
+.brand-text strong{font-size:23px}
+.brand-text span{color:#e5b94f;font-size:12px;font-weight:bold;letter-spacing:2px}
+.brand-text small{color:#dbe5ef;font-size:11px}
+#mainNav{display:flex;align-items:center;gap:16px}
+#mainNav a{color:white;font-size:13px;white-space:nowrap}
+#mainNav a:hover{color:#e5b94f}
+.menu-btn{display:none;background:transparent;border:1px solid #e5b94f;color:white;font-size:25px;padding:5px 12px;cursor:pointer}
+.hero{background:linear-gradient(120deg,#07182d,#174267);color:white;padding:70px 7%}
 .hero small{color:#e5b94f;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:clamp(35px,5vw,52px);margin:14px 0}
-.hero p{max-width:760px;color:#dbe5ef;font-size:17px}
-.container{max-width:1150px;margin:auto;padding:65px 22px}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{color:#102b49;font-size:30px}
-.heading p{color:#64748b;margin-top:8px}
-.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{border:1px solid #e1e8ef;border-radius:12px;padding:25px;background:white;transition:.2s}
-.card:hover{border-color:#d6a938;transform:translateY(-4px);box-shadow:0 10px 25px #10243b12}
-.icon{font-size:27px;margin-bottom:12px}
-.card h3{color:#102b49;font-size:18px;margin-bottom:9px}
-.card p{color:#64748b;font-size:14px;margin-bottom:13px}
-.card a{color:#9b741c;font-size:13px;font-weight:bold}
-.intro{background:#f3f6fa}
-.intro h2{color:#102b49;margin-bottom:15px;font-size:29px}
-.intro p{margin-bottom:14px}
-.cta{background:#102b49;color:white;text-align:center;padding:55px 20px}
-.cta h2{font-size:29px;margin-bottom:12px}
-.cta p{color:#d3dfeb;margin-bottom:20px}
-.btn{display:inline-block;background:#e5b94f;color:#10243b;padding:12px 23px;border-radius:6px;font-weight:bold}
-footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.2;margin:15px 0}
+.hero p{max-width:850px;color:#dbe5ef;font-size:18px}
+.wrap{max-width:1250px;margin:auto;padding:48px 22px}
+.intro{background:#f2f5f9}
+.intro h2,.section-title{color:#102b49;font-size:30px;margin-bottom:12px}
+.intro p{margin:10px 0}
+.search-panel{background:white;border:1px solid #dce4ed;border-radius:14px;padding:22px;margin-bottom:28px;box-shadow:0 8px 24px #10243b0b}
+.search-panel label{display:block;font-weight:bold;color:#102b49;margin-bottom:8px}
+.search-panel input{width:100%;padding:15px;border:1px solid #bac7d5;border-radius:8px;font-size:16px}
+.search-help{font-size:13px;color:#64748b;margin-top:8px}
+.directory{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.category{border:1px solid #dfe6ee;border-radius:12px;padding:22px;background:white;transition:.2s}
+.category:hover{border-color:#d6a938;transform:translateY(-3px);box-shadow:0 9px 22px #10243b12}
+.category .num{color:#a47b20;font-size:12px;font-weight:bold;letter-spacing:1px}
+.category h3{color:#102b49;font-size:18px;margin:7px 0}
+.category p{font-size:14px;color:#64748b}
+.category ul{padding-left:18px;margin-top:12px;color:#536579;font-size:12px}
+.category li{margin:3px 0}
+.category a{display:inline-block;margin-top:14px;color:#946d17;font-weight:bold;font-size:14px}
+.no-results{display:none;padding:22px;text-align:center;color:#64748b}
+.notice{background:#fff8e6;border-left:4px solid #d6a938;padding:18px;margin-top:28px;color:#4b5563}
+.cta{background:#102b49;color:white;text-align:center;padding:48px 20px}
+.cta h2{font-size:28px}
+.cta p{color:#dbe5ef;margin:8px 0 18px}
+.btn{display:inline-block;background:#e5b94f;color:#10243b;padding:11px 22px;border-radius:6px;font-weight:bold}
+footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px;font-size:14px}
 footer a{color:#e5b94f}
-@media(max-width:850px){.topics{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){
-.topics{grid-template-columns:1fr}
-nav{gap:12px}
-nav a{font-size:12px}
-.hero{padding:55px 22px}
+@media(max-width:1050px){.directory{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+.topbar{flex-wrap:wrap;padding:12px 0}
+.menu-btn{display:block}
+#mainNav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:12px 0}
+#mainNav.open{display:flex}
 }
-/* Standard GuruRayOfHope Header */
-header {
-  background: #07182d;
-  color: white;
-  padding: 0 3%;
-}
-
-.topbar {
-  max-width: 1250px;
-  min-height: 92px;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.brand-link {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
-  min-width: 230px;
-}
-
-.brand-link img {
-  width: 62px;
-  height: 62px;
-  object-fit: contain;
-  display: block;
-}
-
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.brand-text strong {
-  color: #ffffff;
-  font-size: 23px;
-  font-weight: bold;
-}
-
-.brand-text span {
-  color: #e5b94f;
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.brand-text small {
-  color: #dbe5ef;
-  font-size: 11px;
-}
-
-#mainNav {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-}
-
-#mainNav a {
-  color: white;
-  text-decoration: none;
-  font-size: 14px;
-  white-space: nowrap;
-}
-
-#mainNav a:hover {
-  color: #e5b94f;
-}
-
-.menu-btn {
-  display: none;
-  background: transparent;
-  border: 1px solid #e5b94f;
-  color: white;
-  font-size: 25px;
-  padding: 5px 12px;
-  cursor: pointer;
-}
-
-@media (max-width: 900px) {
-  .topbar {
-    flex-wrap: wrap;
-    padding: 12px 0;
-  }
-
-  .menu-btn {
-    display: block;
-  }
-
-  #mainNav {
-    display: none;
-    width: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 12px 0;
-  }
-
-  #mainNav.open {
-    display: flex;
-  }
+@media(max-width:600px){
+.directory{grid-template-columns:1fr}
+.hero{padding:48px 22px}
+.brand-text strong{font-size:18px}
+.brand-link img{width:54px;height:54px}
+.wrap{padding:38px 16px}
 }
 </style>
 </head>
 <body>
+
 <header>
-  <div class="topbar">
-
-    <a class="brand brand-link" href="index.html">
-      <img
-        src="logo.png"
-        alt="GuruRayOfHope Process Safety Academy Logo">
-
-      <div class="brand-text">
-        <strong>GURURAYOFHOPE</strong>
-        <span>PROCESS SAFETY ACADEMY</span>
-        <small>Learn • Stay Safe • Save Lives</small>
-      </div>
-    </a>
-
-    <button class="menu-btn" id="menuBtn"
-      aria-label="Open navigation"
-      aria-expanded="false">☰</button>
-
-    <nav id="mainNav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="process-safety.html">Process Safety</a>
-      <a href="industrial-safety.html">Industrial Safety</a>
-      <a href="production.html">Production</a>
-      <a href="learning.html">Learning</a>
-      <a href="quiz.html">Quiz</a>
-      <a href="resources.html">Resources</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-
-  </div>
+<div class="topbar">
+<a class="brand-link" href="index.html">
+<img src="logo.png" alt="GuruRayOfHope Process Safety Academy Logo">
+<div class="brand-text">
+<strong>GURURAYOFHOPE</strong>
+<span>PROCESS SAFETY ACADEMY</span>
+<small>Learn • Stay Safe • Save Lives</small>
+</div>
+</a>
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+<nav id="mainNav">
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="process-safety.html">Process Safety</a>
+<a href="industrial-safety.html">Industrial Safety</a>
+<a href="production.html">Production</a>
+<a href="learning.html">Learning</a>
+<a href="quiz.html">Quiz</a>
+<a href="resources.html">Resources</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
 </header>
 
 <section class="hero">
-<small>PROCESS SAFETY KNOWLEDGE HUB</small>
-<h1>Prevent Hazards. Protect People. Preserve Assets.</h1>
-<p>Explore essential process safety concepts, risk assessment methods and prevention systems designed to support safer chemical and pharmaceutical manufacturing operations.</p>
+<small>COMPREHENSIVE TECHNICAL LEARNING PORTAL</small>
+<h1>Process Safety Knowledge Hub</h1>
+<p>A structured technical learning library for preventing fires, explosions, toxic releases and other major process incidents. Explore fundamentals, risk assessment, engineering safeguards, safe operations, management systems and practical tools.</p>
 </section>
 
-<section class="container intro">
-<h2>What Is Process Safety?</h2>
-<p>Process Safety focuses on preventing major incidents involving hazardous chemicals, energy, equipment and industrial processes. It uses engineering controls, operating procedures, risk assessment and management systems to prevent fires, explosions and toxic releases.</p>
-<p>A strong process safety culture requires leadership commitment, competent people, reliable equipment, effective procedures and continuous improvement.</p>
+<section class="intro">
+<div class="wrap">
+<h2>About This Knowledge Hub</h2>
+<p>Process Safety is the application of management systems, engineering principles and operational discipline to prevent loss of containment and major incidents involving hazardous substances and energy.</p>
+<p>It covers the full lifecycle of a process, from design and commissioning through operation, maintenance, modification and decommissioning.</p>
+<p>This directory is organised into 17 learning categories. Each category opens a dedicated guide containing topic explanations, practical applications, key controls, checklists and further learning material.</p>
+</div>
 </section>
 
-<section class="container">
-<div class="heading">
-<h2>Explore Process Safety Topics</h2>
-<p>Build your knowledge through these important process safety subjects.</p>
+<main class="wrap">
+<div class="search-panel">
+<label for="topicSearch">Search Process Safety Topics</label>
+<input id="topicSearch" type="search" placeholder="Search HAZOP, MOC, SIL, PSV, LOTO, runaway reaction...">
+<div class="search-help">Search by category name or individual topic. Results update as you type.</div>
 </div>
 
-<div class="topics">
-<article class="card">
-<div class="icon">🛡️</div>
+<h2 class="section-title">Master Topic Directory</h2>
+<div class="directory" id="directory">
+
+<article class="category">
+<span class="num">CATEGORY 01</span>
+<h3>Process Safety Fundamentals</h3>
+<p>Core concepts, terminology, safety principles and major accident prevention.</p>
+<ul>
+<li>What Is Process Safety?</li><li>Process Safety vs Occupational Safety</li><li>Major Accident Hazards</li><li>Hazard, Risk and Loss of Containment</li><li>Fire, Explosion and Toxic Release</li><li>Process Safety Culture and Lifecycle</li><li>Swiss Cheese and Bow-Tie Models</li>
+</ul>
+<a href="process-safety-fundamentals.html">Open Detailed Guide →</a>
+</article>
+
+<article class="category">
+<span class="num">CATEGORY 02</span>
 <h3>Process Safety Management</h3>
-<p>Understand PSM principles, management systems and the prevention of major process incidents.</p>
-<a href="learning.html">Explore Learning →</a>
+<p>Management systems and recognised PSM frameworks.</p>
+<ul>
+<li>OSHA PSM: 14 Elements</li><li>Employee Participation</li><li>Process Safety Information</li><li>Process Hazard Analysis</li><li>Operating Procedures and Training</li><li>MOC, PSSR and Mechanical Integrity</li><li>CCPS RBPS: 4 Pillars and 20 Elements</li>
+</ul>
+<a href="process-safety-psm.html">Open Detailed Guide →</a>
 </article>
 
-<article class="card">
-<div class="icon">⚠️</div>
-<h3>HAZOP Study</h3>
-<p>Learn guide words, process deviations, causes, consequences and safeguards.</p>
-<a href="learning.html">Explore Learning →</a>
+<article class="category">
+<span class="num">CATEGORY 03</span>
+<h3>Hazard Identification and Risk Assessment</h3>
+<p>Methods to identify hazards, analyse scenarios and evaluate safeguards.</p>
+<ul>
+<li>HAZID and HAZOP</li><li>HIRA and What-If Analysis</li><li>FMEA and FMECA</li><li>Fault Tree and Event Tree Analysis</li><li>LOPA and SIL Assessment</li><li>QRA and Bow-Tie Analysis</li><li>ALARP, Risk Matrix and SIMOPS</li>
+</ul>
+<a href="process-safety-risk-assessment.html">Open Detailed Guide →</a>
 </article>
 
-<article class="card">
-<div class="icon">🔎</div>
-<h3>HIRA & Risk Assessment</h3>
-<p>Identify hazards, evaluate risks and understand practical risk control methods.</p>
-<a href="learning.html">Explore Learning →</a>
+<article class="category">
+<span class="num">CATEGORY 04</span>
+<h3>Chemical Hazards and Process Chemistry</h3>
+<p>Chemical properties, incompatibilities, reaction hazards and thermal stability.</p>
+<ul>
+<li>Chemical Properties and Reactivity</li><li>Safety Data Sheets</li><li>Chemical Compatibility</li><li>Exothermic and Runaway Reactions</li><li>Thermal Stability and Calorimetry</li><li>Polymerisation and Decomposition</li><li>Pyrophoric and Water-Reactive Materials</li>
+</ul>
+<a href="process-safety-chemical-hazards.html">Open Detailed Guide →</a>
 </article>
 
-<article class="card">
-<div class="icon">🔄</div>
-<h3>Management of Change</h3>
-<p>Understand how technical, operational and organizational changes should be reviewed and controlled.</p>
-<a href="learning.html">Explore Learning →</a>
+<article class="category">
+<span class="num">CATEGORY 05</span>
+<h3>Fire, Explosion and Toxic Release</h3>
+<p>Ignition, combustion, explosion effects, gas dispersion and consequence reduction.</p>
+<ul>
+<li>Fire Triangle and Fire Tetrahedron</li><li>Flash Point and Auto-Ignition</li><li>Flammable Limits</li><li>Jet Fire, Pool Fire and Flash Fire</li><li>BLEVE and Vapour Cloud Explosion</li><li>Dust Explosion and Detonation</li><li>Toxic Gas Dispersion and Overpressure</li>
+</ul>
+<a href="process-safety-fire-explosion.html">Open Detailed Guide →</a>
 </article>
 
-<article class="card">
-<div class="icon">📊</div>
-<h3>Layers of Protection</h3>
-<p>Learn the concept of independent protection layers and risk reduction in process operations.</p>
-<a href="learning.html">Explore Learning →</a>
+<article class="category">
+<span class="num">CATEGORY 06</span>
+<h3>Process Safety Engineering and Safe Design</h3>
+<p>Engineering safeguards and inherently safer design for process facilities.</p>
+<ul>
+<li>Inherently Safer Design</li><li>Plant Layout and Facility Siting</li><li>Reactor and Distillation Safety</li><li>Heat Exchanger and Centrifuge Safety</li><li>Pumps, Compressors and Piping</li><li>Storage Tanks and Pressure Vessels</li><li>Static Electricity, Earthing and Bonding</li>
+</ul>
+<a href="process-safety-engineering.html">Open Detailed Guide →</a>
 </article>
 
-<article class="card">
-<div class="icon">📋</div>
-<h3>Process Safety Information</h3>
-<p>Understand chemical hazards, process technology information and equipment design information.</p>
-<a href="learning.html">Explore Learning →</a>
+<article class="category">
+<span class="num">CATEGORY 07</span>
+<h3>Process Control and Instrumented Safety Systems</h3>
+<p>Process control, alarms, interlocks, SIS lifecycle and functional safety.</p>
+<ul>
+<li>DCS, PLC and BPCS</li><li>Alarm Management</li><li>Interlocks and Permissives</li><li>SIS, SIF and SIL</li><li>Emergency Shutdown Systems</li><li>Independent Protection Layers</li><li>Bypass Management and Proof Testing</li>
+</ul>
+<a href="process-safety-control-sis.html">Open Detailed Guide →</a>
 </article>
 
-<article class="card">
-<div class="icon">⚙️</div>
-<h3>Mechanical Integrity</h3>
-<p>Learn about equipment inspection, testing, maintenance and reliability in hazardous processes.</p>
-<a href="learning.html">Explore Learning →</a>
+<article class="category">
+<span class="num">CATEGORY 08</span>
+<h3>Pressure Relief and Protection Systems</h3>
+<p>Pressure and vacuum protection, relief devices, flare, vent and disposal systems.</p>
+<ul>
+<li>PRV and PSV</li><li>Rupture Disc and Vacuum Relief</li><li>Thermal and Fire Case Relief</li><li>Blocked Outlet and Runaway Reaction Cases</li><li>Relief Sizing Principles</li><li>Flare and Vent Systems</li><li>Scrubbers and Blowdown Systems</li>
+</ul>
+<a href="process-safety-relief-systems.html">Open Detailed Guide →</a>
 </article>
 
-<article class="card">
-<div class="icon">🚨</div>
-<h3>Emergency Preparedness</h3>
-<p>Understand emergency planning, response arrangements, drills and incident readiness.</p>
-<a href="learning.html">Explore Learning →</a>
+<article class="category">
+<span class="num">CATEGORY 09</span>
+<h3>Mechanical Integrity and Asset Reliability</h3>
+<p>Equipment fitness through inspection, testing, maintenance and reliability.</p>
+<ul>
+<li>Equipment Criticality</li><li>Inspection and Testing</li><li>Preventive and Predictive Maintenance</li><li>RBI and RCM</li><li>Corrosion and Thickness Monitoring</li><li>NDT and Pressure Vessel Inspection</li><li>Safety Critical Equipment Register</li>
+</ul>
+<a href="process-safety-mechanical-integrity.html">Open Detailed Guide →</a>
 </article>
 
-<article class="card">
-<div class="icon">📈</div>
-<h3>Process Safety Performance</h3>
-<p>Explore leading and lagging indicators, incident learning and continuous improvement.</p>
-<a href="learning.html">Explore Learning →</a>
+<article class="category">
+<span class="num">CATEGORY 10</span>
+<h3>Safe Operations and Work Control</h3>
+<p>Safe operating envelopes, procedures, permits, isolation and non-routine work.</p>
+<ul>
+<li>SOP and Operating Limits</li><li>Start-up and Shutdown</li><li>Abnormal Situation Management</li><li>Permit to Work</li><li>Confined Space and Work at Height</li><li>LOTO, Blinding and Gas Testing</li><li>Tanker Unloading and Shift Handover</li>
+</ul>
+<a href="process-safety-safe-operations.html">Open Detailed Guide →</a>
 </article>
+
+<article class="category">
+<span class="num">CATEGORY 11</span>
+<h3>Management Systems and Governance</h3>
+<p>Leadership, competence, change control, audits, metrics and improvement.</p>
+<ul>
+<li>Management of Change</li><li>Pre-Startup Safety Review</li><li>Document Control</li><li>Contractor Safety Management</li><li>Training and Competency</li><li>Process Safety Audits</li><li>Leading and Lagging Indicators</li>
+</ul>
+<a href="process-safety-governance.html">Open Detailed Guide →</a>
+</article>
+
+<article class="category">
+<span class="num">CATEGORY 12</span>
+<h3>Emergency Management and Disaster Preparedness</h3>
+<p>Prepare, respond, communicate, recover and learn from emergencies.</p>
+<ul>
+<li>Emergency Response Plan</li><li>On-Site and Off-Site Plans</li><li>Emergency Control Centre</li><li>Incident Command System</li><li>Gas Leak and Toxic Release Response</li><li>Chemical Spill and Evacuation</li><li>Mock Drills and Mutual Aid</li>
+</ul>
+<a href="process-safety-emergency.html">Open Detailed Guide →</a>
+</article>
+
+<article class="category">
+<span class="num">CATEGORY 13</span>
+<h3>Incident Investigation and Learning</h3>
+<p>Investigate events, identify systemic causes and prevent recurrence.</p>
+<ul>
+<li>Near Miss Reporting</li><li>Incident Classification</li><li>Root Cause Analysis</li><li>5 Why and Fishbone Analysis</li><li>Barrier Failure Analysis</li><li>CAPA Tracking</li><li>Lessons From Incidents</li>
+</ul>
+<a href="process-safety-incident-learning.html">Open Detailed Guide →</a>
+</article>
+
+<article class="category">
+<span class="num">CATEGORY 14</span>
+<h3>Process Safety Calculations and Technical Tools</h3>
+<p>Engineering calculations and screening methods for process hazard prevention.</p>
+<ul>
+<li>Material and Energy Balance</li><li>Heat Generation and Removal</li><li>Adiabatic Temperature Rise</li><li>Pressure Drop and Flow</li><li>Relief Load Estimation</li><li>Gas Dispersion and Fire Radiation</li><li>Dow Fire and Explosion Index</li>
+</ul>
+<a href="process-safety-calculations.html">Open Detailed Guide →</a>
+</article>
+
+<article class="category">
+<span class="num">CATEGORY 15</span>
+<h3>Standards, Laws and Codes</h3>
+<p>Purpose, scope and applicability of standards, regulations and codes.</p>
+<ul>
+<li>OSHA PSM and CCPS RBPS</li><li>IEC 61511 and IEC 61508</li><li>ISO 45001 and ISO 14001</li><li>API, NFPA and ASME</li><li>ISA and OISD</li><li>PESO Requirements</li><li>Indian Chemical Safety Regulations</li>
+</ul>
+<a href="process-safety-standards.html">Open Detailed Guide →</a>
+</article>
+
+<article class="category">
+<span class="num">CATEGORY 16</span>
+<h3>Industry-Specific Process Safety</h3>
+<p>Apply process safety principles to different manufacturing environments.</p>
+<ul>
+<li>Pharmaceutical Manufacturing</li><li>Agrochemical Manufacturing</li><li>Petrochemical and Refinery</li><li>Chlor-Alkali and Bulk Drug</li><li>Solvent Handling</li><li>Hydrogen, Ammonia and Fertilizer</li><li>Batch and Continuous Processes</li>
+</ul>
+<a href="process-safety-industry.html">Open Detailed Guide →</a>
+</article>
+
+<article class="category">
+<span class="num">CATEGORY 17</span>
+<h3>Practical Learning and Knowledge Resources</h3>
+<p>Templates, checklists, case studies, quizzes and practical learning material.</p>
+<ul>
+<li>Process Safety Glossary</li><li>Technical Interview Questions</li><li>Plant Safety Checklists</li><li>HAZOP and HIRA Worksheets</li><li>PSSR and MOC Formats</li><li>Calculators and Study Notes</li><li>Quizzes, Videos and Incident Lessons</li>
+</ul>
+<a href="process-safety-learning-resources.html">Open Detailed Guide →</a>
+</article>
+
 </div>
-</section>
+
+<div class="no-results" id="noResults">No matching topic found. Try another keyword.</div>
+
+<div class="notice">
+<strong>Technical Safety Notice:</strong> This learning resource supports education and awareness. It does not replace approved site procedures, engineering design, competent risk assessment, legal requirements or manufacturer instructions. All safety-critical decisions must be verified by qualified professionals against current applicable standards.
+</div>
+</main>
 
 <section class="cta">
-<h2>Make Process Safety a Daily Priority</h2>
-<p>Learn the principles. Understand the hazards. Strengthen prevention.</p>
+<h2>Build Your Process Safety Competence</h2>
+<p>Study the concepts, understand the hazards and strengthen prevention.</p>
 <a class="btn" href="quiz.html">Test Your Knowledge</a>
 </section>
 
 <footer>
 <p><strong>GURURAYOFHOPE PROCESS SAFETY ACADEMY</strong></p>
 <p>Learn • Stay Safe • Save Lives</p>
-<p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a></p>
+<p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="resources.html">Resources</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a></p>
 <p>© 2026 GuruRayOfHope. All rights reserved.</p>
 </footer>
-<script>
-const menuBtn = document.getElementById("menuBtn");
-const mainNav = document.getElementById("mainNav");
 
-if (menuBtn && mainNav) {
-  menuBtn.addEventListener("click", function () {
-    const isOpen = mainNav.classList.toggle("open");
-    menuBtn.setAttribute("aria-expanded", isOpen);
-    menuBtn.textContent = isOpen ? "×" : "☰";
-  });
+<script>
+const search=document.getElementById('topicSearch');
+const cards=[...document.querySelectorAll('.category')];
+const empty=document.getElementById('noResults');
+
+search.addEventListener('input',()=>{
+const q=search.value.trim().toLowerCase();
+let shown=0;
+cards.forEach(card=>{
+const match=card.innerText.toLowerCase().includes(q);
+card.style.display=match?'':'none';
+if(match)shown++;
+});
+empty.style.display=shown?'none':'block';
+});
+
+const menuBtn=document.getElementById('menuBtn');
+const mainNav=document.getElementById('mainNav');
+
+if(menuBtn&&mainNav){
+menuBtn.addEventListener('click',()=>{
+const open=mainNav.classList.toggle('open');
+menuBtn.setAttribute('aria-expanded',open);
+menuBtn.textContent=open?'×':'☰';
+});
 }
 </script>
 </body>
