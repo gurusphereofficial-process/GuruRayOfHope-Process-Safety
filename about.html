@@ -293,6 +293,15 @@ display:flex;
 flex-direction:column;
 justify-content:center;
 }
+.profile-side .founder-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--gold);
+    display: block;
+    margin: 0 auto 20px;
+}
 
 .profile-side .initial{
 width:74px;
@@ -622,7 +631,9 @@ aria-expanded="false">☰</button>
 <div class="profile">
 
 <div class="profile-side">
-<div class="initial">VP</div>
+<img src="founder.png"
+alt="Vinod Patil, Founder of GuruRayOfHope Process Safety Academy"
+class="founder-photo">
 <h3>Vinod Patil</h3>
 <p>Founder, GuruRayOfHope Process Safety Academy</p>
 <small>CHEMICAL & PHARMACEUTICAL MANUFACTURING</small>
