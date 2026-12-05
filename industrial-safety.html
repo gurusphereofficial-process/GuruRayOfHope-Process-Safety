@@ -112,6 +112,36 @@ nav a{font-size:12px}
     align-items: flex-start;
   }
 }
+  
+/* Desktop and Mobile Menu Correction */
+
+.menu-btn {
+  display: none !important;
+}
+
+#mainNav {
+  display: flex !important;
+  flex-direction: row;
+  align-items: center;
+  gap: 22px;
+}
+
+@media (max-width: 900px) {
+  .menu-btn {
+    display: block !important;
+  }
+
+  #mainNav {
+    display: none !important;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  #mainNav.open {
+    display: flex !important;
+  }
+}
 </style>
 </head>
 <body>
