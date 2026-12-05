@@ -49,13 +49,44 @@ header{
   gap:12px;
   min-width:230px;
 }
-.brand-mark{
-  width:46px;height:46px;
-  border:2px solid var(--gold);
-  border-radius:50%;
-  display:grid;place-items:center;
-  color:var(--gold);
-  font-size:22px;font-weight:bold;
+
+.brand-link{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  text-decoration:none;
+  min-width:280px;
+}
+
+.brand-link img{
+  width:85px;
+  height:85px;
+  object-fit:contain;
+  display:block;
+}
+
+.brand-text{
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+}
+
+.brand-text strong{
+  color:#ffffff;
+  font-size:23px;
+  font-weight:bold;
+}
+
+.brand-text span{
+  color:#e5b94f;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+
+.brand-text small{
+  color:#dbe5ef;
+  font-size:11px;
 }
 .brand-name{
   font-size:19px;
@@ -273,17 +304,22 @@ footer a:hover{color:var(--gold)}
 
 <body>
 
+
 <header>
   <div class="topbar">
-    <a class="brand" href="index.html">
-      <div class="brand-mark">G</div>
-      <div>
-        <div class="brand-name">GURURAYOFHOPE</div>
-        <div class="brand-sub">PROCESS SAFETY ACADEMY</div>
+    <a class="brand brand-link" href="index.html">
+      <img
+        src="/GuruRayOfHope-Process-Safety/logo.png"
+        alt="GuruRayOfHope Process Safety Academy Logo">
+      <div class="brand-text">
+        <strong>GURURAYOFHOPE</strong>
+        <span>PROCESS SAFETY ACADEMY</span>
+        <small>Learn • Stay Safe • Save Lives</small>
       </div>
     </a>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Open navigation" aria-expanded="false">☰</button>
 
     <nav id="mainNav">
       <a href="index.html">Home</a>
@@ -298,6 +334,7 @@ footer a:hover{color:var(--gold)}
     </nav>
   </div>
 </header>
+
 
 <main>
 <section class="hero">
