@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/sitemap.xml
