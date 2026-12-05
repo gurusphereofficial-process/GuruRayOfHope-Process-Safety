@@ -1,46 +1,97 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Contact GuruRayOfHope Process Safety Academy for educational resources, learning support and collaboration.">
+<meta name="description" content="Contact GuruRayOfHope Process Safety Academy for learning enquiries, feedback and educational collaboration.">
 <title>Contact Us | GuruRayOfHope Process Safety Academy</title>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;color:#26364a;line-height:1.7}
-header{background:#07182d;color:white;padding:18px 5%}
-.brand{font-size:21px;font-weight:bold}
-.brand span{display:block;color:#e5b94f;font-size:10px;letter-spacing:2px}
-nav{display:flex;flex-wrap:wrap;gap:17px;margin-top:15px}
-nav a{color:white;text-decoration:none;font-size:13px}
-nav a:hover{color:#e5b94f}
+body{font-family:Arial,sans-serif;color:#26364a;line-height:1.7;background:#f4f7fb}
+a{text-decoration:none}
+
+header{background:#07182d;color:white;padding:0 3%}
+.topbar{max-width:1250px;min-height:100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand-link{display:flex;align-items:center;gap:12px;min-width:230px;color:white}
+.brand-link img{width:76px;height:76px;object-fit:contain}
+.brand-text strong{display:block;font-size:21px}
+.brand-text span{display:block;color:#e5b94f;font-size:12px;font-weight:bold;letter-spacing:2px}
+.brand-text small{display:block;color:#dbe5ef;font-size:11px;margin-top:5px}
+
+#mainNav{display:flex;align-items:center;gap:20px}
+#mainNav a{color:white;font-size:14px;white-space:nowrap}
+#mainNav a:hover{color:#e5b94f}
+.menu-btn{display:none;background:#102b49;color:white;border:1px solid #52677f;border-radius:6px;padding:8px 12px;font-size:23px;cursor:pointer}
+
 .hero{background:linear-gradient(120deg,#07182d,#174267);color:white;padding:65px 7%}
-.hero h1{font-size:42px;margin-bottom:12px}
-.hero p{max-width:700px;color:#dbe5ef}
-.container{max-width:1050px;margin:auto;padding:55px 22px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
-h2{color:#102b49;margin-bottom:15px}
-.info p{margin-bottom:15px;color:#596b7e}
-.panel{background:#f5f8fb;padding:28px;border-radius:12px}
-.panel h3{color:#102b49;margin-bottom:12px}
-.panel p{font-size:14px;color:#596b7e}
-.note{margin-top:25px;background:#fff7df;padding:18px;border-left:4px solid #d6a938;border-radius:5px;font-size:14px}
-footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px}
-footer a{color:#e5b94f;text-decoration:none}
-@media(max-width:650px){
-.grid{grid-template-columns:1fr}
-.hero h1{font-size:34px}
-nav{gap:11px}
-nav a{font-size:12px}
+.hero small{color:#e5b94f;font-weight:bold;letter-spacing:3px}
+.hero h1{font-size:clamp(34px,5vw,48px);margin:14px 0}
+.hero p{max-width:760px;color:#dbe5ef;font-size:17px}
+
+.container{max-width:1100px;margin:auto;padding:55px 22px}
+.heading{text-align:center;margin-bottom:32px}
+.heading h2{font-size:29px;color:#102b49}
+.heading p{color:#64748b;margin-top:8px}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:25px}
+.panel{background:white;border:1px solid #e1e8ef;border-radius:12px;padding:28px}
+.panel h2{color:#102b49;margin-bottom:16px}
+.contact-item{padding:16px 0;border-bottom:1px solid #e8edf3}
+.contact-item:last-child{border:0}
+.contact-item strong{display:block;color:#102b49}
+.contact-item span{color:#64748b;font-size:14px}
+
+form label{display:block;font-weight:bold;color:#102b49;margin:13px 0 5px}
+form input,form select,form textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:7px;font-size:15px;font-family:Arial}
+form textarea{min-height:130px;resize:vertical}
+form button{margin-top:18px;background:#e5b94f;color:#10243b;border:0;padding:13px 24px;border-radius:7px;font-weight:bold;font-size:15px;cursor:pointer}
+form button:hover{background:#d6a938}
+.form-note{font-size:13px;color:#64748b;margin-top:12px}
+
+.info{background:#102b49;color:white;text-align:center;padding:35px 20px;border-radius:12px;margin-top:30px}
+.info h2{margin-bottom:10px}
+.info p{color:#dbe5ef}
+
+footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px;margin-top:30px}
+footer a{color:#e5b94f}
+
+@media(max-width:950px){
+.topbar{flex-wrap:wrap;padding:12px 0}
+.menu-btn{display:block}
+#mainNav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:12px 0;gap:14px}
+#mainNav.open{display:flex}
+.contact-grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+.brand-link img{width:60px;height:60px}
+.brand-text strong{font-size:17px}
+.brand-text span{font-size:10px;letter-spacing:1px}
+.hero{padding:48px 22px}
+.container{padding:38px 16px}
+.panel{padding:20px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="brand">GURURAYOFHOPE
-<span>PROCESS SAFETY ACADEMY</span></div>
-<nav>
+<div class="topbar">
+
+<a class="brand-link" href="index.html">
+<img src="logo.png" alt="GuruRayOfHope Process Safety Academy Logo">
+<div class="brand-text">
+<strong>GURURAYOFHOPE</strong>
+<span>PROCESS SAFETY ACADEMY</span>
+<small>Learn • Stay Safe • Save Lives</small>
+</div>
+</a>
+
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+<nav id="mainNav">
 <a href="index.html">Home</a>
 <a href="about.html">About Us</a>
 <a href="process-safety.html">Process Safety</a>
@@ -51,50 +102,113 @@ nav a{font-size:12px}
 <a href="resources.html">Resources</a>
 <a href="contact.html">Contact</a>
 </nav>
+
+</div>
 </header>
 
 <section class="hero">
+<small>WE WOULD LOVE TO HEAR FROM YOU</small>
 <h1>Contact Us</h1>
-<p>Have a question, suggestion or educational collaboration idea? We would be happy to hear from you.</p>
+<p>Have a question, suggestion or learning enquiry? Connect with GuruRayOfHope Process Safety Academy.</p>
 </section>
 
 <main class="container">
-<div class="grid">
 
-<section class="info">
-<h2>Get in Touch</h2>
-<p>GuruRayOfHope Process Safety Academy is dedicated to sharing practical educational knowledge about process safety, industrial safety and manufacturing excellence.</p>
-<p>You can contact us for:</p>
-<ul>
-<li>Educational content suggestions</li>
-<li>Process safety learning resources</li>
-<li>Website feedback and corrections</li>
-<li>Knowledge-sharing collaborations</li>
-<li>Training and learning enquiries</li>
-</ul>
+<div class="heading">
+<h2>Get In Touch</h2>
+<p>We welcome your feedback, suggestions and educational collaboration enquiries.</p>
+</div>
+
+<div class="contact-grid">
+
+<section class="panel">
+<h2>Contact Information</h2>
+
+<div class="contact-item">
+<strong>🏢 Academy</strong>
+<span>GuruRayOfHope Process Safety Academy</span>
+</div>
+
+<div class="contact-item">
+<strong>📚 Learning Support</strong>
+<span>For educational topics, learning resources and knowledge-related enquiries.</span>
+</div>
+
+<div class="contact-item">
+<strong>💡 Feedback & Suggestions</strong>
+<span>Share your ideas to help us improve our educational platform.</span>
+</div>
+
+<div class="contact-item">
+<strong>🤝 Collaboration</strong>
+<span>For educational partnerships and content collaboration enquiries.</span>
+</div>
+
 </section>
 
 <section class="panel">
-<h3>Contact Information</h3>
-<p><strong>Platform:</strong> GuruRayOfHope Process Safety Academy</p>
-<p><strong>Website:</strong> GuruRayOfHope</p>
-<p><strong>Purpose:</strong> Education, awareness and professional learning</p>
-<p><strong>Email:</strong> Email address will be published here after it is configured.</p>
+<h2>Send Us a Message</h2>
+
+<form id="contactForm">
+
+<label for="name">Full Name</label>
+<input type="text" id="name" placeholder="Enter your name" required>
+
+<label for="email">Email Address</label>
+<input type="email" id="email" placeholder="Enter your email" required>
+
+<label for="subject">Enquiry Type</label>
+<select id="subject" required>
+<option value="">Select enquiry type</option>
+<option>Learning Enquiry</option>
+<option>Feedback or Suggestion</option>
+<option>Educational Collaboration</option>
+<option>General Enquiry</option>
+</select>
+
+<label for="message">Your Message</label>
+<textarea id="message" placeholder="Write your message here..." required></textarea>
+
+<button type="submit">Prepare Message</button>
+
+<p class="form-note">This form is currently a demonstration. Messages are not transmitted or stored. An official email or form service must be connected before accepting enquiries.</p>
+
+</form>
 </section>
 
 </div>
 
-<div class="note">
-<strong>Note:</strong> We are preparing our official contact channel. Please check this page again for updated contact information.
-</div>
+<section class="info">
+<h2>Learn • Stay Safe • Save Lives</h2>
+<p>Building safety awareness and professional knowledge for safer industries.</p>
+</section>
+
 </main>
 
 <footer>
-<p><strong>GURURAYOFHOPE PROCESS SAFETY ACADEMY</strong></p>
+<p><strong>GuruRayOfHope Process Safety Academy</strong></p>
 <p>Learn • Stay Safe • Save Lives</p>
-<p><a href="index.html">Home</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms & Conditions</a></p>
-<p>© 2026 GuruRayOfHope. All rights reserved.</p>
+<p>Practical Knowledge for Safer Industries</p>
+<p style="margin-top:12px">© 2026 GuruRayOfHope. All Rights Reserved.</p>
 </footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mainNav = document.getElementById("mainNav");
+
+if(menuBtn && mainNav){
+menuBtn.addEventListener("click",function(){
+mainNav.classList.toggle("open");
+const isOpen = mainNav.classList.contains("open");
+menuBtn.setAttribute("aria-expanded",isOpen);
+});
+}
+
+document.getElementById("contactForm").addEventListener("submit",function(event){
+event.preventDefault();
+alert("Thank you. The contact form is currently a demonstration and is not connected to a message service.");
+});
+</script>
 
 </body>
 </html>
