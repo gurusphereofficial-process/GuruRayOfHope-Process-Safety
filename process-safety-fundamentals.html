@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Process Safety Fundamentals | GuruRayOfHope Process Safety Academy</title>
+
+<meta name="description" content="Learn Process Safety Fundamentals, major accident hazards, loss of containment, layers of protection, process safety culture and practical chemical plant examples.">
+
+<style>
+:root {
+    --navy: #0b1d33;
+    --navy-light: #142d4b;
+    --gold: #e5b94f;
+    --light: #f4f7fb;
+    --text: #243247;
+    --white: #ffffff;
+    --muted: #64748b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 15px 5%;
+    border-bottom: 3px solid var(--gold);
+}
+
+.header-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.brand-name {
+    color: var(--gold);
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand-subtitle {
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand-tagline {
+    color: #d5deea;
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: white;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.hero {
+    background: linear-gradient(120deg, #0b1d33, #183c60);
+    color: white;
+    padding: 65px 6%;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 950px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.hero p {
+    color: #e0e8f1;
+    font-size: 17px;
+    max-width: 780px;
+    margin: auto;
+}
+
+.hero-links {
+    margin-top: 25px;
+}
+
+.hero-links a {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 17px;
+    border-radius: 5px;
+    background: var(--gold);
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.content-layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.sidebar {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 15px;
+}
+
+.sidebar h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.sidebar a {
+    display: block;
+    color: #34465c;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 7px 0;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.sidebar a:hover {
+    color: #a77a12;
+}
+
+main {
+    min-width: 0;
+}
+
+.section {
+    background: white;
+    padding: 28px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.05);
+    scroll-margin-top: 20px;
+}
+
+.section h2 {
+    color: var(--navy);
+    font-size: 24px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gold);
+}
+
+.section h3 {
+    color: #173d60;
+    margin: 20px 0 8px;
+    font-size: 18px;
+}
+
+.section p {
+    margin: 10px 0;
+}
+
+.section ul,
+.section ol {
+    padding-left: 23px;
+    margin: 10px 0;
+}
+
+.section li {
+    margin: 7px 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.info-card {
+    background: #f1f5fa;
+    border-left: 4px solid var(--gold);
+    padding: 17px;
+    border-radius: 6px;
+}
+
+.info-card h3 {
+    margin-top: 0;
+}
+
+.highlight {
+    background: #fff8e5;
+    border-left: 4px solid var(--gold);
+    padding: 16px;
+    margin: 18px 0;
+    border-radius: 5px;
+}
+
+.example {
+    background: #edf5fb;
+    border-left: 4px solid #3976a8;
+    padding: 17px;
+    margin: 18px 0;
+    border-radius: 5px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin: 15px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+th, td {
+    border: 1px solid #dce3ec;
+    padding: 11px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background: var(--navy);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f5f7fa;
+}
+
+.tag {
+    display: inline-block;
+    background: #e8eef6;
+    color: #173d60;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 4px 3px;
+}
+
+.quiz-question {
+    padding: 15px;
+    background: #f4f7fb;
+    border-radius: 7px;
+    margin: 13px 0;
+}
+
+.quiz-question label {
+    display: block;
+    margin: 7px 0;
+    cursor: pointer;
+}
+
+.quiz-button {
+    background: var(--navy);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 11px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#quiz-result {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer {
+    background: var(--navy);
+    color: #dce5ef;
+    text-align: center;
+    padding: 28px 15px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+footer a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--gold);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media(max-width: 850px) {
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+    }
+
+    .sidebar-links {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0 15px;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 95px;
+        left: 0;
+        right: 0;
+        background: var(--navy);
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        z-index: 100;
+        border-top: 1px solid var(--gold);
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .header-inner {
+        position: relative;
+    }
+}
+
+@media(max-width: 550px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    .brand img {
+        width: 52px;
+        height: 52px;
+    }
+
+    .brand-name {
+        font-size: 16px;
+    }
+
+    .brand-subtitle {
+        font-size: 10px;
+    }
+
+    .brand-tagline {
+        font-size: 9px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-inner">
+        <div class="brand">
+            <img src="logo.png" alt="GuruRayOfHope Process Safety Academy Logo">
+            <div>
+                <div class="brand-name">GURURAYOFHOPE</div>
+                <div class="brand-subtitle">PROCESS SAFETY ACADEMY</div>
+                <div class="brand-tagline">Learn • Stay Safe • Save Lives</div>
+            </div>
+        </div>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="process-safety.html">Process Safety</a>
+            <a href="industrial-safety.html">Industrial Safety</a>
+            <a href="production.html">Production</a>
+            <a href="learning.html">Learning</a>
+            <a href="resources.html">Resources</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">Process Safety Knowledge Hub | Category 01</div>
+        <h1>Process Safety Fundamentals</h1>
+        <p>
+            Build a strong foundation in process safety. Understand major accident hazards,
+            loss of containment, risk, protection layers and the principles that help prevent
+            catastrophic events in process industries.
+        </p>
+        <div class="hero-links">
+            <a href="#introduction">Start Learning</a>
+            <a href="#knowledge-check">Take Knowledge Test</a>
+        </div>
+    </div>
+</section>
+
+<div class="container">
+<div class="content-layout">
+
+<aside class="sidebar">
+    <h3>In This Guide</h3>
+    <div class="sidebar-links">
+        <a href="#introduction">1. Introduction</a>
+        <a href="#definition">2. Definition</a>
+        <a href="#occupational">3. Process vs Occupational Safety</a>
+        <a href="#major-hazards">4. Major Accident Hazards</a>
+        <a href="#loc">5. Loss of Containment</a>
+        <a href="#principles">6. Core Principles</a>
+        <a href="#hazard-risk">7. Hazard and Risk</a>
+        <a href="#consequences">8. Consequences</a>
+        <a href="#layers">9. Layers of Protection</a>
+        <a href="#culture">10. Safety Culture</a>
+        <a href="#indicators">11. Safety Indicators</a>
+        <a href="#lifecycle">12. Safety Lifecycle</a>
+        <a href="#examples">13. Plant Examples</a>
+        <a href="#failures">14. Common Failures</a>
+        <a href="#checklist">15. Checklist</a>
+        <a href="#interview">16. Interview Questions</a>
+        <a href="#knowledge-check">17. Knowledge Test</a>
+    </div>
+    <a class="back-link" href="process-safety.html">← Back to Process Safety Hub</a>
+</aside>
+
+<main>
+
+<section class="section" id="introduction">
+<h2>1. Introduction to Process Safety</h2>
+
+<p>
+Process safety is a disciplined approach to preventing major accidents involving
+hazardous chemicals, energy and process operations. It focuses on preventing fires,
+explosions, toxic releases, uncontrolled reactions and other events that can seriously
+harm people, assets, the environment and surrounding communities.
+</p>
+
+<p>
+Chemical and petrochemical plants handle materials under different conditions of
+temperature, pressure, concentration and flow. A failure in process equipment,
+instrumentation, operating practices or management systems can lead to a major
+incident.
+</p>
+
+<div class="highlight">
+<strong>Fundamental message:</strong> Process safety is not only about preventing
+individual injuries. It is about controlling hazardous processes and preventing
+major accidents.
+</div>
+
+<h3>Why is Process Safety Important?</h3>
+<ul>
+<li>Prevents catastrophic fires, explosions and toxic releases.</li>
+<li>Protects employees, contractors and nearby communities.</li>
+<li>Maintains the integrity and reliability of plant equipment.</li>
+<li>Prevents environmental damage and business interruption.</li>
+<li>Supports regulatory compliance and responsible operations.</li>
+<li>Improves operational discipline and long-term plant performance.</li>
+</ul>
+</section>
+
+<section class="section" id="definition">
+<h2>2. What is Process Safety?</h2>
+
+<p>
+Process safety is the application of engineering, operational and management
+principles to identify, understand and control hazards associated with process
+industries throughout the lifecycle of a facility.
+</p>
+
+<h3>Key Elements of Process Safety</h3>
+<div class="grid">
+    <div class="info-card">
+        <h3>Hazard Identification</h3>
+        <p>Recognising hazardous chemicals, reactions, process conditions and equipment failure scenarios.</p>
+    </div>
+    <div class="info-card">
+        <h3>Risk Assessment</h3>
+        <p>Understanding the likelihood and consequences of hazardous events.</p>
+    </div>
+    <div class="info-card">
+        <h3>Risk Control</h3>
+        <p>Applying engineering safeguards, procedures and protective systems.</p>
+    </div>
+    <div class="info-card">
+        <h3>Performance Monitoring</h3>
+        <p>Checking whether safeguards and management systems remain effective.</p>
+    </div>
+</div>
+
+<h3>Examples of Process Safety Hazards</h3>
+<ul>
+<li>Uncontrolled exothermic chemical reactions.</li>
+<li>Overpressure in reactors, vessels and pipelines.</li>
+<li>Flammable vapour cloud formation and ignition.</li>
+<li>Toxic gas or liquid release.</li>
+<li>Loss of cooling, agitation or critical utilities.</li>
+<li>Failure of pressure relief or safety instrumented systems.</li>
+</ul>
+</section>
+
+<section class="section" id="occupational">
+<h2>3. Process Safety vs Occupational Safety</h2>
+
+<p>
+Both disciplines are essential, but they focus on different types of harm.
+Occupational safety generally focuses on preventing workplace injuries and
+health exposures. Process safety focuses on preventing loss of control over
+hazardous processes that may cause major accidents.
+</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Basis</th><th>Process Safety</th><th>Occupational Safety</th></tr>
+<tr><td>Main focus</td><td>Major process-related accidents</td><td>Workplace injuries and exposures</td></tr>
+<tr><td>Typical events</td><td>Explosion, fire, toxic release</td><td>Slip, trip, fall, hand injury</td></tr>
+<tr><td>Key controls</td><td>Engineering safeguards, process controls, relief systems</td><td>PPE, guarding, safe work practices</td></tr>
+<tr><td>Examples</td><td>Reactor runaway, vessel rupture</td><td>Fall from height, manual handling injury</td></tr>
+<tr><td>Measurement</td><td>Loss of containment and process safety events</td><td>Injury and occupational health data</td></tr>
+</table>
+</div>
+
+<div class="highlight">
+A plant may have a good personal injury record and still have serious process
+safety weaknesses. Both safety disciplines must be managed together.
+</div>
+</section>
+
+<section class="section" id="major-hazards">
+<h2>4. Major Accident Hazards</h2>
+
+<p>
+A major accident hazard is a hazard with the potential to cause a serious event
+affecting people, the environment, assets or the surrounding community.
+</p>
+
+<h3>Common Major Accident Scenarios</h3>
+<div class="grid">
+    <div class="info-card">
+        <h3>Fire</h3>
+        <p>Ignition of flammable liquids, gases or vapours following a release.</p>
+    </div>
+    <div class="info-card">
+        <h3>Explosion</h3>
+        <p>Rapid energy release that creates damaging pressure waves and heat.</p>
+    </div>
+    <div class="info-card">
+        <h3>Toxic Release</h3>
+        <p>Uncontrolled release of toxic substances that can expose people and communities.</p>
+    </div>
+    <div class="info-card">
+        <h3>Runaway Reaction</h3>
+        <p>Uncontrolled reaction acceleration due to heat generation exceeding heat removal.</p>
+    </div>
+    <div class="info-card">
+        <h3>Overpressure</h3>
+        <p>Pressure exceeding the design limits of process equipment.</p>
+    </div>
+    <div class="info-card">
+        <h3>Environmental Release</h3>
+        <p>Uncontrolled discharge of hazardous material into soil, water or air.</p>
+    </div>
+</div>
+
+<h3>Typical Contributing Factors</h3>
+<ul>
+<li>Inadequate process design or incorrect operating limits.</li>
+<li>Equipment degradation, corrosion or mechanical failure.</li>
+<li>Failure of cooling, utilities or critical instrumentation.</li>
+<li>Incorrect material charging or operating sequence.</li>
+<li>Inadequate process hazard analysis.</li>
+<li>Weak management of change and operating discipline.</li>
+</ul>
+</section>
+
+<section class="section" id="loc">
+<h2>5. Loss of Containment (LOC)</h2>
+
+<p>
+Loss of Containment occurs when a hazardous substance escapes from its intended
+primary containment system, such as a reactor, storage tank, pipeline, pump,
+compressor or process vessel.
+</p>
+
+<h3>Examples</h3>
+<ul>
+<li>Leakage from a pump mechanical seal.</li>
+<li>Flange gasket failure in a chemical transfer line.</li>
+<li>Rupture or leakage of a corroded pipeline.</li>
+<li>Tank overflow during material transfer.</li>
+<li>Release through a failed valve or instrument connection.</li>
+</ul>
+
+<h3>Potential Causes</h3>
+<ul>
+<li>Corrosion, erosion and material degradation.</li>
+<li>Excessive pressure or temperature.</li>
+<li>Vibration, fatigue and mechanical damage.</li>
+<li>Incorrect installation or maintenance.</li>
+<li>Improper operation or wrong line-up.</li>
+<li>Seal, gasket and connection failure.</li>
+</ul>
+
+<div class="example">
+<strong>Practical example:</strong> A pump transfers a flammable solvent from a
+storage tank to a reactor. If the mechanical seal fails, solvent may leak into
+the surrounding area. If the vapour reaches an ignition source, a fire may occur.
+The prevention strategy includes suitable equipment selection, mechanical integrity,
+leak detection, safe operating practices and effective emergency arrangements.
+</div>
+
+<div class="highlight">
+Loss of containment is an important process safety warning. Even a small leak
+may indicate a weakness in equipment integrity or process control.
+</div>
+</section>
+
+<section class="section" id="principles">
+<h2>6. Core Principles of Process Safety</h2>
+
+<h3>1. Understand the Process</h3>
+<p>Know the chemistry, process conditions, operating limits, hazards and equipment design.</p>
+
+<h3>2. Identify Hazards Before Operation</h3>
+<p>Use structured hazard identification and risk assessment methods before starting or changing a process.</p>
+
+<h3>3. Maintain Safe Operating Limits</h3>
+<p>Define and monitor critical limits for temperature, pressure, flow, level, concentration and other process variables.</p>
+
+<h3>4. Use Independent Protection Layers</h3>
+<p>Provide suitable prevention and mitigation safeguards for credible hazardous scenarios.</p>
+
+<h3>5. Maintain Equipment Integrity</h3>
+<p>Inspect, test and maintain equipment according to risk, design requirements and approved maintenance programmes.</p>
+
+<h3>6. Follow Approved Procedures</h3>
+<p>Use current operating, maintenance, isolation, start-up and shutdown procedures.</p>
+
+<h3>7. Manage Changes Systematically</h3>
+<p>Evaluate safety implications before changing equipment, materials, process conditions, procedures or software.</p>
+
+<h3>8. Learn from Events</h3>
+<p>Investigate incidents and near misses, identify underlying causes and implement effective corrective actions.</p>
+</section>
+
+<section class="section" id="hazard-risk">
+<h2>7. Understanding Hazard, Risk and Consequence</h2>
+
+<h3>Hazard</h3>
+<p>A property or condition with the potential to cause harm.</p>
+
+<h3>Risk</h3>
+<p>A combination of the likelihood of an unwanted event and the severity of its consequences.</p>
+
+<h3>Consequence</h3>
+<p>The outcome of an event, such as injury, fire, explosion, toxic exposure or environmental damage.</p>
+
+<div class="example">
+<strong>Example:</strong> A flammable solvent is a hazard because it can ignite.
+A leak near an ignition source creates a hazardous scenario. The risk depends
+on factors such as the likelihood of release and ignition, the quantity released,
+and the potential severity of the outcome.
+</div>
+
+<h3>Risk Assessment Concept</h3>
+<p><strong>Risk = Likelihood × Consequence</strong></p>
+<p>
+This is a simplified conceptual expression. Actual risk assessment methods may
+use qualitative categories, quantitative models or more detailed criteria defined
+by the organisation.
+</p>
+
+<h3>Risk Assessment Methods</h3>
+<ul>
+<li>HAZID: Hazard Identification.</li>
+<li>HAZOP: Hazard and Operability Study.</li>
+<li>What-If Analysis.</li>
+<li>FMEA: Failure Modes and Effects Analysis.</li>
+<li>LOPA: Layers of Protection Analysis.</li>
+<li>QRA: Quantitative Risk Assessment.</li>
+<li>Bow-Tie Analysis.</li>
+</ul>
+</section>
+
+<section class="section" id="consequences">
+<h2>8. Understanding Process Safety Consequences</h2>
+
+<p>
+A process safety event can produce one or more consequences. The severity depends
+on the substance, quantity, release conditions, location, exposure and effectivene
