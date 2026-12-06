@@ -3,490 +3,88 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="GuruRayOfHope Process Safety Academy provides practical learning resources for process safety, industrial safety and manufacturing excellence.">
-<meta name="theme-color" content="#07182d">
-<title>Process Safety Academy | HAZOP, PSM & Industrial Safety</title>
+<meta name="description" content="GuruRayOfHope Process Safety Academy provides practical learning resources for process safety, industrial safety, production excellence and quality management.">
+<meta name="keywords" content="process safety, industrial safety, production, quality management, HAZOP, PSM, ISO 9001, GMP, CAPA">
+<meta name="author" content="GuruRayOfHope Process Safety Academy">
 <meta name="robots" content="index, follow">
-
+<meta name="theme-color" content="#07182d">
+<title>GuruRayOfHope | Process Safety Academy</title>
 <link rel="canonical" href="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/">
-
 <meta property="og:type" content="website">
 <meta property="og:title" content="GuruRayOfHope | Process Safety Academy">
-<meta property="og:description" content="Learn Process Safety, Industrial Safety, HAZOP, PSM, Permit to Work, Chemical Safety and Manufacturing Excellence.">
+<meta property="og:description" content="Learn Process Safety, Industrial Safety, Production Excellence and Quality Management.">
 <meta property="og:url" content="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/">
 <meta property="og:image" content="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/logo.png">
-
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="GuruRayOfHope | Process Safety Academy">
-<meta name="twitter:description" content="Practical learning resources for Process Safety, Industrial Safety and Manufacturing Excellence.">
 <style>
-:root {
-  --navy:#07182d;
-  --navy2:#102b49;
-  --gold:#e5b94f;
-  --white:#ffffff;
-  --light:#f3f6fa;
-  --text:#243449;
-  --muted:#64748b;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{
-  font-family:Arial,Helvetica,sans-serif;
-  color:var(--text);
-  line-height:1.6;
-  background:#fff;
-}
-a{text-decoration:none;color:inherit}
-header{
-  background:var(--navy);
-  color:white;
-  position:sticky;
-  top:0;
-  z-index:1000;
-  box-shadow:0 4px 18px #0002;
-}
-.topbar{
-  max-width:1250px;
-  margin:auto;
-  min-height:82px;
-  padding:12px 22px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:24px;
-}
-.brand{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  min-width:230px;
-}
-
-.brand-link{
-  display:flex;
-  align-items:center;
-  gap:15px;
-  text-decoration:none;
-  min-width:280px;
-}
-
-.brand-link img{
-  width:85px;
-  height:85px;
-  object-fit:contain;
-  display:block;
-}
-
-.brand-text{
-  display:flex;
-  flex-direction:column;
-  gap:3px;
-}
-
-.brand-text strong{
-  color:#ffffff;
-  font-size:23px;
-  font-weight:bold;
-}
-
-.brand-text span{
-  color:#e5b94f;
-  font-size:12px;
-  font-weight:bold;
-  letter-spacing:2px;
-}
-
-.brand-text small{
-  color:#dbe5ef;
-  font-size:11px;
-}
-.brand-name{
-  font-size:19px;
-  font-weight:800;
-  letter-spacing:.5px;
-}
-.brand-sub{
-  color:var(--gold);
-  font-size:10px;
-  letter-spacing:2px;
-}
-nav{
-  display:flex;
-  align-items:center;
-  justify-content:flex-end;
-  gap:19px;
-}
-nav a{
-  color:#e7edf5;
-  font-size:13px;
-  font-weight:600;
-  white-space:nowrap;
-  transition:.2s;
-}
-nav a:hover{color:var(--gold)}
-.menu-btn{
-  display:none;
-  background:none;
-  color:white;
-  border:1px solid #52657a;
-  border-radius:7px;
-  padding:8px 12px;
-  font-size:23px;
-}
-.hero{
-  background:
-  radial-gradient(circle at 80% 20%,#244c70 0,transparent 35%),
-  linear-gradient(120deg,#07182d,#102f50);
-  color:white;
-  padding:100px 22px 95px;
-}
-.hero-inner{
-  max-width:1180px;
-  margin:auto;
-  display:grid;
-  grid-template-columns:1.35fr .65fr;
-  align-items:center;
-  gap:50px;
-}
-.eyebrow{
-  color:var(--gold);
-  text-transform:uppercase;
-  font-size:12px;
-  letter-spacing:3px;
-  font-weight:bold;
-  margin-bottom:20px;
-}
-.hero h1{
-  font-size:clamp(35px,5vw,60px);
-  line-height:1.12;
-  margin-bottom:22px;
-  max-width:760px;
-}
-.hero h1 span{color:var(--gold)}
-.hero p{
-  color:#d2dce8;
-  font-size:17px;
-  max-width:650px;
-  margin-bottom:30px;
-}
-.actions{display:flex;gap:14px;flex-wrap:wrap}
-.btn{
-  display:inline-block;
-  padding:13px 23px;
-  border-radius:6px;
-  font-weight:bold;
-  font-size:14px;
-}
-.btn-gold{background:var(--gold);color:#10243b}
-.btn-outline{border:1px solid #9aadc2;color:white}
-.hero-panel{
-  border:1px solid #55708b;
-  background:#ffffff0b;
-  border-radius:15px;
-  padding:30px;
-}
-.hero-panel h3{color:var(--gold);margin-bottom:18px}
-.hero-panel li{
-  list-style:none;
-  padding:10px 0;
-  border-bottom:1px solid #ffffff20;
-  color:#e2eaf3;
-}
-.hero-panel li:last-child{border:0}
-.section{
-  padding:78px 22px;
-}
-.section.alt{background:var(--light)}
-.container{max-width:1180px;margin:auto}
-.section-head{
-  text-align:center;
-  max-width:720px;
-  margin:0 auto 42px;
-}
-.section-head .eyebrow{margin-bottom:10px}
-.section-head h2{
-  font-size:34px;
-  color:var(--navy);
-  margin-bottom:12px;
-}
-.section-head p{color:var(--muted)}
-.cards{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:22px;
-}
-.card{
-  padding:27px;
-  border:1px solid #e1e7ef;
-  border-radius:12px;
-  background:white;
-  transition:.25s;
-}
-.card:hover{
-  transform:translateY(-5px);
-  box-shadow:0 12px 30px #10243b12;
-  border-color:var(--gold);
-}
-.card-icon{
-  width:48px;height:48px;
-  display:grid;place-items:center;
-  border-radius:10px;
-  background:#fff5d9;
-  font-size:23px;
-  margin-bottom:18px;
-}
-.card h3{color:var(--navy);margin-bottom:9px;font-size:19px}
-.card p{color:var(--muted);font-size:14px;margin-bottom:17px}
-.card a{color:#9b741c;font-weight:bold;font-size:13px}
-.cta{
-  background:var(--navy2);
-  color:white;
-  text-align:center;
-  padding:65px 22px;
-}
-.cta h2{font-size:32px;margin-bottom:12px}
-.cta p{color:#d4deea;margin-bottom:24px}
-footer{
-  background:#061222;
-  color:#d3dce7;
-  padding:45px 22px 20px;
-}
-.footer-inner{
-  max-width:1180px;
-  margin:auto;
-  display:grid;
-  grid-template-columns:2fr 1fr 1fr;
-  gap:35px;
-}
-footer h3,footer h4{color:var(--gold);margin-bottom:14px}
-footer p,footer a{font-size:13px;color:#bdc9d7}
-footer a{display:block;margin:7px 0}
-footer a:hover{color:var(--gold)}
-.copyright{
-  max-width:1180px;
-  margin:30px auto 0;
-  padding-top:18px;
-  border-top:1px solid #ffffff20;
-  text-align:center;
-  font-size:12px;
-  color:#94a3b8;
-}
-@media(max-width:1050px){
-  nav{gap:11px}
-  nav a{font-size:12px}
-  .brand{min-width:200px}
-  .brand-name{font-size:16px}
-}
-@media(max-width:850px){
-  .topbar{min-height:72px}
-  .menu-btn{display:block}
-  nav{
-    display:none;
-    position:absolute;
-    top:72px;left:0;right:0;
-    background:var(--navy);
-    padding:15px 22px 22px;
-    flex-direction:column;
-    align-items:stretch;
-    gap:0;
-    border-top:1px solid #ffffff20;
-  }
-  nav.open{display:flex}
-  nav a{padding:12px 5px;border-bottom:1px solid #ffffff18;font-size:14px}
-  .hero-inner{grid-template-columns:1fr}
-  .hero{padding:70px 22px}
-  .hero-panel{max-width:600px}
-  .cards{grid-template-columns:repeat(2,1fr)}
-  .footer-inner{grid-template-columns:1fr 1fr}
-}
-@media(max-width:560px){
-  .brand-name{font-size:14px}
-  .brand-sub{font-size:8px}
-  .brand-mark{width:40px;height:40px}
-  .hero h1{font-size:38px}
-  .hero p{font-size:15px}
-  .cards{grid-template-columns:1fr}
-  .section{padding:58px 18px}
-  .section-head h2{font-size:28px}
-  .footer-inner{grid-template-columns:1fr}
-  .cta h2{font-size:27px}
-}
+:root{--navy:#07182d;--navy2:#102b49;--gold:#e5b94f;--light:#f3f6fa;--text:#243449;--muted:#64748b}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.6;background:#fff}a{text-decoration:none;color:inherit}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:1000;box-shadow:0 4px 18px #0002}
+.topbar{max-width:1250px;margin:auto;min-height:82px;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:14px;min-width:260px}.brand img{width:72px;height:72px;object-fit:contain}.brand-text strong{display:block;color:white;font-size:21px}.brand-text span{display:block;color:var(--gold);font-size:11px;font-weight:bold;letter-spacing:2px}.brand-text small{color:#dbe5ef;font-size:10px}
+nav{display:flex;align-items:center;justify-content:flex-end;gap:15px;flex-wrap:wrap}nav a{color:#e7edf5;font-size:12px;font-weight:bold;white-space:nowrap}nav a:hover{color:var(--gold)}
+.menu-btn{display:none;background:none;color:white;border:1px solid #52657a;border-radius:7px;padding:7px 12px;font-size:22px}
+.hero{background:radial-gradient(circle at 80% 20%,#244c70 0,transparent 35%),linear-gradient(120deg,#07182d,#102f50);color:white;padding:82px 22px}
+.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:45px}
+.eyebrow{color:var(--gold);text-transform:uppercase;font-size:12px;letter-spacing:3px;font-weight:bold;margin-bottom:16px}
+.hero h1{font-size:clamp(35px,5vw,58px);line-height:1.12;margin-bottom:20px;max-width:760px}.hero h1 span{color:var(--gold)}
+.hero p{color:#d2dce8;font-size:16px;max-width:660px;margin-bottom:25px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 20px;border-radius:6px;font-weight:bold;font-size:13px}.btn-gold{background:var(--gold);color:#10243b}.btn-outline{border:1px solid #9aadc2;color:white}
+.hero-panel{border:1px solid #55708b;background:#ffffff0b;border-radius:15px;padding:26px}.hero-panel h3{color:var(--gold);margin-bottom:14px}.hero-panel li{list-style:none;padding:9px 0;border-bottom:1px solid #ffffff20;color:#e2eaf3;font-size:14px}.hero-panel li:last-child{border:0}
+.section{padding:70px 22px}.section.alt{background:var(--light)}.container{max-width:1180px;margin:auto}
+.section-head{text-align:center;max-width:760px;margin:0 auto 36px}.section-head h2{font-size:32px;color:var(--navy);margin-bottom:10px}.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{padding:24px;border:1px solid #e1e7ef;border-radius:12px;background:white;transition:.22s;display:flex;flex-direction:column;min-height:255px}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px #10243b12;border-color:var(--gold)}
+.card-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:10px;background:#fff5d9;font-size:22px;margin-bottom:15px}
+.card h3{color:var(--navy);margin-bottom:8px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin-bottom:16px;flex:1}
+.card a{color:#8b6818;font-weight:bold;font-size:13px;align-self:flex-start}.card a:hover{text-decoration:underline}
+.cta{background:var(--navy2);color:white;text-align:center;padding:55px 22px}.cta h2{font-size:30px;margin-bottom:10px}.cta p{color:#d4deea;margin-bottom:20px}
+footer{background:#061222;color:#d3dce7;padding:35px 22px 18px}.footer-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h3,footer h4{color:var(--gold);margin-bottom:12px}footer p,footer a{font-size:13px;color:#bdc9d7}footer a{display:block;margin:6px 0}footer a:hover{color:var(--gold)}
+.copyright{max-width:1180px;margin:24px auto 0;padding-top:16px;border-top:1px solid #ffffff20;text-align:center;font-size:12px;color:#94a3b8}
+@media(max-width:1050px){nav{gap:10px}nav a{font-size:11px}}
+@media(max-width:850px){.topbar{min-height:72px}.menu-btn{display:block}nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy);padding:12px 22px 20px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid #ffffff20}nav.open{display:flex}nav a{padding:11px 4px;border-bottom:1px solid #ffffff18;font-size:14px}.hero-inner{grid-template-columns:1fr}.hero{padding:62px 22px}.hero-panel{max-width:620px}.cards{grid-template-columns:repeat(2,1fr)}.footer-inner{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.brand img{width:58px;height:58px}.brand-text strong{font-size:17px}.brand-text span{font-size:9px}.hero h1{font-size:37px}.hero p{font-size:15px}.cards{grid-template-columns:1fr}.section{padding:52px 17px}.section-head h2{font-size:27px}.footer-inner{grid-template-columns:1fr}.cta h2{font-size:26px}}
 </style>
 </head>
-
 <body>
-
-
-<header>
-  <div class="topbar">
-    <a class="brand brand-link" href="index.html">
-      <img
-        src="/GuruRayOfHope-Process-Safety/logo.png"
-        alt="GuruRayOfHope Process Safety Academy Logo">
-      <div class="brand-text">
-        <strong>GURURAYOFHOPE</strong>
-        <span>PROCESS SAFETY ACADEMY</span>
-        <small>Learn • Stay Safe • Save Lives</small>
-      </div>
-    </a>
-
-    <button class="menu-btn" id="menuBtn"
-      aria-label="Open navigation" aria-expanded="false">☰</button>
-
-    <nav id="mainNav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="process-safety.html">Process Safety</a>
-      <a href="industrial-safety.html">Industrial Safety</a>
-      <a href="production.html">Production</a>
-      <a href="learning.html">Learning</a>
-      <a href="quiz.html">Quiz</a>
-      <a href="resources.html">Resources</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
-
-
+<header><div class="topbar">
+<a class="brand" href="index.html"><img src="/GuruRayOfHope-Process-Safety/logo.png" alt="GuruRayOfHope Process Safety Academy Logo"><div class="brand-text"><strong>GURURAYOFHOPE</strong><span>PROCESS SAFETY ACADEMY</span><small>Learn • Stay Safe • Save Lives</small></div></a>
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+<nav id="mainNav">
+<a href="index.html">Home</a><a href="about.html">About Us</a><a href="process-safety.html">Process Safety</a><a href="industrial-safety.html">Industrial Safety</a><a href="production.html">Production</a><a href="quality-management.html">Quality Management</a><a href="learning.html">Learning</a><a href="quiz.html">Quiz</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a>
+</nav></div></header>
 <main>
-<section class="hero">
-  <div class="hero-inner">
-    <div>
-      <div class="eyebrow">Learn • Stay Safe • Save Lives</div>
-      <h1>Building Safer Industries Through <span>Knowledge</span></h1>
-      <p>
-        Explore practical learning resources in Process Safety,
-        Industrial Safety, Chemical Manufacturing and Operational Excellence.
-        Learn skills that help create safer and more productive workplaces.
-      </p>
-      <div class="actions">
-        <a class="btn btn-gold" href="process-safety.html">Explore Process Safety</a>
-        <a class="btn btn-outline" href="learning.html">Start Learning</a>
-      </div>
-    </div>
-
-    <div class="hero-panel">
-      <h3>Explore Our Academy</h3>
-      <ul>
-        <li>✓ Process Safety Management</li>
-        <li>✓ HAZOP, HIRA and Risk Assessment</li>
-        <li>✓ PTW, LOTO and Industrial Safety</li>
-        <li>✓ Production and Lean Excellence</li>
-        <li>✓ Quizzes and Interview Preparation</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">Knowledge Hub</div>
-      <h2>Explore Our Learning Categories</h2>
-      <p>Practical knowledge and structured learning for chemical industry professionals, engineers and students.</p>
-    </div>
-
-    <div class="cards">
-      <article class="card">
-        <div class="card-icon">⚙️</div>
-        <h3>Process Safety</h3>
-        <p>Learn PSM, HAZOP, HIRA, MOC, risk assessment and process hazard prevention.</p>
-        <a href="process-safety.html">Explore Process Safety →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">🦺</div>
-        <h3>Industrial Safety</h3>
-        <p>Understand workplace safety, PTW, LOTO, emergency response and safe work practices.</p>
-        <a href="industrial-safety.html">Explore Safety →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">🏭</div>
-        <h3>Production Excellence</h3>
-        <p>Explore process optimization, production systems, troubleshooting and operational performance.</p>
-        <a href="production.html">Explore Production →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">📘</div>
-        <h3>Learning Center</h3>
-        <p>Build knowledge through structured lessons, practical guides and technical learning resources.</p>
-        <a href="learning.html">Visit Learning Center →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">🧠</div>
-        <h3>Quiz & Assessment</h3>
-        <p>Test your understanding with knowledge checks and industry-focused quizzes.</p>
-        <a href="quiz.html">Take a Quiz →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">📂</div>
-        <h3>Resources</h3>
-        <p>Access useful safety checklists, templates, guides and professional learning materials.</p>
-        <a href="resources.html">Explore Resources →</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="cta">
-  <div class="container">
-    <div class="eyebrow">Knowledge. Prevention. Excellence.</div>
-    <h2>Make Safety a Way of Working</h2>
-    <p>Learn practical concepts. Strengthen safety culture. Improve industrial performance.</p>
-    <a class="btn btn-gold" href="about.html">Discover Our Academy</a>
-  </div>
-</section>
+<section class="hero"><div class="hero-inner"><div>
+<div class="eyebrow">Learn • Stay Safe • Save Lives</div>
+<h1>Building Safer Industries Through <span>Knowledge</span></h1>
+<p>Explore practical learning resources in Process Safety, Industrial Safety, Chemical Manufacturing, Production Excellence and Quality Management. Learn skills that help create safer and more productive workplaces.</p>
+<div class="actions"><a class="btn btn-gold" href="process-safety.html">Explore Process Safety</a><a class="btn btn-outline" href="learning.html">Start Learning</a></div>
+</div><div class="hero-panel"><h3>Explore Our Academy</h3><ul>
+<li>✓ Process Safety Management</li><li>✓ HAZOP, HIRA and Risk Assessment</li><li>✓ PTW, LOTO and Industrial Safety</li><li>✓ Production and Lean Excellence</li><li>✓ Quality Management, ISO 9001 and GMP</li><li>✓ Quizzes and Interview Preparation</li>
+</ul></div></div></section>
+<section class="section"><div class="container"><div class="section-head"><div class="eyebrow">Knowledge Hub</div><h2>Explore Our Learning Categories</h2><p>Practical knowledge and structured learning for chemical industry professionals, engineers and students.</p></div>
+<div class="cards">
+<article class="card"><div class="card-icon">⚙️</div><h3>Process Safety</h3><p>Learn PSM, HAZOP, HIRA, MOC, risk assessment and process hazard prevention.</p><a href="process-safety.html">Explore Process Safety →</a></article>
+<article class="card"><div class="card-icon">🦺</div><h3>Industrial Safety</h3><p>Understand workplace safety, PTW, LOTO, emergency response and safe work practices.</p><a href="industrial-safety.html">Explore Safety →</a></article>
+<article class="card"><div class="card-icon">🏭</div><h3>Production Excellence</h3><p>Explore process optimization, production systems, troubleshooting and operational performance.</p><a href="production.html">Explore Production →</a></article>
+<article class="card"><div class="card-icon">✅</div><h3>Quality Management</h3><p>Explore ISO 9001, GMP, documentation, CAPA, audits, quality control and supplier quality.</p><a href="quality-management.html">Explore Quality Management →</a></article>
+<article class="card"><div class="card-icon">📘</div><h3>Learning Center</h3><p>Build knowledge through structured lessons, practical guides and technical learning resources.</p><a href="learning.html">Visit Learning Center →</a></article>
+<article class="card"><div class="card-icon">🧠</div><h3>Quiz & Assessment</h3><p>Test your understanding with knowledge checks and industry-focused quizzes.</p><a href="quiz.html">Take a Quiz →</a></article>
+<article class="card"><div class="card-icon">📂</div><h3>Resources</h3><p>Access useful safety checklists, templates, guides and professional learning materials.</p><a href="resources.html">Explore Resources →</a></article>
+</div></div></section>
+<section class="cta"><div class="container"><div class="eyebrow">Knowledge. Prevention. Excellence.</div><h2>Make Safety a Way of Working</h2><p>Learn practical concepts. Strengthen safety culture. Improve industrial performance.</p><a class="btn btn-gold" href="about.html">Discover Our Academy</a></div></section>
 </main>
-
-<footer>
-  <div class="footer-inner">
-    <div>
-      <h3>GURURAYOFHOPE</h3>
-      <p>Process Safety Academy dedicated to practical industrial safety, process safety knowledge and manufacturing excellence.</p>
-      <p style="margin-top:12px;color:#e5b94f">Learn • Stay Safe • Save Lives.</p>
-    </div>
-    <div>
-      <h4>Academy</h4>
-      <a href="about.html">About Us</a>
-      <a href="process-safety.html">Process Safety</a>
-      <a href="industrial-safety.html">Industrial Safety</a>
-      <a href="production.html">Production</a>
-    </div>
-    <div>
-      <h4>Information</h4>
-      <a href="resources.html">Resources</a>
-      <a href="contact.html">Contact Us</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms & Conditions</a>
-    </div>
-  </div>
-  <div class="copyright">
-    © 2026 GuruRayOfHope Process Safety Academy. All rights reserved.
-  </div>
-</footer>
-
+<footer><div class="footer-inner"><div><h3>GURURAYOFHOPE</h3><p>Process Safety Academy dedicated to practical industrial safety, process safety knowledge and manufacturing excellence.</p><p style="margin-top:12px;color:#e5b94f">Learn • Stay Safe • Save Lives.</p></div>
+<div><h4>Academy</h4><a href="about.html">About Us</a><a href="process-safety.html">Process Safety</a><a href="industrial-safety.html">Industrial Safety</a><a href="production.html">Production</a><a href="quality-management.html">Quality Management</a></div>
+<div><h4>Information</h4><a href="resources.html">Resources</a><a href="contact.html">Contact Us</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms & Conditions</a></div></div>
+<div class="copyright">© 2026 GuruRayOfHope Process Safety Academy. All rights reserved.</div></footer>
 <script>
-const menuBtn = document.getElementById("menuBtn");
-const mainNav = document.getElementById("mainNav");
-
-menuBtn.addEventListener("click", function(){
-  const isOpen = mainNav.classList.toggle("open");
-  menuBtn.setAttribute("aria-expanded", isOpen);
-  menuBtn.textContent = isOpen ? "✕" : "☰";
-});
-
-mainNav.querySelectorAll("a").forEach(function(link){
-  link.addEventListener("click", function(){
-    mainNav.classList.remove("open");
-    menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.textContent = "☰";
-  });
-});
+const menuBtn=document.getElementById("menuBtn");
+const mainNav=document.getElementById("mainNav");
+menuBtn.addEventListener("click",function(){const isOpen=mainNav.classList.toggle("open");menuBtn.setAttribute("aria-expanded",isOpen);menuBtn.textContent=isOpen?"✕":"☰";});
+mainNav.querySelectorAll("a").forEach(function(link){link.addEventListener("click",function(){mainNav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");menuBtn.textContent="☰";});});
 </script>
-
 </body>
 </html>
