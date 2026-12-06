@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Process Safety Calculations and Technical Tools handbook for chemical and process industries.">
+<title>Process Safety Calculations and Technical Tools | GuruRayOfHope</title>
+<style>
+:root{--navy:#10243b;--navy2:#183957;--gold:#e5b94f;--ink:#243447;--paper:#f4f7fb;--line:#dce4ed}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+header{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;border-bottom:4px solid var(--gold)}.header-inner{max-width:1200px;margin:auto;padding:16px 22px;display:flex;align-items:center;gap:15px}.logo{width:66px;height:66px;object-fit:contain;background:#fff;border-radius:50%;padding:4px}.brand{flex:1}.brand strong{display:block;letter-spacing:1.5px;font-size:20px}.brand span{display:block;font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:bold}.brand small{color:#dce6ef}
+nav{background:#0b1b2c}.nav-inner{max-width:1200px;margin:auto;padding:0 18px;display:flex;flex-wrap:wrap;gap:4px}.nav-inner a{color:#fff;text-decoration:none;padding:12px 10px;font-size:13px}.nav-inner a:hover{background:#244766;color:var(--gold)}.menu{display:none;background:transparent;border:1px solid var(--gold);color:#fff;padding:8px 12px;border-radius:5px}
+.hero{background:linear-gradient(135deg,#eaf0f6,#fff);padding:34px 22px;border-bottom:1px solid var(--line)}.hero-inner{max-width:1200px;margin:auto}.eyebrow{color:#9a7015;font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}.hero h1{color:var(--navy);font-size:clamp(28px,4vw,42px);line-height:1.15;margin:8px 0}.hero p{max-width:850px;color:#506174;margin-bottom:0}
+.layout{max-width:1200px;margin:28px auto;padding:0 18px;display:grid;grid-template-columns:285px minmax(0,1fr);gap:24px;align-items:start}aside,.content-card{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 18px #10243b0b}aside{padding:18px;position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto}aside h3{margin:0 0 10px;color:var(--navy);font-size:16px}aside a{display:block;padding:7px 9px;color:#40546a;text-decoration:none;font-size:13px;border-radius:5px}aside a:hover{background:#eef3f8;color:#9a7015}
+.content-card{padding:clamp(18px,3vw,34px);min-width:0}.intro-note{background:#fff8e6;border-left:4px solid var(--gold);padding:14px 16px;border-radius:6px;margin:0 0 24px}
+section.topic{padding:0 0 25px;margin:0 0 27px;border-bottom:1px solid var(--line);scroll-margin-top:18px}section.topic:last-child{border:0;margin:0;padding:0}h2{font-size:23px;color:var(--navy);margin:0 0 13px;line-height:1.3}h3{color:var(--navy2);font-size:17px;margin:18px 0 8px}p{margin:8px 0}ul,ol{padding-left:23px}li{margin:5px 0}
+.callout{background:#eef4fa;border:1px solid #d7e3ef;border-radius:8px;padding:13px 15px;margin:14px 0}.warning{background:#fff1ed;border-color:#f0c7bb}.gold{background:#fff8e6;border-color:#efdfb5}
+table{border-collapse:collapse;width:100%;margin:13px 0;font-size:14px}th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}th{background:#edf2f7;color:var(--navy)}
+.formula{background:#f1f4f8;border:1px solid #dce4ed;padding:12px 14px;border-radius:7px;font-family:Consolas,monospace;overflow-wrap:anywhere;margin:10px 0;color:#183957}
+.checklist label{display:flex;gap:9px;padding:7px 0;border-bottom:1px dashed var(--line);align-items:flex-start}.checklist input{margin-top:6px;accent-color:#b78a25}.progress{height:8px;background:#e8edf3;border-radius:9px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
+.quiz-question{padding:15px 0;border-bottom:1px solid var(--line)}.quiz-question p{font-weight:bold;color:var(--navy)}.quiz-question label{display:block;padding:5px 8px;border-radius:5px}.quiz-question label:hover{background:#f2f5f8}button.action{background:var(--navy);color:#fff;border:0;border-radius:6px;padding:11px 17px;font-weight:bold;cursor:pointer;margin:10px 8px 4px 0}button.action:hover{background:#244766}#quiz-result{font-weight:bold;margin-top:12px;padding:12px;border-radius:7px;background:#eef4fa;display:none}
+.calc{background:#f8fafc;border:1px solid var(--line);padding:16px;border-radius:9px;margin:14px 0}.calc label{display:block;font-size:13px;font-weight:bold;color:var(--navy);margin:9px 0 4px}.calc input,.calc select{padding:9px;border:1px solid #bcc9d6;border-radius:5px;width:100%;max-width:260px;font-size:15px}.calc .result{margin-top:12px;padding:10px;background:#eaf2f8;border-radius:6px;font-weight:bold;color:var(--navy)}
+footer{background:var(--navy);color:#dce6ef;padding:25px 18px;text-align:center;margin-top:35px;font-size:13px}footer a{color:var(--gold)}
+@media(max-width:850px){.layout{grid-template-columns:1fr}aside{position:static;max-height:none}.nav-inner{display:none;flex-direction:column;padding:8px 18px}.nav-inner.open{display:flex}.menu{display:block}.header-inner{flex-wrap:wrap}.brand strong{font-size:17px}}
+@media(max-width:520px){.logo{width:54px;height:54px}.brand span{font-size:10px}.brand small{font-size:11px}.content-card{padding:18px 15px}table{font-size:12px}th,td{padding:7px}}
+</style></head><body>
+<header><div class="header-inner"><img class="logo" src="logo.png" alt="GuruRayOfHope Process Safety Academy logo"><div class="brand"><strong>GURURAYOFHOPE</strong><span>PROCESS SAFETY ACADEMY</span><small>Learn • Stay Safe • Save Lives</small></div><button class="menu" onclick="document.querySelector('.nav-inner').classList.toggle('open')">☰ Menu</button></div></header>
+<nav><div class="nav-inner"><a href="index.html">Home</a><a href="about.html">About</a><a href="process-safety.html">Process Safety Hub</a><a href="industrial-safety.html">Industrial Safety</a><a href="production.html">Production</a><a href="learning.html">Learning</a><a href="quiz.html">Quiz</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a></div></nav>
+<div class="hero"><div class="hero-inner"><div class="eyebrow">Process Safety Knowledge Hub · Category 14</div><h1>Process Safety Calculations and Technical Tools</h1><p>A practical technical handbook covering engineering calculations, process data interpretation, risk tools, equipment performance indicators and calculation quality for chemical and process industries.</p></div></div>
+<div class="layout"><aside><h3>In This Handbook</h3>
+<a href="#s1">1. Calculation Fundamentals</a><a href="#s2">2. Units and Dimensional Analysis</a><a href="#s3">3. Material Balance</a><a href="#s4">4. Energy and Heat Balance</a><a href="#s5">5. Concentration and Dilution</a><a href="#s6">6. Reaction Stoichiometry and Yield</a><a href="#s7">7. Batch Cycle Time and Capacity</a><a href="#s8">8. Pump and Hydraulic Basics</a><a href="#s9">9. Heat Transfer and Cooling Duty</a><a href="#s10">10. Pressure, Vacuum and Gas Laws</a><a href="#s11">11. Distillation and Separation Metrics</a><a href="#s12">12. Ventilation and Exposure Metrics</a><a href="#s13">13. Risk and Reliability Tools</a><a href="#s14">14. Process Data and DCS Trends</a><a href="#s15">15. KPI, OEE and Performance Metrics</a><a href="#s16">16. Calculation QA and Checklist</a><a href="#s17">17. Knowledge Assessment</a>
+</aside><main class="content-card">
+<div class="intro-note"><strong>Important:</strong> These examples teach calculation methods using simplified, illustrative data. They are not design calculations, operating limits, relief sizing, safety-integrity verification or authorisation to change plant conditions. Use approved engineering methods, verified data, independent checks and competent review for safety-critical decisions.</div>
+
+<section class="topic" id="s1"><h2>1. Calculation Fundamentals and Engineering Judgement</h2>
+<p>Engineering calculations convert process information into quantities that support design, operation, troubleshooting and performance review. A correct equation with incorrect assumptions or poor input data can still produce a misleading result.</p>
+<h3>Before calculating</h3><ol><li>Define the question and the control volume or equipment boundary.</li><li>Identify the required output and its units.</li><li>Collect source data and check whether it is measured, estimated or assumed.</li><li>State assumptions, operating basis and time basis.</li><li>Select an equation suitable for the physical situation.</li><li>Check dimensions, significant figures and physical reasonableness.</li><li>Document the method, source, reviewer and revision.</li></ol>
+<p>Separate a screening estimate from a detailed engineering calculation. A quick estimate may help identify a trend, but it should not be used as a substitute for validated design or safety analysis.</p>
+<div class="callout gold"><strong>Engineering habit:</strong> Always ask, “What does this number mean, what assumptions created it, and what decision is it safe to support?”</div>
+</section>
+
+<section class="topic" id="s2"><h2>2. Units, Conversions and Dimensional Analysis</h2>
+<p>Consistent units are essential. Common process quantities include mass, volume, time, pressure, temperature, energy, power, flow, concentration and density. Use SI units where practical and record any plant-specific conventions.</p>
+<table><tr><th>Quantity</th><th>Common units</th><th>Check</th></tr><tr><td>Mass</td><td>kg, tonne</td><td>1 tonne = 1,000 kg</td></tr><tr><td>Volume</td><td>m³, L</td><td>1 m³ = 1,000 L</td></tr><tr><td>Pressure</td><td>Pa, kPa, bar</td><td>1 bar = 100 kPa</td></tr><tr><td>Energy</td><td>J, kJ, MJ</td><td>1 MJ = 1,000 kJ</td></tr><tr><td>Power</td><td>W, kW</td><td>1 kW = 1 kJ/s</td></tr><tr><td>Flow</td><td>kg/h, m³/h, L/min</td><td>Confirm mass or volumetric basis</td></tr><tr><td>Temperature</td><td>°C, K</td><td>K = °C + 273.15</td></tr></table>
+<h3>Dimensional analysis</h3><p>Check that both sides of an equation have compatible dimensions. For example, mass flow multiplied by time gives mass: kg/h × h = kg. Density multiplied by volume gives mass: kg/m³ × m³ = kg.</p>
+<div class="callout warning">Do not mix gauge and absolute pressure, wet and dry gas basis, actual and standard volume, or mass and volume flow without an explicit conversion basis.</div>
+</section>
+
+<section class="topic" id="s3"><h2>3. Material Balance and Mass Flow Calculations</h2>
+<p>A material balance accounts for material entering, leaving, accumulating and being generated or consumed within a defined boundary.</p>
+<div class="formula">Input + Generation − Output − Consumption = Accumulation</div>
+<p>At steady state with no reaction and no accumulation, total input equals total output. For a batch process, accumulation changes with time, so the batch inventory must be included.</p>
+<h3>Example: simple batch charge balance</h3><p>A vessel receives 1,200 kg of liquid A and 800 kg of liquid B. Ignoring losses and reaction, total charged mass is:</p>
+<div class="formula">Total charge = 1,200 + 800 = 2,000 kg</div>
+<p>If a measured transfer record shows only 1,960 kg received, investigate the 40 kg difference using instrument accuracy, line hold-up, transfer losses, residual material and record timing. Do not assume the difference is a leak without evidence.</p>
+<h3>Mass flow from volumetric flow</h3><div class="formula">Mass flow (kg/h) = Volumetric flow (m³/h) × Density (kg/m³)</div>
+<p>For a liquid flowing at 2.5 m³/h with density 920 kg/m³, mass flow = 2.5 × 920 = 2,300 kg/h. Confirm that density corresponds to the actual temperature and composition.</p>
+</section>
+
+<section class="topic" id="s4"><h2>4. Energy Balance and Heat Duty</h2>
+<p>Energy balances track energy entering, leaving, accumulating and being converted within a system. In process plants, heat duties are important for reactors, heat exchangers, condensers, reboilers, dryers and utility systems.</p>
+<div class="formula">Heat duty (Q) = Mass (m) × Specific heat (Cp) × Temperature change (ΔT)</div>
+<p>For continuous flow, the sensible heat rate is commonly estimated as:</p><div class="formula">Q̇ = Mass flow rate × Cp × ΔT</div>
+<p>Illustrative example: heating 1,000 kg of a liquid with Cp = 2.5 kJ/kg·K through 20 K requires 50,000 kJ of sensible heat, excluding vessel heating, losses, phase change and reaction effects.</p>
+<h3>What a simple heat calculation may omit</h3><ul><li>Heat of reaction or mixing.</li><li>Latent heat for evaporation or condensation.</li><li>Heat capacity variation with temperature and composition.</li><li>Vessel, coil and internal metal heat capacity.</li><li>Heat loss to surroundings and utility-side limitations.</li><li>Fouling, phase distribution and transient behaviour.</li></ul>
+<div class="callout warning">Do not use a simplified heat-duty estimate to establish reactor cooling adequacy or safe addition rates. Reactive systems require competent reaction-hazard and thermal-risk assessment.</div>
+</section>
+
+<section class="topic" id="s5"><h2>5. Concentration, Percentage and Dilution Calculations</h2>
+<p>Concentration may be expressed as mass fraction, volume fraction, mass per volume, molarity or other defined basis. Always state which basis is being used.</p>
+<div class="formula">Mass % = (Mass of solute ÷ Total solution mass) × 100</div>
+<div class="formula">C₁V₁ = C₂V₂</div>
+<p>The C₁V₁ = C₂V₂ relationship is useful for ideal dilution calculations when concentration and volume are defined on compatible bases and volume change on mixing is negligible or otherwise accounted for. It is not universally valid for every concentrated or non-ideal solution.</p>
+<h3>Illustrative dilution example</h3><p>To prepare 100 L of a 10% solution from a 40% stock, a simplified compatible-volume calculation gives V₁ = (10 × 100) ÷ 40 = 25 L of stock, then make up to the final defined volume. In real chemical preparation, heat of dilution, density, contraction/expansion, order of addition and material compatibility must be assessed in the approved procedure.</p>
+<div class="callout gold"><strong>Always verify:</strong> Is the percentage w/w, w/v or v/v? Are concentrations stated at a reference temperature? Is the final basis mass or volume?</div>
+</section>
+
+<section class="topic" id="s6"><h2>6. Reaction Stoichiometry, Theoretical Yield and Conversion</h2>
+<p>Stoichiometry uses a balanced chemical equation to relate reactant and product quantities. The equation must represent the actual reaction pathway and relevant side reactions must be considered.</p>
+<div class="formula">Moles = Mass (g) ÷ Molecular weight (g/mol)</div>
+<div class="formula">Theoretical product mass = Limiting-reactant moles × Stoichiometric ratio × Product molecular weight</div>
+<div class="formula">Percent yield = (Actual product mass ÷ Theoretical product mass) × 100</div>
+<div class="formula">Conversion (%) = (Moles of reactant consumed ÷ Moles of reactant fed) × 100</div>
+<p>The limiting reactant is the reactant that would be consumed first according to the balanced equation. For multiple reactants, compare available moles with stoichiometric requirements rather than simply comparing masses.</p>
+<h3>Yield interpretation</h3><ul><li>Check product assay and moisture basis before comparing masses.</li><li>Distinguish isolated yield from reaction yield and conversion.</li><li>Account for recycle, purge, hold-up, sampling and work-up losses.</li><li>Investigate side products and selectivity where relevant.</li><li>Use consistent batch boundaries and accounting periods.</li></ul>
+<p>A yield above 100% may indicate wet product, residual solvent, salts, impurities, incorrect assay basis or measurement/accounting error. It does not automatically mean the chemistry exceeded its theoretical limit.</p>
+</section>
+
+<section class="topic" id="s7"><h2>7. Batch Cycle Time, Throughput and Plant Capacity</h2>
+<p>Batch cycle time is the elapsed time required to complete a defined batch sequence. The definition should state whether it includes charging, reaction, hold, cooling, transfer, cleaning, sampling and turnaround.</p>
+<div class="formula">Batch throughput (batches/day) = Available operating time per day ÷ Cycle time per batch</div>
+<div class="formula">Production rate = Good product quantity ÷ Total elapsed production time</div>
+<p>Example: if a defined batch cycle is 20 hours and the unit is available for 24 hours/day, the theoretical rate is 1.2 batches/day. Actual achievable output will be lower if cleaning, maintenance, changeover, waiting, quality release or other constraints are outside the assumed cycle definition.</p>
+<h3>Bottleneck analysis</h3><ul><li>Build a time-stamped sequence from DCS trends, batch records and operator logs.</li><li>Separate planned hold time from avoidable waiting and equipment constraints.</li><li>Identify the resource that limits overall throughput, not merely the longest individual task.</li><li>Check whether improving one step creates a downstream or utility constraint.</li><li>Evaluate safety, quality and equipment limits before proposing cycle-time reduction.</li></ul>
+</section>
+
+<section class="topic" id="s8"><h2>8. Pump, Flow and Hydraulic Fundamentals</h2>
+<p>Pump calculations relate flow, head, pressure, density, power and efficiency. Actual system performance depends on the pump curve and the system curve, not a single nameplate value.</p>
+<div class="formula">Hydraulic power (W) = Density (kg/m³) × g (m/s²) × Flow (m³/s) × Head (m)</div>
+<div class="formula">Pump input power ≈ Hydraulic power ÷ Overall efficiency</div>
+<p>Pressure difference and head are related by ΔP = ρgH for a static liquid column. The approximation assumes the relevant density and conditions are known.</p>
+<h3>Important pump checks</h3><ul><li>Use the correct pump curve for speed, impeller and fluid conditions.</li><li>Consider viscosity, temperature, vapour pressure and solids content.</li><li>Assess NPSH available against NPSH required with an appropriate margin.</li><li>Consider suction losses, strainer condition, gas entrainment and tank level.</li><li>Do not deadhead a pump or change minimum-flow arrangements outside approved procedures.</li><li>Check seal system, vibration, bearing temperature and leakage trends.</li></ul>
+<p>Never infer safe operating flow or valve position from a generic formula. Use approved equipment documentation and engineering review.</p>
+</section>
+
+<section class="topic" id="s9"><h2>9. Heat Transfer, Cooling Duty and Heat Exchanger Performance</h2>
+<p>Heat transfer equipment performance depends on driving temperature difference, heat-transfer area, overall heat-transfer coefficient, flow arrangement, fouling and operating conditions.</p>
+<div class="formula">Q̇ = U × A × ΔTlm</div>
+<p>Where U is the overall heat-transfer coefficient, A is heat-transfer area and ΔTlm is the log-mean temperature difference for the applicable exchanger arrangement.</p>
+<div class="formula">ΔTlm = (ΔT₁ − ΔT₂) ÷ ln(ΔT₁ ÷ ΔT₂)</div>
+<p>Use the correct terminal temperature differences and correction factor for the exchanger configuration. If terminal temperature differences are equal, the limiting form is used rather than dividing by zero.</p>
+<h3>Performance monitoring</h3><ul><li>Compare inlet and outlet temperatures and flow rates on both sides.</li><li>Trend duty using consistent process conditions and fluid properties.</li><li>Investigate fouling, bypass leakage, gas binding and instrumentation drift.</li><li>Check utility availability and seasonal variation.</li><li>Review pressure drop and mechanical integrity indicators.</li></ul>
+</section>
+
+<section class="topic" id="s10"><h2>10. Pressure, Vacuum and Gas-Law Fundamentals</h2>
+<p>Pressure calculations require a clear reference. Gauge pressure is measured relative to local atmospheric pressure; absolute pressure is measured relative to a perfect vacuum.</p>
+<div class="formula">Absolute pressure = Gauge pressure + Local atmospheric pressure</div>
+<p>For an ideal gas at fixed amount of gas, PV = nRT. The relationship is useful for conceptual calculations when ideal-gas assumptions are reasonable. Real-gas behaviour, compressibility, phase change and mixture composition may require more advanced methods.</p>
+<h3>Pressure and vacuum safety considerations</h3><ul><li>Confirm instrument range, calibration and pressure reference.</li><li>Consider temperature effects and thermal expansion in blocked-in liquid systems.</li><li>Assess vacuum conditions, external pressure and vessel design rating.</li><li>Do not treat normal operating pressure as the design pressure or relief set pressure.</li><li>Pressure protection must be assessed by competent engineering using credible overpressure scenarios.</li></ul>
+<div class="callout warning">This section does not provide a method for setting PSV set pressure, sizing relief devices or determining vessel allowable pressure. Those require applicable codes, design data and specialist review.</div>
+</section>
+
+<section class="topic" id="s11"><h2>11. Distillation and Separation Performance Metrics</h2>
+<p>Distillation performance depends on vapour-liquid equilibrium, relative volatility, reflux, stage efficiency, feed condition, pressure, heat input and hydraulic limits. Simple indicators can flag changes but cannot replace rigorous design or simulation.</p>
+<h3>Useful operating indicators</h3><ul><li>Top and bottom product composition or assay.</li><li>Column pressure and differential pressure.</li><li>Reflux flow and reflux ratio, using a defined basis.</li><li>Reboiler and condenser duty trends.</li><li>Feed rate, temperature and composition.</li><li>Tray or packing performance indicators and evidence of flooding, weeping or fouling.</li></ul>
+<div class="formula">Reflux ratio (R) = Reflux liquid flow ÷ Distillate product flow</div>
+<p>Compare ratios only when both flow measurements and operating boundaries are consistent. A change in reflux ratio alone does not prove better separation or lower energy consumption.</p>
+<h3>Other separation operations</h3><p>For centrifuges, filters, dryers and evaporators, define the feed and product basis, moisture or solids basis, throughput, cycle time, recovery and losses. Use representative sampling and validated laboratory methods.</p>
+</section>
+
+<section class="topic" id="s12"><h2>12. Ventilation, Gas Concentration and Exposure Metrics</h2>
+<p>Ventilation and concentration calculations may support occupational hygiene and engineering assessments. They require a clear definition of contaminant generation rate, room volume, air exchange, mixing, capture efficiency and time basis.</p>
+<div class="formula">Air changes per hour (ACH) = Ventilation flow rate (m³/h) ÷ Room volume (m³)</div>
+<p>ACH is a descriptive ventilation metric. It does not, by itself, demonstrate that a hazardous atmosphere is controlled. Local exhaust capture, source position, airflow patterns, contaminant properties and validated exposure assessment are important.</p>
+<h3>Exposure assessment considerations</h3><ul><li>Use appropriate sampling methods and calibrated instruments.</li><li>Distinguish personal exposure monitoring from area monitoring.</li><li>Compare results with the applicable occupational exposure criteria and averaging period.</li><li>Account for short-duration peaks and task-specific exposure.</li><li>Do not infer safe entry or re-entry from a simple dilution calculation.</li></ul>
+<div class="callout warning">Do not use a generic ventilation formula to establish confined-space entry safety, toxic-release boundaries, detector alarm setpoints or evacuation decisions.</div>
+</section>
+
+<section class="topic" id="s13"><h2>13. Risk, Reliability and Safety Performance Tools</h2>
+<p>Technical tools help structure decisions, but each method has a defined purpose and limitations.</p>
+<table><tr><th>Tool</th><th>Typical use</th><th>Key caution</th></tr><tr><td>Risk matrix</td><td>Qualitative or semi-quantitative risk ranking</td><td>Categories and tolerability rules must be defined; avoid false precision</td></tr><tr><td>LOPA</td><td>Semi-quantitative evaluation of independent protection layers</td><td>IPL independence, PFD and initiating-event data need justification</td></tr><tr><td>FMEA</td><td>Structured review of failure modes and effects</td><td>Completeness and scoring consistency matter</td></tr><tr><td>Fault Tree Analysis</td><td>Logical combinations leading to a top event</td><td>Model boundaries and dependencies must be explicit</td></tr><tr><td>RBI</td><td>Inspection planning based on risk</td><td>Requires validated damage mechanisms and quality data</td></tr><tr><td>RCM</td><td>Maintenance strategy based on functions and failure consequences</td><td>Not every asset needs the same maintenance task</td></tr><tr><td>Bow-Tie</td><td>Visual mapping of threats, top event, consequences and barriers</td><td>Barrier ownership and performance must be actively managed</td></tr></table>
+<p>Reliability metrics such as MTBF and MTTR are useful only when failure and repair definitions, operating exposure and data capture are consistent.</p>
+<div class="formula">MTBF = Total operating time ÷ Number of failures</div>
+<div class="formula">MTTR = Total corrective maintenance time ÷ Number of repairs</div>
+</section>
+
+<section class="topic" id="s14"><h2>14. Process Data, DCS Trends and Instrument Interpretation</h2>
+<p>DCS and historian data can support troubleshooting, incident reconstruction and process optimisation. Data quality must be checked before drawing conclusions.</p>
+<h3>Trend review workflow</h3><ol><li>Define the event or process question and time window.</li><li>Identify relevant tags, units, ranges, scan rates and engineering scaling.</li><li>Check instrument calibration, status flags, bad-quality values and maintenance history.</li><li>Synchronise timestamps across DCS, PLC, historian, batch records and operator logs.</li><li>Overlay related variables such as temperature, pressure, flow, valve output and alarm status.</li><li>Distinguish measured values from calculated, filtered or manually entered values.</li><li>Record data gaps, uncertainty and alternative explanations.</li></ol>
+<p>For a control loop, compare process variable, setpoint, controller output and final element feedback where available. A controller output does not prove that a valve physically moved or that the intended flow occurred.</p>
+<h3>Common interpretation errors</h3><ul><li>Assuming every displayed value is a direct measurement.</li><li>Ignoring sensor lag, filtering, deadband or scan interval.</li><li>Comparing tags with different timestamps or units.</li><li>Assuming correlation proves causation.</li><li>Changing controller tuning or alarm settings without an approved MOC and competent review.</li></ul>
+</section>
+
+<section class="topic" id="s15"><h2>15. KPI, OEE and Production Performance Metrics</h2>
+<p>Performance indicators connect process conditions with operational outcomes. Define numerator, denominator, exclusions, data source and reporting period before comparing results.</p>
+<div class="formula">Availability = Operating time ÷ Planned production time</div>
+<div class="formula">Performance = Actual production rate ÷ Ideal production rate</div>
+<div class="formula">Quality = Good output ÷ Total output</div>
+<div class="formula">OEE = Availability × Performance × Quality</div>
+<p>OEE is generally expressed as a percentage when each factor is expressed as a fraction. It is a manufacturing effectiveness metric, not a complete measure of process safety or business performance.</p>
+<h3>Useful chemical-plant KPIs</h3><ul><li>Batch cycle time and schedule adherence.</li><li>First-pass quality and off-specification rate.</li><li>Yield, conversion and material losses.</li><li>Energy and utility consumption per unit of good product.</li><li>Unplanned downtime and recurring equipment failures.</li><li>Safety-critical maintenance and proof-test completion.</li><li>Overdue PHA, MOC, PSSR and incident actions.</li><li>Process safety events and high-potential near misses.</li></ul>
+<p>Never optimise throughput, OEE or cycle time by bypassing safeguards, extending operating limits or reducing essential verification.</p>
+</section>
+
+<section class="topic" id="s16"><h2>16. Calculation Quality Assurance, Review and Practical Checklist</h2>
+<h3>Calculation review checklist</h3><div class="checklist" id="audit-list">
+<label><input type="checkbox"> Objective, scope and calculation boundary are clearly defined.</label>
+<label><input type="checkbox"> Input data sources, dates, units and quality are recorded.</label>
+<label><input type="checkbox"> Assumptions and operating basis are explicitly stated.</label>
+<label><input type="checkbox"> Equation is appropriate for the physical system and conditions.</label>
+<label><input type="checkbox"> Dimensional consistency and unit conversions are checked.</label>
+<label><input type="checkbox"> Gauge and absolute pressure are distinguished.</label>
+<label><input type="checkbox"> Mass and volumetric flow bases are not mixed.</label>
+<label><input type="checkbox"> Temperature-dependent properties are considered where material.</label>
+<label><input type="checkbox"> Results are checked for physical reasonableness and sensitivity.</label>
+<label><input type="checkbox"> Limitations and uncertainty are documented.</label>
+<label><input type="checkbox"> Safety-critical calculations receive competent independent review.</label>
+<label><input type="checkbox"> Calculation revision, author, reviewer and approval are traceable.</label>
+<label><input type="checkbox"> Changes to calculation basis are managed through document control / MOC as applicable.</label>
+<label><input type="checkbox"> The calculation is not used beyond its intended purpose.</label>
+</div><div class="progress"><span id="audit-progress"></span></div><small id="audit-count">0 of 14 checks completed</small>
+<h3>Technical interview questions with model answers</h3><ol>
+<li><strong>What is the difference between mass flow and volumetric flow?</strong><br>Mass flow is mass per unit time; volumetric flow is volume per unit time. They are related by density for the stated conditions.</li>
+<li><strong>What is a material balance?</strong><br>An accounting of input, output, generation, consumption and accumulation within a defined boundary.</li>
+<li><strong>What is the difference between conversion and yield?</strong><br>Conversion measures reactant consumed relative to reactant fed; yield compares actual product with the theoretical product basis.</li>
+<li><strong>Why must gauge and absolute pressure be distinguished?</strong><br>Gas laws and many engineering calculations require absolute pressure, while plant gauges often display pressure relative to atmosphere.</li>
+<li><strong>What is NPSH?</strong><br>Net Positive Suction Head describes pressure head available above liquid vapour pressure at the pump suction, assessed against pump requirements.</li>
+<li><strong>What does OEE measure?</strong><br>It combines availability, performance and quality to describe manufacturing effectiveness, not process safety performance.</li>
+<li><strong>Why is DCS trend interpretation challenging?</strong><br>Signals may be filtered, delayed, scaled, calculated or affected by instrument faults and timestamp differences.</li>
+<li><strong>When is an independent calculation check important?</strong><br>For safety-critical, design, protection, capacity or other decisions where an error could create significant risk.</li></ol>
+</section>
+
+<section class="topic" id="s17"><h2>17. Knowledge Assessment: 20 MCQs</h2><p>Select one answer for each question and submit to see your score and explanations.</p><div id="quiz"></div><button class="action" onclick="gradeQuiz()">Submit Assessment</button><button class="action" onclick="resetQuiz()">Reset</button><div id="quiz-result" aria-live="polite"></div></section>
+<div class="callout warning"><strong>Engineering disclaimer:</strong> The calculations and examples in this handbook are simplified educational illustrations. They are not suitable for equipment design, relief-system sizing, reactor cooling validation, SIL verification, confined-space clearance, toxic-release modelling, pressure-boundary assessment or operating-limit decisions. Use validated property data, applicable codes and standards, approved calculation procedures, competent engineering review and formal management of change where required.</div>
+<h3>References for further study</h3><ul><li>ISO 80000 series, Quantities and Units.</li><li>Perry's Chemical Engineers' Handbook, relevant process calculation and equipment chapters.</li><li>CCPS, Guidelines for Chemical Process Quantitative Risk Analysis.</li><li>API Recommended Practice 754, Process Safety Performance Indicators.</li><li>IEC 61511, Functional Safety: Safety Instrumented Systems for the Process Industry Sector.</li><li>Applicable equipment codes, design standards, site engineering practices and approved calculation procedures.</li></ul>
+</main></div>
+<footer>© GuruRayOfHope Process Safety Academy · Learn • Stay Safe • Save Lives<br><a href="process-safety.html">Back to Process Safety Knowledge Hub</a> · Educational content for process and chemical industries</footer>
+<script>
+const questions=[
+["What is the general material balance equation?",["Input − Output = Profit","Input + Generation − Output − Consumption = Accumulation","Input + Output = Accumulation","Generation = Output only"],1,"A material balance accounts for inputs, outputs, generation, consumption and accumulation."],
+["What is the mass flow for 2 m³/h at a density of 900 kg/m³?",["450 kg/h","900 kg/h","1,800 kg/h","2,900 kg/h"],2,"Mass flow = volumetric flow × density = 2 × 900 = 1,800 kg/h."],
+["Which pressure is used in the ideal gas equation PV = nRT?",["Gauge pressure only","Absolute pressure","Differential pressure only","Vacuum gauge reading only"],1,"The ideal gas equation requires absolute pressure."],
+["What does C₁V₁ = C₂V₂ assume in a simple dilution calculation?",["All mixing is exothermic","Compatible concentration and volume bases and suitable volume assumptions","Density is always one","No final volume is needed"],1,"The equation is a simplified dilution relationship and may not apply directly to non-ideal mixing or incompatible bases."],
+["What is the theoretical yield based on?",["Actual product only","Balanced reaction stoichiometry and limiting reactant","Equipment nameplate capacity","Batch cycle time"],1,"Theoretical yield follows the balanced equation and the limiting reactant."],
+["How is percent yield calculated?",["Theoretical ÷ actual × 100","Actual product ÷ theoretical product × 100","Reactant fed ÷ product × 100","Conversion + selectivity"],1,"Percent yield compares actual product with theoretical product on a consistent basis."],
+["A 20-hour cycle with 24 hours available gives a theoretical batch rate of:",["0.5 batch/day","1.0 batch/day","1.2 batches/day","2.0 batches/day"],2,"24 ÷ 20 = 1.2 batches/day, before other losses and constraints."],
+["What relates volumetric flow to mass flow?",["Density","Viscosity only","Pressure only","Temperature only"],0,"Mass flow equals volumetric flow multiplied by density at the relevant conditions."],
+["Which formula represents sensible heat duty for a mass of material?",["Q = m Cp ΔT","Q = m ÷ Cp","Q = pressure × time","Q = density ÷ volume"],0,"The simplified sensible heat equation is Q = m Cp ΔT."],
+["Which factor is important when evaluating pump suction conditions?",["OEE","NPSH","Reflux ratio","MTTR"],1,"NPSH available must be assessed against pump requirements to avoid suction-related problems."],
+["What does the equation Q̇ = U A ΔTlm represent?",["Material balance","Heat exchanger heat-transfer rate","Pump efficiency","Gas concentration"],1,"It is a common heat exchanger heat-transfer relationship using log-mean temperature difference."],
+["What does ACH stand for?",["Actual chemical hazard","Air changes per hour","Average cooling head","Alarm count per hour"],1,"ACH is ventilation flow divided by room volume, expressed per hour."],
+["Does ACH alone prove a hazardous atmosphere is safe?",["Yes, always","No, other factors and assessment are required","Only in confined spaces","Only when windows are open"],1,"ACH does not by itself demonstrate effective contaminant control or safe entry."],
+["What is the primary use of LOPA?",["Batch scheduling","Semi-quantitative evaluation of independent protection layers","Pump alignment","Product assay"],1,"LOPA evaluates initiating events and independent protection layers using defined assumptions."],
+["What does MTBF represent?",["Mean time between failures","Maximum temperature before fire","Material transfer batch factor","Mean time before filling"],0,"MTBF is operating time divided by the number of failures under a defined data basis."],
+["Which DCS signal combination is especially useful for understanding a control loop?",["Only controller output","PV, SP, controller output and final element feedback where available","Only alarm summary","Only batch report total"],1,"The combined signals help distinguish controller demand from actual process and final-element response."],
+["What are the three components of OEE?",["Safety, quality, cost","Availability, performance, quality","Yield, conversion, selectivity","MTBF, MTTR, RBI"],1,"OEE is commonly calculated as availability × performance × quality."],
+["A yield above 100% may indicate:",["Violation of conservation of mass","Wet product, impurities, assay-basis or accounting issue","Perfect conversion in all cases","Incorrect stoichiometry is impossible"],1,"Check moisture, residual solvent, impurities, assay and mass-accounting basis."],
+["Why should safety-critical calculations receive independent review?",["To increase paperwork only","To reduce the chance that input, method or calculation errors drive unsafe decisions","To avoid documenting assumptions","To replace field verification"],1,"Independent review helps identify errors and challenge assumptions before high-consequence decisions."],
+["Can a simplified calculation set a PSV size or reactor safe addition rate?",["Yes, without review","No, specialist validated engineering assessment is required","Only if the spreadsheet is coloured","Only during night shift"],1,"These are safety-critical decisions requiring applicable methods, verified data and competent engineering review."]
+];
+const quiz=document.getElementById('quiz');
+questions.forEach((q,i)=>{const d=document.createElement('div');d.className='quiz-question';d.innerHTML='<p>'+(i+1)+'. '+q[0]+'</p>'+q[1].map((a,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+String.fromCharCode(65+j)+'. '+a+'</label>').join('')+'<div class="explanation" id="exp'+i+'" style="display:none;color:#536579;font-size:13px;margin:8px 0 0 8px"></div>';quiz.appendChild(d)});
+function gradeQuiz(){let score=0,answered=0;questions.forEach((q,i)=>{const sel=document.querySelector('input[name="q'+i+'"]:checked');const exp=document.getElementById('exp'+i);if(sel)answered++;if(sel&&Number(sel.value)===q[2])score++;exp.style.display='block';exp.textContent=(sel&&Number(sel.value)===q[2]?'Correct. ':'Correct answer: '+String.fromCharCode(65+q[2])+'. ')+q[3]});const r=document.getElementById('quiz-result');r.style.display='block';r.textContent='Your score: '+score+' / 20 ('+Math.round(score/20*100)+'%). Answered: '+answered+' / 20. '+(score>=16?'Strong understanding. Review the explanations and apply the checks to your work.':score>=12?'Good start. Revisit the calculation methods where you missed questions.':'Review the handbook and try again. Focus on units, assumptions and calculation limitations.');r.scrollIntoView({behavior:'smooth',block:'nearest'})}
+function resetQuiz(){document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);document.querySelectorAll('.explanation').forEach(x=>{x.style.display='none';x.textContent=''});const r=document.getElementById('quiz-result');r.style.display='none';r.textContent=''}
+const checks=[...document.querySelectorAll('#audit-list input')];function updateAudit(){let n=checks.filter(x=>x.checked).length;document.getElementById('audit-progress').style.width=(n/checks.length*100)+'%';document.getElementById('audit-count').textContent=n+' of '+checks.length+' checks completed'}checks.forEach(x=>x.addEventListener('change',updateAudit));updateAudit();
+</script></body></html>
