@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A comprehensive practical guide to hazard identification and risk assessment in chemical and process industries, including HAZID, HAZOP, HIRA, FMEA, LOPA, Bow-Tie and QRA.">
+<title>Hazard Identification & Risk Assessment | GuruRayOfHope</title>
+<style>
+:root{--navy:#0b1d33;--navy2:#142e4c;--gold:#e5b94f;--ink:#203047;--muted:#617187;--paper:#f4f7fb;--line:#dce4ed;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(120deg,var(--navy),var(--navy2));color:white;border-bottom:4px solid var(--gold)}
+.head{max-width:1200px;margin:auto;padding:18px 22px;display:flex;align-items:center;gap:16px}.logo{width:68px;height:68px;object-fit:contain;background:white;border-radius:50%;padding:4px}
+.brand strong{display:block;letter-spacing:1.5px;font-size:20px}.brand span{display:block;color:var(--gold);font-size:13px;letter-spacing:1.4px}.brand small{display:block;color:#d9e3ef}
+nav{background:#10243b}.navin{max-width:1200px;margin:auto;padding:0 18px;display:flex;flex-wrap:wrap;gap:4px}.navin a{color:white;text-decoration:none;padding:12px 10px;font-size:13px}.navin a:hover{background:#294665;color:var(--gold)}
+.wrap{max-width:1200px;margin:26px auto;padding:0 18px}.hero{background:white;border:1px solid var(--line);border-left:5px solid var(--gold);padding:24px;border-radius:12px;box-shadow:0 5px 18px #10243b0c}.hero h1{margin:0 0 8px;color:var(--navy);line-height:1.25}.hero p{margin:8px 0}
+.layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:22px;margin-top:22px}.side{align-self:start;position:sticky;top:12px;background:white;border:1px solid var(--line);border-radius:10px;padding:16px;max-height:82vh;overflow:auto}.side h3{margin:0 0 10px;color:var(--navy)}.side a{display:block;text-decoration:none;color:#30455f;padding:6px 8px;border-radius:5px;font-size:13px;line-height:1.4}.side a:hover{background:#f4e9c9;color:#0b1d33}
+main section{background:white;border:1px solid var(--line);border-radius:10px;padding:23px;margin-bottom:18px;scroll-margin-top:15px}h2{color:var(--navy);font-size:23px;line-height:1.3;margin:0 0 12px;border-bottom:2px solid #f0d88e;padding-bottom:9px}h3{color:#173b5c;margin:18px 0 7px;font-size:18px}h4{color:#294665;margin:14px 0 5px}p{margin:8px 0}ul,ol{padding-left:23px}li{margin:5px 0}.note{background:#fff8e7;border-left:4px solid var(--gold);padding:12px 15px;border-radius:5px;margin:13px 0}.info{background:#eef5fb;border-left:4px solid #4c86b7;padding:12px 15px;border-radius:5px;margin:13px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}th,td{border:1px solid var(--line);padding:9px;text-align:left;vertical-align:top}th{background:#edf2f7;color:var(--navy)}
+.diagram{overflow-x:auto;background:#f7f9fc;border:1px dashed #b7c5d4;border-radius:8px;padding:14px;margin:12px 0;text-align:center;font-weight:bold;color:#173b5c}
+.checklist label{display:block;padding:6px 0;border-bottom:1px solid #edf0f4}.checklist input{margin-right:8px}
+.q{border:1px solid var(--line);padding:14px;border-radius:8px;margin:12px 0}.q p{font-weight:bold}.q label{display:block;margin:5px 0}.feedback{font-weight:bold;margin-top:7px}.btn{background:var(--navy);color:white;border:0;padding:11px 17px;border-radius:6px;cursor:pointer;font-weight:bold}.btn:hover{background:#294665}.score{font-size:18px;font-weight:bold;color:var(--navy);margin:12px 0}
+footer{background:var(--navy);color:#dbe4ef;padding:25px;text-align:center;margin-top:35px}footer a{color:var(--gold)}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{position:static;max-height:300px}.navin{display:none}.navin.open{display:flex;flex-direction:column}.toggle{display:block!important;margin-left:auto;background:transparent;color:white;border:1px solid #71839a;padding:8px 12px;border-radius:5px}}
+.toggle{display:none}
+@media(max-width:560px){.head{padding:13px}.logo{width:54px;height:54px}.brand strong{font-size:16px}.brand span{font-size:10px}.brand small{font-size:11px}.wrap{padding:0 11px}.hero,main section{padding:17px}h2{font-size:20px}table{display:block;overflow-x:auto}}
+</style>
+</head>
+<body>
+<header><div class="head">
+<img class="logo" src="logo.png" alt="GuruRayOfHope Process Safety Academy logo">
+<div class="brand"><strong>GURURAYOFHOPE</strong><span>PROCESS SAFETY ACADEMY</span><small>Learn • Stay Safe • Save Lives</small></div>
+<button class="toggle" onclick="document.querySelector('.navin').classList.toggle('open')" aria-label="Toggle navigation">☰ Menu</button>
+</div></header>
+<nav><div class="navin">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="process-safety.html">Process Safety Hub</a><a href="industrial-safety.html">Industrial Safety</a><a href="production.html">Production</a><a href="learning.html">Learning</a><a href="quiz.html">Quiz</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a>
+</div></nav>
+<div class="wrap">
+<div class="hero">
+<h1>Hazard Identification and Risk Assessment</h1>
+<p><strong>Practical Technical Handbook for Chemical and Process Industries</strong></p>
+<p>This learning module explains how to identify hazards, understand hazardous scenarios, estimate and evaluate risk, select proportionate safeguards, and verify that risk controls remain effective throughout a facility's life cycle.</p>
+<div class="note"><strong>Learning principle:</strong> Hazard identification asks what can cause harm. Risk assessment examines how a hazardous event could occur, what its consequences may be, and how effectively prevention and mitigation measures reduce the risk.</div>
+<p><a href="process-safety.html">← Back to Process Safety Knowledge Hub</a></p>
+</div>
+<div class="layout">
+<aside class="side"><h3>17 Learning Sections</h3><div id="toc"></div></aside>
+<main id="content">
+<section id="s1"><h2>1. Fundamentals of Hazard Identification and Risk Assessment</h2>
+<p>Hazard identification and risk assessment (HIRA) are structured activities used to understand sources of harm and decide what controls are needed. They support safe design, operating decisions, maintenance planning, management of change, emergency preparedness and continual improvement.</p>
+<h3>Key terms</h3><ul><li><strong>Hazard:</strong> A property, condition or activity with the potential to cause injury, ill health, environmental damage, asset loss or business interruption.</li><li><strong>Hazardous event:</strong> An event that can release energy or hazardous material, or otherwise expose people or the environment to harm.</li><li><strong>Consequence:</strong> The outcome if an event occurs, such as a fire, explosion, toxic exposure or equipment damage.</li><li><strong>Likelihood:</strong> The chance or frequency of a specified event or outcome over a defined period.</li><li><strong>Risk:</strong> A combination of likelihood and consequence, assessed using a defined method.</li><li><strong>Safeguard:</strong> A measure that prevents an initiating event, detects an abnormal condition, stops escalation or mitigates consequences.</li><li><strong>Residual risk:</strong> Risk remaining after the selected controls are implemented and verified.</li></ul>
+<h3>Why HIRA is essential</h3><ul><li>Identifies major accident hazards before an incident occurs.</li><li>Reveals gaps in process design, operating procedures and maintenance controls.</li><li>Provides a reasoned basis for prioritising actions and allocating resources.</li><li>Supports legal compliance, insurance assurance and stakeholder confidence.</li><li>Creates a traceable record of assumptions, decisions, actions and approvals.</li></ul>
+<div class="info"><strong>Important:</strong> A risk assessment is not a guarantee of safety. Its quality depends on the completeness of the information, competence and diversity of the team, method selection, realistic assumptions and timely closure of actions.</div>
+</section>
+<section id="s2"><h2>2. HIRA Scope, Preparation and Team Competency</h2>
+<p>Before selecting a method, define the facility, process, operating mode, physical boundaries, interfaces and assessment purpose. A vague scope creates blind spots.</p>
+<h3>Preparation steps</h3><ol><li>Define objectives, scope, battery limits and exclusions.</li><li>Collect current process safety information, PFDs, P&amp;IDs, plot plans, layout drawings and equipment data.</li><li>Review process chemistry, SDSs, reaction hazards, operating limits and material compatibility.</li><li>Gather operating procedures, alarm/interlock lists, relief design basis, incident history and maintenance records.</li><li>Identify normal, start-up, shutdown, cleaning, sampling, maintenance, utility failure and emergency conditions.</li><li>Appoint a trained facilitator, scribe and multidisciplinary team.</li><li>Agree risk criteria, method, assumptions, action owners and review schedule.</li></ol>
+<h3>Typical team roles</h3><table><tr><th>Role</th><th>Contribution</th></tr><tr><td>Operations</td><td>Actual operating practices, abnormal situations, human factors and workarounds.</td></tr><tr><td>Process/chemical engineering</td><td>Process chemistry, thermodynamics, material balance, operating envelope and design intent.</td></tr><tr><td>Instrumentation and control</td><td>Alarms, trips, interlocks, control loops, sensors, logic and final elements.</td></tr><tr><td>Mechanical/maintenance</td><td>Equipment integrity, corrosion, failure modes, inspection and maintainability.</td></tr><tr><td>Safety/environment</td><td>Risk method, exposure pathways, consequence controls and regulatory interfaces.</td></tr><tr><td>Facilitator/scribe</td><td>Structured discussion, challenge, recording and action traceability.</td></tr></table>
+<p>Include contractors, laboratory, logistics, utilities or emergency-response specialists when their interfaces are relevant. Team members should be able to challenge assumptions without fear of blame.</p>
+</section>
+<section id="s3"><h2>3. Hazard Identification (HAZID)</h2>
+<p>HAZID is a systematic, usually high-level review to identify hazards associated with a project, site, process, activity or change. It is often used early in concept and design, but can also support operational reviews.</p>
+<h3>Typical HAZID workflow</h3><ol><li>Break the facility or activity into logical areas or systems.</li><li>Use a structured hazard guideword list and relevant experience.</li><li>Identify hazard sources, causes, exposed receptors and credible outcomes.</li><li>Record existing safeguards and their limitations.</li><li>Assign initial risk using the approved site matrix.</li><li>Recommend additional actions, owners and due dates.</li><li>Track actions and verify completion before the relevant project or operating milestone.</li></ol>
+<h3>Common HAZID prompt categories</h3><ul><li>Hazardous substances: flammable, toxic, corrosive, reactive, oxidising, water-reactive and unstable materials.</li><li>Energy: pressure, vacuum, temperature, electrical, mechanical, gravitational and stored energy.</li><li>Loss of containment: corrosion, erosion, overpressure, impact, seal failure, hose failure and human error.</li><li>External events: flood, lightning, earthquake, extreme weather, nearby fire and transport incidents.</li><li>Human and organisational factors: workload, competence, shift handover, communication and simultaneous operations.</li><li>Interfaces: process-to-utility, plant-to-warehouse, contractor-to-site and facility-to-community.</li></ul>
+<div class="note"><strong>Example:</strong> A HAZID for a new solvent storage area should consider tank overfill, vapour release, ignition sources, bund capacity, tanker connection errors, vehicle impact, drainage routes, lightning protection and emergency access.</div>
+</section>
+<section id="s4"><h2>4. HAZOP: Hazard and Operability Study</h2>
+<p>HAZOP is a structured, team-based examination of a process design or operating system. The team applies guidewords to process parameters to identify deviations from design intent, then examines causes, consequences, safeguards and recommendations.</p>
+<h3>Core HAZOP terms</h3><ul><li><strong>Node:</strong> A defined part of the process selected for study.</li><li><strong>Design intent:</strong> What the node is intended to do under specified conditions.</li><li><strong>Parameter:</strong> Flow, pressure, temperature, level, composition, phase, reaction or utility.</li><li><strong>Guideword:</strong> A prompt such as No, More, Less, Reverse, As well as, Part of or Other than.</li><li><strong>Deviation:</strong> A departure from design intent, such as No Flow or High Temperature.</li><li><strong>Cause:</strong> A credible reason the deviation could occur.</li><li><strong>Consequence:</strong> The credible result if the cause and deviation occur.</li><li><strong>Safeguard:</strong> An existing independent measure that prevents or mitigates the scenario.</li></ul>
+<h3>Illustrative guideword table</h3><table><tr><th>Guideword</th><th>Parameter</th><th>Deviation example</th></tr><tr><td>No</td><td>Flow</td><td>No flow to reactor</td></tr><tr><td>More</td><td>Temperature</td><td>Higher than intended temperature</td></tr><tr><td>Less</td><td>Pressure</td><td>Insufficient pressure</td></tr><tr><td>Reverse</td><td>Flow</td><td>Backflow into upstream system</td></tr><tr><td>As well as</td><td>Composition</td><td>Unwanted contaminant present</td></tr><tr><td>Other than</td><td>Sequence</td><td>Incorrect charging sequence</td></tr></table>
+<h3>HAZOP record structure</h3><p>Node and design intent → deviation → causes → consequences → existing safeguards → risk ranking → recommendation → action owner and due date.</p>
+<div class="info"><strong>Critical discipline:</strong> Do not credit an alarm, operator response or interlock as a safeguard without checking its function, independence, availability, response time, procedures, testing and human-factor demands. A control loop and an alarm sharing the same sensor may not be independent.</div>
+<h3>HAZOP limitations</h3><ul><li>Quality depends on current drawings and a competent team.</li><li>It can become superficial if nodes are too broad or sessions are rushed.</li><li>It may not quantify risk or fully assess complex common-cause failures.</li><li>It needs follow-up methods such as LOPA, SIL assessment or consequence modelling where warranted.</li></ul>
+</section>
+<section id="s5"><h2>5. HIRA, Job Safety Analysis and Task Risk Assessment</h2>
+<p>In many organisations, HIRA is used as an umbrella term for identifying hazards, evaluating risk and selecting controls. Job Safety Analysis (JSA), Job Hazard Analysis (JHA) or task risk assessment focuses on the steps of a specific job.</p>
+<h3>Task-based method</h3><ol><li>Describe the job and break it into logical steps.</li><li>Identify hazards at each step, including simultaneous operations and changing conditions.</li><li>Identify who or what may be exposed.</li><li>Evaluate risk using the approved matrix.</li><li>Select controls using the hierarchy of controls.</li><li>Brief the work team and confirm permits, isolations and emergency arrangements.</li><li>Stop and reassess if scope or conditions change.</li></ol>
+<h3>Example: line opening for maintenance</h3><p>Potential hazards include trapped pressure, residual chemical, hot or cold material, toxic vapour, incompatible cleaning agent, incorrect line identification and unexpected inflow. Controls must be defined by the site's approved isolation and line-opening procedures, verified by competent personnel, and supported by suitable permits and PPE. PPE is not a substitute for effective isolation and decontamination.</p>
+</section>
+<section id="s6"><h2>6. What-if Analysis and Checklist Analysis</h2>
+<p><strong>What-if analysis</strong> uses structured questions to explore credible deviations and failure situations. It is flexible and useful for process changes, operating tasks, utilities and facility reviews.</p>
+<h3>Example What-if prompts</h3><ul><li>What if cooling water is lost during an exothermic reaction?</li><li>What if a feed valve fails open or the wrong material is connected?</li><li>What if instrument air or electrical power is unavailable?</li><li>What if a transfer hose fails or a tanker moves while connected?</li><li>What if a vent or scrubber system is unavailable?</li><li>What if the operator receives an incorrect or ambiguous instruction?</li></ul>
+<p><strong>Checklist analysis</strong> compares the facility or activity against a prepared list of requirements, standards, lessons learned and good practices. It is efficient for repeatable reviews, inspections and audits.</p>
+<div class="note">A checklist can only identify issues that its questions cover. Use it alongside engineering judgement and scenario-based methods, not as proof that every hazard has been identified.</div>
+</section>
+<section id="s7"><h2>7. FMEA and Failure Modes Analysis</h2>
+<p>Failure Modes and Effects Analysis (FMEA) is a structured method for identifying how an item, component, system or process step can fail and what effects may result. It is commonly used for equipment reliability, instrumentation, utilities and maintenance planning.</p>
+<table><tr><th>Field</th><th>Meaning</th></tr><tr><td>Item/function</td><td>What the component or process step should do.</td></tr><tr><td>Failure mode</td><td>How it can fail, such as fail open, fail closed, leak or fail to indicate.</td></tr><tr><td>Cause</td><td>Mechanism or condition leading to failure.</td></tr><tr><td>Local effect</td><td>Effect at the component or immediate subsystem.</td></tr><tr><td>End effect</td><td>Effect on the plant, people, environment or production.</td></tr><tr><td>Detection/control</td><td>How the failure is detected or controlled.</td></tr><tr><td>Action</td><td>Design, inspection, maintenance or procedural improvement.</td></tr></table>
+<p>Some FMEA programmes use a Risk Priority Number (RPN) based on severity, occurrence and detectability scores. RPN is a prioritisation aid, not a precise measure of risk. A low RPN must not hide a very high-severity failure mode. Follow the organisation's approved method and escalation rules.</p>
+</section>
+<section id="s8"><h2>8. Fault Tree Analysis and Event Tree Analysis</h2>
+<h3>Fault Tree Analysis (FTA)</h3><p>FTA is a top-down deductive method. It begins with an undesirable top event and works backwards to identify combinations of basic events that could cause it. Logic gates show relationships between events.</p>
+<div class="diagram">TOP EVENT: Loss of containment<br>↓<br>OR gate: Vessel failure OR connected piping failure OR transfer connection failure<br>↓<br>Further analysis of credible initiating and enabling events</div>
+<p>An OR gate means any listed input can produce the output. An AND gate means all specified inputs are required. Quantitative FTA requires suitable failure data, defined boundaries and careful treatment of dependencies.</p>
+<h3>Event Tree Analysis (ETA)</h3><p>ETA is a forward-looking inductive method. It starts with an initiating event and follows the success or failure of protective functions to identify possible outcomes.</p>
+<div class="diagram">INITIATING EVENT: Flammable release<br>→ Detection successful / failed<br>→ Isolation successful / failed<br>→ Ignition occurs / does not occur<br>→ Outcome branches: controlled release, flash fire, pool fire or escalation scenario</div>
+<p>FTA asks, “How could this top event happen?” ETA asks, “What outcomes may follow this initiating event?” Both can support quantitative risk assessment when data and modelling assumptions are defensible.</p>
+</section>
+<section id="s9"><h2>9. Bow-Tie Analysis and Barrier Management</h2>
+<p>Bow-Tie analysis presents a hazardous scenario in a visual structure. The central event is the loss of control of a hazard, often called the top event. Threats are shown on the left and consequences on the right.</p>
+<div class="diagram">THREATS → PREVENTIVE BARRIERS → TOP EVENT → MITIGATIVE BARRIERS → CONSEQUENCES</div>
+<h3>Example: loss of containment from a solvent tank</h3><ul><li><strong>Threats:</strong> overfill, corrosion, nozzle damage, incorrect transfer alignment.</li><li><strong>Preventive barriers:</strong> sound design, inspection, independent high-level protection where required, transfer procedure and competent supervision.</li><li><strong>Top event:</strong> solvent escapes primary containment.</li><li><strong>Mitigative barriers:</strong> bunding, gas detection where appropriate, ignition control, emergency isolation, firefighting and emergency response.</li><li><strong>Consequences:</strong> fire, exposure, environmental release, asset damage and business interruption.</li></ul>
+<p>Barrier management checks that critical barriers have clear performance standards, owners, inspection/testing regimes, impairment controls and evidence of effectiveness. A barrier shown on a Bow-Tie is not automatically effective simply because it is listed.</p>
+</section>
+<section id="s10"><h2>10. Layer of Protection Analysis (LOPA)</h2>
+<p>LOPA is a semi-quantitative method used to examine a defined accident scenario and determine whether the credited independent protection layers (IPLs) reduce risk sufficiently against an organisation's tolerable risk criteria.</p>
+<h3>Typical LOPA sequence</h3><ol><li>Define one specific consequence scenario and its initiating event.</li><li>Estimate initiating event frequency using approved, applicable data.</li><li>Identify candidate IPLs that meet the site's independence and effectiveness criteria.</li><li>Apply appropriate probability of failure on demand (PFD) values where justified.</li><li>Estimate mitigated event frequency.</li><li>Compare the result with the risk target and identify any gap.</li><li>Document assumptions, dependencies, uncertainty and required actions.</li></ol>
+<p>A simplified expression is:</p><div class="diagram">Mitigated scenario frequency ≈ Initiating event frequency × PFD of each valid independent IPL</div>
+<div class="note"><strong>Do not misuse the formula:</strong> Only qualifying independent protection layers may be credited. Do not multiply every alarm, procedure or control by default. Common-cause failures, shared sensors/utilities, conditional modifiers, enabling events and exposure assumptions require disciplined treatment under the chosen LOPA standard.</div>
+<h3>LOPA is not</h3><ul><li>A replacement for HAZOP or competent hazard identification.</li><li>A substitute for detailed SIS lifecycle engineering.</li><li>A guarantee that a scenario is safe because a calculated number is small.</li><li>A method for inventing failure frequencies or assigning arbitrary PFD values.</li></ul>
+</section>
+<section id="s11"><h2>11. Risk Matrix, Risk Ranking and ALARP</h2>
+<p>A risk matrix combines consequence severity and likelihood categories to produce a qualitative or semi-quantitative risk band. It helps prioritise action, but categories and boundaries must be defined consistently.</p>
+<h3>Illustrative 5 × 5 matrix</h3>
+<table><tr><th>Likelihood ↓ / Severity →</th><th>1 Insignificant</th><th>2 Minor</th><th>3 Moderate</th><th>4 Major</th><th>5 Catastrophic</th></tr>
+<tr><td>5 Almost certain</td><td>Medium</td><td>High</td><td>High</td><td>Extreme</td><td>Extreme</td></tr>
+<tr><td>4 Likely</td><td>Low</td><td>Medium</td><td>High</td><td>High</td><td>Extreme</td></tr>
+<tr><td>3 Possible</td><td>Low</td><td>Medium</td><td>Medium</td><td>High</td><td>Extreme</td></tr>
+<tr><td>2 Unlikely</td><td>Low</td><td>Low</td><td>Medium</td><td>High</td><td>High</td></tr>
+<tr><td>1 Rare</td><td>Low</td><td>Low</td><td>Low</td><td>Medium</td><td>High</td></tr></table>
+<p><em>This is an illustrative teaching matrix only. It is not a universal standard or a substitute for the site's approved matrix.</em></p>
+<h3>ALARP</h3><p>ALARP means “As Low As Reasonably Practicable”. It involves reducing risk until further reduction would require sacrifice grossly disproportionate to the benefit, within the applicable legal and organisational framework. The exact legal interpretation varies by jurisdiction.</p>
+<ul><li>Identify reasonably practicable risk-reduction measures.</li><li>Consider recognised good practice and relevant standards.</li><li>Evaluate effectiveness, feasibility and proportionality.</li><li>Record why measures were adopted or rejected.</li><li>Obtain the required level of competent review and approval.</li></ul>
+</section>
+<section id="s12"><h2>12. Quantitative Risk Assessment (QRA) and Consequence Modelling</h2>
+<p>QRA estimates risk using numerical frequencies and consequence models. Depending on the study scope, it may assess individual risk, societal risk, risk contours, escalation potential or impacts on nearby populations and facilities.</p>
+<h3>Common QRA building blocks</h3><ol><li>Hazard and inventory identification.</li><li>Release scenario selection and frequency estimation.</li><li>Source-term modelling: release rate, duration, phase and conditions.</li><li>Dispersion, pool evaporation, fire, explosion or toxic-effect modelling as relevant.</li><li>Occupancy, vulnerability and ignition assumptions.</li><li>Risk calculation, sensitivity analysis and uncertainty review.</li><li>Risk-reduction options and documented decision-making.</li></ol>
+<h3>Typical consequence phenomena</h3><ul><li>Toxic dispersion and exposure.</li><li>Jet fire, pool fire and flash fire.</li><li>Vapour cloud explosion and overpressure.</li><li>BLEVE and fireball for applicable pressurised liquefied gases.</li><li>Thermal radiation, blast effects and domino escalation.</li></ul>
+<div class="info">QRA outputs are model-dependent. Results should be produced or reviewed by competent specialists using validated tools, appropriate source data and documented assumptions. Do not use generic model outputs as site-specific emergency distances.</div>
+</section>
+<section id="s13"><h2>13. Risk Controls and Hierarchy of Controls</h2>
+<p>Risk controls should be selected in a deliberate order, giving priority to measures that eliminate the hazard or reduce it at source. The hierarchy is a decision aid; the most effective combination depends on the scenario.</p>
+<table><tr><th>Level</th><th>Control approach</th><th>Process-industry example</th></tr><tr><td>1. Elimination</td><td>Remove the hazard or hazardous activity.</td><td>Remove an unnecessary hazardous transfer step.</td></tr><tr><td>2. Substitution</td><td>Replace with a less hazardous alternative.</td><td>Use a less hazardous solvent if technically feasible.</td></tr><tr><td>3. Engineering</td><td>Isolate people from the hazard or prevent the event.</td><td>Closed transfer, containment, engineered interlocks, suitable relief systems.</td></tr><tr><td>4. Administrative</td><td>Control how work is planned and performed.</td><td>Procedures, training, permit-to-work, access control and supervision.</td></tr><tr><td>5. PPE</td><td>Protect the individual from residual exposure.</td><td>Task-specific chemical protective clothing and respiratory protection.</td></tr></table>
+<p>For major accident hazards, prevention and mitigation should be engineered and assured wherever practicable. Administrative controls and PPE are important but vulnerable to human and organisational factors.</p>
+</section>
+<section id="s14"><h2>14. Risk Assessment Across the Process Lifecycle and MOC</h2>
+<p>Risk assessment is not a one-time project activity. It should be applied at suitable stages and revisited when information or conditions change.</p>
+<ul><li><strong>Concept/design:</strong> HAZID, layout review, inherently safer design and preliminary consequence assessment.</li><li><strong>Detailed design:</strong> HAZOP, hazardous area review, relief-system review and required protection-layer studies.</li><li><strong>Before start-up:</strong> PSSR verifies that design, procedures, training, equipment and safety-critical actions are ready.</li><li><strong>Operations:</strong> task risk assessment, permit review, operating envelope monitoring and periodic reassessment.</li><li><strong>Maintenance:</strong> equipment-specific hazards, isolation planning, simultaneous operations and temporary impairment reviews.</li><li><strong>Management of Change:</strong> assess changes to chemicals, process conditions, equipment, software, procedures, organisation and utilities before implementation.</li><li><strong>Decommissioning:</strong> residual inventory, contamination, stored energy, isolation, dismantling and waste hazards.</li></ul>
+<div class="note">A change that appears minor can alter reaction behaviour, relief load, material compatibility, control response or operator workload. Screen changes systematically and document the basis for the decision.</div>
+</section>
+<section id="s15"><h2>15. Chemical Plant Case Studies and Practical Scenarios</h2>
+<h3>Case A: Exothermic reaction temperature rise</h3><p><strong>Scenario:</strong> Reactor temperature rises beyond the expected profile during a batch.</p><p><strong>Assessment prompts:</strong> Could feed rate, concentration, catalyst condition, cooling performance, agitation, contamination or instrument error explain the deviation? What are the credible consequences? Which independent safeguards are available and verified?</p><p><strong>Learning:</strong> Review reaction calorimetry and safe operating limits, define abnormal operating response through approved procedures, verify cooling and emergency systems, and assess whether the protection layers are independent and suitable. Do not improvise operating changes during an abnormal event.</p>
+<h3>Case B: Solvent tanker unloading</h3><p><strong>Scenario:</strong> A transfer connection leaks during unloading.</p><p><strong>Hazards:</strong> Flammable vapour, static ignition, exposure, spill migration, vehicle movement and incorrect line-up.</p><p><strong>Learning:</strong> Use engineered transfer arrangements, verified connections and compatibility, bonding/earthing where required by design, controlled access, emergency isolation, suitable drainage containment and a site-approved unloading procedure. Confirm emergency response arrangements before the task.</p>
+<h3>Case C: Loss of utility during process operation</h3><p><strong>Scenario:</strong> Electrical power, instrument air or cooling utility is lost.</p><p><strong>Assessment:</strong> Determine the fail position of valves, effect on agitation and cooling, potential loss of containment, backup power/utility availability, alarm response and safe shutdown capability.</p><p><strong>Learning:</strong> Analyse utility failure as a credible initiating event. Verify fail-safe design, backup arrangements and procedures through engineering review and testing.</p>
+<h3>Case D: Temporary bypass of a protective function</h3><p><strong>Scenario:</strong> A protective trip is unavailable during maintenance.</p><p><strong>Assessment:</strong> Identify the affected scenarios, compensating measures, duration, approval authority, monitoring, communication and restoration verification.</p><p><strong>Learning:</strong> Apply the site's formal impairment/bypass management process. Do not normalise extended bypasses or operate outside approved conditions.</p>
+</section>
+<section id="s16"><h2>16. HIRA/HAZOP Quality Assurance and Site Implementation Checklist</h2>
+<div class="checklist" id="audit">
+<label><input type="checkbox"> Scope, boundaries, objectives and operating modes are clearly defined.</label>
+<label><input type="checkbox"> Current PFDs, P&amp;IDs, plot plans and process safety information are available.</label>
+<label><input type="checkbox"> Process chemistry, SDSs, material compatibility and reaction hazards are reviewed.</label>
+<label><input type="checkbox"> Normal, start-up, shutdown, cleaning and maintenance modes are considered.</label>
+<label><input type="checkbox"> Utilities, external events and interface hazards are included.</label>
+<label><input type="checkbox"> Competent multidisciplinary team and trained facilitator are appointed.</label>
+<label><input type="checkbox"> Causes and consequences are specific, credible and traceable.</label>
+<label><input type="checkbox"> Existing safeguards are verified, not merely assumed.</label>
+<label><input type="checkbox"> Risk criteria and matrix are approved and consistently applied.</label>
+<label><input type="checkbox"> Recommendations have owners, priorities and due dates.</label>
+<label><input type="checkbox"> Critical actions are closed or formally controlled before relevant start-up.</label>
+<label><input type="checkbox"> Drawings, procedures and training are updated after changes.</label>
+<label><input type="checkbox"> Assessment records are approved, retained and periodically reviewed.</label>
+<label><input type="checkbox"> Barrier impairments and temporary bypasses are controlled.</label>
+<label><input type="checkbox"> Lessons from incidents, near misses and audits are incorporated.</label>
+</div>
+<p><strong>Checklist progress:</strong> <span id="progress">0 of 15 completed</span></p>
+<h3>Technical interview questions with model answers</h3>
+<ol>
+<li><strong>What is the difference between a hazard and risk?</strong><br>A hazard is a source or condition with potential to cause harm. Risk considers the likelihood and consequence of a specified hazardous scenario.</li>
+<li><strong>What is the purpose of HAZOP?</strong><br>To systematically identify process deviations, credible causes, consequences, safeguards and recommendations using guidewords and a multidisciplinary team.</li>
+<li><strong>How is HAZID different from HAZOP?</strong><br>HAZID is generally a broad, high-level hazard identification review. HAZOP is a detailed, node-based examination of process deviations against design intent.</li>
+<li><strong>What is an independent protection layer?</strong><br>A safeguard that meets defined criteria for independence, effectiveness, auditability and dependability for the scenario being assessed.</li>
+<li><strong>What is the difference between FTA and ETA?</strong><br>FTA works backward from a top event to its causes. ETA follows an initiating event forward through protection success/failure branches to outcomes.</li>
+<li><strong>What is ALARP?</strong><br>Reducing risk as low as reasonably practicable, considering applicable legal duties, good practice and whether further risk reduction is reasonably justified.</li>
+<li><strong>Why is a risk matrix limited?</strong><br>It uses broad categories and can hide uncertainty or differences within a band. It supports prioritisation but does not replace scenario analysis or specialist assessment.</li>
+<li><strong>When is LOPA used?</strong><br>When a defined scenario needs a semi-quantitative review of initiating event frequency and qualifying independent protection layers.</li>
+<li><strong>What is residual risk?</strong><br>The risk remaining after controls have been implemented and their effectiveness has been verified.</li>
+<li><strong>When should a risk assessment be reviewed?</strong><br>When process or organisational changes occur, after relevant incidents, when new information emerges, and at the site's defined periodic review intervals.</li>
+</ol>
+</section>
+<section id="s17"><h2>17. Knowledge Assessment: 20 MCQs with Explanations</h2>
+<p>Select one answer for each question, then press <strong>Check My Score</strong>. The assessment is for learning and does not certify competence.</p>
+<div id="quiz"></div><button class="btn" onclick="gradeQuiz()">Check My Score</button> <button class="btn" onclick="resetQuiz()">Reset Quiz</button><div class="score" id="score"></div>
+</section>
+<section id="references"><h2>References and Further Reading</h2>
+<ul><li>IEC 61882, Hazard and operability studies (HAZOP studies): Application guide.</li><li>IEC 61511 series, Functional safety: Safety instrumented systems for the process industry sector.</li><li>IEC 31010, Risk management: Risk assessment techniques.</li><li>ISO 31000, Risk management: Guidelines.</li><li>CCPS, Guidelines for Hazard Evaluation Procedures.</li><li>CCPS, Guidelines for Risk Based Process Safety.</li><li>AIChE/CCPS guidance on Layer of Protection Analysis.</li><li>Relevant national legislation, site standards and approved corporate risk criteria.</li></ul>
+<div class="note"><strong>Technical disclaimer:</strong> This educational material is a general learning resource. It does not replace applicable laws, current standards, approved site procedures, competent engineering design, specialist studies or formal authorisation. Always use the current controlled documents and site-specific criteria.</div>
+</section>
+</main></div></div>
+<footer><strong>GURURAYOFHOPE PROCESS SAFETY ACADEMY</strong><br>Learn • Stay Safe • Save Lives<br><a href="process-safety.html">Return to Process Safety Knowledge Hub</a></footer>
+<script>
+const titles=[
+"Fundamentals of HIRA","Scope, Preparation and Team","HAZID","HAZOP","HIRA, JSA and Task Risk","What-if and Checklist Analysis","FMEA","FTA and ETA","Bow-Tie and Barriers","LOPA","Risk Matrix and ALARP","QRA and Consequence Modelling","Hierarchy of Controls","Lifecycle and MOC","Chemical Plant Case Studies","Quality Assurance and Checklist","Knowledge Assessment"
+];
+document.getElementById('toc').innerHTML=titles.map((t,i)=>`<a href="#s${i+1}">${String(i+1).padStart(2,'0')}. ${t}</a>`).join('');
+const checks=[...document.querySelectorAll('#audit input')];
+checks.forEach(c=>c.addEventListener('change',()=>{document.getElementById('progress').textContent=`${checks.filter(x=>x.checked).length} of ${checks.length} completed`;}));
+const questions=[
+["What does a hazard represent?",["A source or condition with potential to cause harm","Only an accident that has already happened","The financial cost of production","A completed safety audit"],0,"A hazard has the potential to cause harm; it does not need to have caused an incident."],
+["Risk is commonly assessed by considering:",["Only the number of workers","Likelihood and consequence","Only equipment age","Only PPE availability"],1,"Risk assessment considers the likelihood and consequence of a defined scenario."],
+["What is the primary purpose of HAZID?",["To calibrate instruments","To identify hazards at a broad or system level","To replace all inspections","To calculate batch yield"],1,"HAZID is a structured, broad hazard identification method."],
+["HAZOP examines deviations from:",["Design intent","Annual budget","Staff attendance","Purchase orders"],0,"HAZOP uses guidewords and process parameters to examine deviations from design intent."],
+["Which is a HAZOP guideword?",["More","Invoice","Warranty","Shift"],0,"More is a common guideword used with parameters such as flow, pressure or temperature."],
+["A HAZOP node is:",["A defined part of the process selected for study","A person who approves leave","A type of PPE","A maintenance store"],0,"A node is a bounded process section with a defined design intent."],
+["JSA/JHA is especially useful for:",["Breaking a specific job into steps and hazards","Determining company share price","Replacing equipment design","Approving product labels"],0,"Task analysis considers job steps, hazards, exposure and controls."],
+["FMEA focuses on:",["Failure modes and their effects","Only emergency evacuation","Only chemical purchasing","Only environmental permits"],0,"FMEA systematically examines how items or process steps can fail and the effects."],
+["FTA starts with:",["An undesirable top event","A training attendance sheet","A completed maintenance order","A product specification"],0,"Fault Tree Analysis is top-down and deductive, starting from a top event."],
+["ETA follows:",["An initiating event toward possible outcomes","A top event backward to basic causes","Only equipment purchase stages","Only audit findings"],0,"Event Tree Analysis follows an initiating event through success/failure branches."],
+["A Bow-Tie diagram places the top event between:",["Threats and consequences","Budget and revenue","Training and appraisal","Design and procurement"],0,"Preventive barriers are shown before the top event and mitigative barriers after it."],
+["LOPA is generally described as:",["A semi-quantitative scenario analysis","A visual housekeeping audit","A product quality test","A replacement for HAZOP"],0,"LOPA evaluates initiating event frequency and qualifying independent protection layers."],
+["An IPL must meet criteria for:",["Independence and effectiveness, among other defined requirements","Appearance only","Low purchase price only","Being mentioned in a procedure"],0,"An IPL must be suitable and sufficiently independent for the scenario; mere listing is not enough."],
+["ALARP stands for:",["As Low As Reasonably Practicable","Always Leave All Risk Present","Approved Level And Risk Plan","Automatic Limitation of Alarm Response"],0,"ALARP is a principle for reducing risk as low as reasonably practicable."],
+["A risk matrix is best used as:",["A prioritisation aid within a defined method","A guarantee that risk is zero","A substitute for engineering design","A way to avoid documenting assumptions"],0,"Matrices help prioritise but have limitations and do not replace detailed analysis."],
+["QRA may include:",["Frequency and consequence modelling","Only toolbox talk attendance","Only production cost","Only PPE inspection"],0,"QRA combines scenario frequencies and consequence/vulnerability analysis."],
+["Which control is highest in the traditional hierarchy?",["Elimination","PPE","Warning sign","Training"],0,"Elimination removes the hazard and is generally preferred over lower-level controls."],
+["Risk assessment should be revisited when:",["Relevant process or organisational changes occur","Only when a calendar year ends","Never after start-up","Only when production increases"],0,"Changes, incidents and new information can invalidate previous assumptions."],
+["A safeguard should be credited only when:",["Its function and suitability are verified","It appears in a meeting note","Someone believes it will work","It is painted a bright colour"],0,"Safeguard effectiveness, availability, independence and response requirements must be assessed."],
+["Residual risk means:",["Risk remaining after controls are implemented","Risk before any hazard is identified","A risk with no consequence","A risk that is automatically acceptable"],0,"Residual risk is the risk that remains after controls; it still requires evaluation and acceptance under site criteria."]
+];
+const quiz=document.getElementById('quiz');
+quiz.innerHTML=questions.map((q,i)=>`<div class="q" id="q${i}"><p>${i+1}. ${q[0]}</p>${q[1].map((a,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${String.fromCharCode(65+j)}. ${a}</label>`).join('')}<div class="feedback" id="f${i}"></div></div>`).join('');
+function gradeQuiz(){let score=0;questions.forEach((q,i)=>{const s=document.querySelector(`input[name="q${i}"]:checked`);const f=document.getElementById(`f${i}`);if(s&&Number(s.value)===q[2]){score++;f.textContent="Correct. "+q[3];f.style.color="#187347"}else{f.textContent="Correct answer: "+String.fromCharCode(65+q[2])+". "+q[1][q[2]]+". "+q[3];f.style.color="#a33"}});document.getElementById('score').textContent=`Your score: ${score} / ${questions.length} (${Math.round(score/questions.length*100)}%). Review the explanations for every question.`}
+function resetQuiz(){document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);document.querySelectorAll('.feedback').forEach(x=>x.textContent="");document.getElementById('score').textContent=""}
+</script>
+</body></html>
