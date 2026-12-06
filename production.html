@@ -1,282 +1,366 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Explore production excellence, OEE, KPI, Lean Manufacturing, Kaizen, Six Sigma, process optimization and manufacturing improvement.">
-<title>Production Excellence | GuruRayOfHope</title>
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;color:#26364a;line-height:1.7}
-a{text-decoration:none;color:inherit}
-header {
-    background: #07182d;
-    color: white;
-    padding: 0 3%;
-}
-
-.topbar {
-    max-width: 1250px;
-    min-height: 92px;
-    margin: auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-}
-
-.brand-link {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    text-decoration: none;
-    min-width: 230px;
-}
-
-.brand-link img {
-    width: 85px;
-    height: 85px;
-    object-fit: contain;
-    display: block;
-}
-
-.brand-text {
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-}
-
-.brand-text strong {
-    color: white;
-    font-size: 23px;
-}
-
-.brand-text span {
-    color: #e5b94f;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-.brand-text small {
-    color: #dbe5ef;
-    font-size: 11px;
-}
-
-#mainNav {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-}
-
-#mainNav a {
-    color: white;
-    font-size: 14px;
-    text-decoration: none;
-}
-
-#mainNav a:hover {
-    color: #e5b94f;
-}
-
-.menu-btn {
-    display: none;
-}
-.hero{background:linear-gradient(120deg,#07182d,#174267);color:white;padding:75px 7%}
-.hero small{color:#e5b94f;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:clamp(35px,5vw,52px);margin:14px 0}
-.hero p{max-width:760px;color:#dbe5ef;font-size:17px}
-.container{max-width:1150px;margin:auto;padding:65px 22px}
-.intro{background:#f3f6fa}
-h2{color:#102b49;font-size:29px;margin-bottom:15px}
-.heading{text-align:center;margin-bottom:35px}
-.heading p{color:#64748b;margin-top:8px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{border:1px solid #e1e8ef;border-radius:12px;padding:25px;background:white;transition:.2s}
-.card:hover{border-color:#d6a938;transform:translateY(-4px);box-shadow:0 10px 25px #10243b12}
-.icon{font-size:27px;margin-bottom:12px}
-.card h3{color:#102b49;font-size:18px;margin-bottom:9px}
-.card p{color:#64748b;font-size:14px;margin-bottom:13px}
-.card a{color:#9b741c;font-size:13px;font-weight:bold}
-.cta{background:#102b49;color:white;text-align:center;padding:55px 20px}
-.cta h2{color:white}
-.cta p{color:#d3dfeb;margin-bottom:20px}
-.btn{display:inline-block;background:#e5b94f;color:#10243b;padding:12px 23px;border-radius:6px;font-weight:bold}
-footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px}
-footer a{color:#e5b94f}
-@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:900px) {
-    .topbar {
-        flex-wrap: wrap;
-        padding: 12px 0;
-    }
-
-    .menu-btn {
-        display: block;
-        background: transparent;
-        color: white;
-        border: 1px solid #e5b94f;
-        border-radius: 5px;
-        font-size: 25px;
-        padding: 5px 12px;
-        cursor: pointer;
-    }
-
-    #mainNav {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 14px;
-        padding: 15px 0;
-    }
-
-    #mainNav.open {
-        display: flex;
-    }
-}
-
-@media(max-width:560px) {
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    .hero {
-        padding: 55px 22px;
-    }
-
-    .brand-link img {
-        width: 65px;
-        height: 65px;
-    }
-
-    .brand-text strong {
-        font-size: 18px;
-    }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Complete production and manufacturing excellence guide covering production planning, batch manufacturing, process optimization, OEE, KPIs, yield, cycle time, Lean, Six Sigma, quality, reliability and operational excellence.">
+  <meta name="keywords" content="production management, manufacturing excellence, production planning, batch manufacturing, chemical manufacturing, OEE, production KPI, process optimization, bottleneck analysis, batch cycle time, yield calculation, Lean Manufacturing, Kaizen, Six Sigma, DMAIC, root cause analysis, operational excellence">
+  <meta name="author" content="GuruRayOfHope Process Safety Academy">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#07182d">
+  <link rel="canonical" href="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/production.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Production & Manufacturing Excellence | GuruRayOfHope">
+  <meta property="og:description" content="A practical knowledge hub for production planning, batch operations, process optimization, OEE, KPIs and continuous improvement.">
+  <meta property="og:url" content="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/production.html">
+  <meta property="og:site_name" content="GuruRayOfHope Process Safety Academy">
+  <title>Production & Manufacturing Excellence | GuruRayOfHope Process Safety Academy</title>
+  <style>
+    :root{--navy:#07182d;--navy2:#102b49;--blue:#174267;--gold:#e5b94f;--ink:#26364a;--muted:#64748b;--pale:#f3f6fa;--line:#dfe7ef;--white:#fff;--green:#16724a}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:24px}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.7;background:#fff}
+    a{color:inherit;text-decoration:none}
+    button,input{font:inherit}
+    .site-header{background:var(--navy);color:#fff;padding:0 3%;position:relative;z-index:10}
+    .topbar{max-width:1280px;min-height:88px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:12px;min-width:225px}
+    .brand img{width:72px;height:72px;object-fit:contain}
+    .brand-copy{display:flex;flex-direction:column;line-height:1.35}
+    .brand-copy strong{font-size:21px;letter-spacing:.5px}
+    .brand-copy span{font-size:11px;letter-spacing:1.5px;color:var(--gold);font-weight:bold}
+    .brand-copy small{font-size:10px;color:#dbe5ef}
+    nav{display:flex;align-items:center;gap:15px}
+    nav a{font-size:13px;color:#fff;white-space:nowrap}
+    nav a:hover,nav a[aria-current="page"]{color:var(--gold)}
+    .menu-btn{display:none;background:transparent;color:#fff;border:1px solid var(--gold);border-radius:6px;padding:7px 12px;font-size:23px}
+    .hero{background:linear-gradient(120deg,#061426 0%,#102f50 58%,#1b5276 100%);color:#fff;padding:76px 6% 68px}
+    .hero-inner{max-width:1180px;margin:auto}
+    .eyebrow{font-size:12px;letter-spacing:3px;color:var(--gold);font-weight:bold}
+    h1{font-size:clamp(34px,5vw,58px);line-height:1.12;max-width:850px;margin:15px 0 18px}
+    .hero p{font-size:18px;color:#dbe5ef;max-width:820px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 19px;border-radius:7px;font-weight:bold;border:1px solid transparent;transition:.2s}
+    .btn-gold{background:var(--gold);color:#10243b}
+    .btn-outline{border-color:#b9c9d8;color:#fff}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+    .stats{max-width:1180px;margin:-25px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;position:relative}
+    .stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;text-align:center;box-shadow:0 8px 24px #10243b0b}
+    .stat strong{display:block;color:var(--navy2);font-size:23px}
+    .stat span{font-size:12px;color:var(--muted)}
+    .wrap{max-width:1180px;margin:auto;padding:64px 22px}
+    .soft{background:var(--pale)}
+    .section-head{text-align:center;max-width:800px;margin:0 auto 34px}
+    h2{font-size:clamp(25px,3vw,34px);line-height:1.25;color:var(--navy2);margin-bottom:12px}
+    .section-head p,.lead{color:var(--muted)}
+    h3{color:var(--navy2);font-size:20px;line-height:1.35;margin-bottom:10px}
+    h4{color:var(--navy2);font-size:16px;margin:17px 0 7px}
+    p{margin:0 0 12px}
+    ul,ol{padding-left:21px;margin:8px 0 13px}
+    li{margin:5px 0}
+    .intro-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:start}
+    .info-panel{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:22px}
+    .pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
+    .pill{background:#eaf0f6;color:#24415d;border-radius:30px;padding:6px 11px;font-size:12px;font-weight:bold}
+    .topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .topic{background:#fff;border:1px solid var(--line);border-radius:12px;padding:23px;display:flex;flex-direction:column;min-height:235px;box-shadow:0 4px 16px #10243b08}
+    .topic .emoji{font-size:27px;margin-bottom:10px}
+    .topic p{font-size:14px;color:var(--muted);flex:1}
+    .topic a{color:#8b6818;font-size:13px;font-weight:bold;align-self:flex-start;margin-top:8px}
+    .topic:hover{border-color:var(--gold);box-shadow:0 10px 24px #10243b12;transform:translateY(-2px)}
+    .searchbar{max-width:560px;margin:0 auto 25px}
+    .searchbar input{width:100%;border:1px solid #cbd5e1;border-radius:8px;padding:13px 15px;background:#fff}
+    .content-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .content-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:25px}
+    .content-card p,.content-card li{font-size:14px}
+    .formula{background:#f1f5f9;border:1px solid #dce5ed;border-radius:8px;padding:13px 15px;margin:12px 0;color:#102b49;font-weight:bold;overflow-wrap:anywhere}
+    .note{background:#fff8e6;border:1px solid #f0dca5;border-radius:8px;padding:14px 16px;font-size:14px;margin:14px 0}
+    .table-wrap{overflow-x:auto;margin:14px 0}
+    table{width:100%;border-collapse:collapse;min-width:570px;background:#fff}
+    th,td{border:1px solid var(--line);padding:11px 12px;text-align:left;font-size:13px;vertical-align:top}
+    th{background:#eaf0f6;color:var(--navy2)}
+    .steps{counter-reset:step;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:20px}
+    .step{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px}
+    .step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--navy2);color:#fff;font-weight:bold;margin-bottom:10px}
+    .step strong{display:block;color:var(--navy2);margin-bottom:5px}
+    .checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .check{display:flex;gap:10px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;font-size:14px}
+    .check input{margin-top:5px;accent-color:var(--green)}
+    .accordion{border:1px solid var(--line);border-radius:9px;background:#fff;margin:10px 0;overflow:hidden}
+    .accordion summary{cursor:pointer;padding:15px 18px;font-weight:bold;color:var(--navy2);list-style:none}
+    .accordion summary::-webkit-details-marker{display:none}
+    .accordion summary:after{content:"+";float:right;color:#9b741c;font-size:20px}
+    .accordion[open] summary:after{content:"−"}
+    .accordion .answer{padding:0 18px 16px;color:var(--muted);font-size:14px}
+    .cta{background:linear-gradient(120deg,#0a2038,#174267);color:#fff;text-align:center;padding:58px 20px}
+    .cta h2{color:#fff}
+    .cta p{color:#dbe5ef;max-width:720px;margin:0 auto 20px}
+    footer{background:#061222;color:#cbd5e1;text-align:center;padding:30px 15px;font-size:13px}
+    footer a{color:var(--gold)}
+    .backtop{position:fixed;right:17px;bottom:17px;width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#10243b;font-weight:bold;box-shadow:0 4px 14px #0003;z-index:5}
+    .hidden{display:none!important}
+    @media(max-width:1000px){nav{gap:9px}nav a{font-size:12px}.topic-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:850px){.topbar{flex-wrap:wrap;padding:10px 0}.menu-btn{display:block}nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:12px 0 18px}nav.open{display:flex}.intro-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.brand img{width:60px;height:60px}.brand-copy strong{font-size:17px}.brand-copy span{font-size:9px}.hero{padding:55px 22px}.stats{grid-template-columns:repeat(2,1fr)}.topic-grid,.content-grid,.checklist{grid-template-columns:1fr}.wrap{padding:48px 18px}.steps{grid-template-columns:1fr}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"EducationalOrganization",
+    "name":"GuruRayOfHope Process Safety Academy",
+    "url":"https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/",
+    "description":"Practical learning resources for process safety, industrial safety and manufacturing excellence."
+  }
+  </script>
 </head>
 <body>
-<header>
+<header class="site-header">
   <div class="topbar">
-
-    <a class="brand brand-link" href="index.html">
-      <img src="logo.png"
-           alt="GuruRayOfHope Process Safety Academy Logo">
-
-      <div class="brand-text">
-        <strong>GURURAYOFHOPE</strong>
-        <span>PROCESS SAFETY ACADEMY</span>
-        <small>Learn • Stay Safe • Save Lives</small>
-      </div>
+    <a class="brand" href="index.html" aria-label="GuruRayOfHope home">
+      <img src="logo.png" alt="GuruRayOfHope Process Safety Academy logo">
+      <span class="brand-copy"><strong>GURURAYOFHOPE</strong><span>PROCESS SAFETY ACADEMY</span><small>Learn • Stay Safe • Save Lives</small></span>
     </a>
-
-    <button class="menu-btn" id="menuBtn"
-            aria-label="Open navigation"
-            aria-expanded="false">☰</button>
-
-    <nav id="mainNav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="process-safety.html">Process Safety</a>
-      <a href="industrial-safety.html">Industrial Safety</a>
-      <a href="production.html">Production</a>
-      <a href="learning.html">Learning</a>
-      <a href="quiz.html">Quiz</a>
-      <a href="resources.html">Resources</a>
-      <a href="contact.html">Contact</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="process-safety.html">Process Safety</a>
+      <a href="industrial-safety.html">Industrial Safety</a><a href="production.html" aria-current="page">Production</a>
+      <a href="learning.html">Learning</a><a href="quiz.html">Quiz</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a>
     </nav>
-
   </div>
 </header>
 
-
+<main>
 <section class="hero">
-<small>MANUFACTURING & OPERATIONAL EXCELLENCE</small>
-<h1>Improve Processes. Increase Performance.</h1>
-<p>Explore practical manufacturing concepts, production systems and continuous improvement methods for better operational performance.</p>
+  <div class="hero-inner">
+    <div class="eyebrow">MANUFACTURING • PRODUCTION • OPERATIONAL EXCELLENCE</div>
+    <h1>Production Excellence Starts with Better Processes</h1>
+    <p>A practical knowledge hub for planning, batch manufacturing, process optimization, production performance, quality, reliability and continuous improvement. Learn the concepts, understand the calculations and apply structured problem-solving on the shop floor.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="#production-topics">Explore Production Topics ↓</a>
+      <a class="btn btn-outline" href="#kpi-calculations">Explore Key Calculations</a>
+    </div>
+  </div>
 </section>
 
-<section class="container intro">
-<h2>What Is Production Excellence?</h2>
-<p>Production Excellence focuses on improving manufacturing performance through effective planning, process optimization, quality management, equipment reliability and continuous improvement.</p>
-<p>It combines people, processes, technology and performance measurement to achieve safe, reliable and efficient operations.</p>
+<div class="stats" aria-label="Production knowledge areas">
+  <div class="stat"><strong>12+</strong><span>Core knowledge areas</span></div>
+  <div class="stat"><strong>OEE</strong><span>Performance measurement</span></div>
+  <div class="stat"><strong>DMAIC</strong><span>Structured improvement</span></div>
+  <div class="stat"><strong>PDCA</strong><span>Continuous improvement</span></div>
+</div>
+
+<section class="wrap">
+  <div class="intro-grid">
+    <div>
+      <h2>What Is Production & Manufacturing Excellence?</h2>
+      <p>Production excellence is the disciplined management of people, materials, equipment, methods, information and utilities to manufacture the required product safely, consistently, on time and at the expected quality and cost.</p>
+      <p>It is not only about increasing output. A strong production system balances <strong>Safety, Quality, Delivery, Cost, Productivity, Reliability and People</strong>. In chemical and pharmaceutical manufacturing, it also depends on process control, batch records, material traceability, equipment integrity and strict adherence to approved operating procedures.</p>
+      <div class="pill-row"><span class="pill">Safety First</span><span class="pill">Right First Time</span><span class="pill">Reliable Operations</span><span class="pill">Waste Reduction</span><span class="pill">People Development</span></div>
+    </div>
+    <aside class="info-panel">
+      <h3>Production Excellence Equation</h3>
+      <p><strong>Stable Process + Skilled People + Reliable Equipment + Quality Materials + Standard Work + Data-Based Decisions</strong></p>
+      <p class="lead">The goal is predictable, safe and efficient manufacturing, not short-term output at the expense of risk or quality.</p>
+      <a class="btn btn-gold" href="#daily-review">View Daily Production Review</a>
+    </aside>
+  </div>
 </section>
 
-<section class="container">
-<div class="heading">
-<h2>Explore Production & Excellence Topics</h2>
-<p>Build practical knowledge for modern manufacturing operations.</p>
-</div>
-<div class="cards">
-<article class="card">
-<div class="icon">🏭</div>
-<h3>Production Planning & Control</h3>
-<p>Understand production scheduling, resource planning, capacity and execution monitoring.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">⚙️</div>
-<h3>Process Optimization</h3>
-<p>Identify process losses, improve operating parameters and optimize manufacturing performance.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">📊</div>
-<h3>OEE & KPI</h3>
-<p>Learn Overall Equipment Effectiveness, availability, performance, quality and production indicators.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🔄</div>
-<h3>Lean Manufacturing</h3>
-<p>Understand value, waste elimination, flow, pull systems and continuous improvement.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">💡</div>
-<h3>Kaizen & 5S</h3>
-<p>Explore workplace organization, standardization and small-step improvement methods.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">📈</div>
-<h3>Six Sigma & DMAIC</h3>
-<p>Learn Define, Measure, Analyze, Improve and Control for data-driven problem solving.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🔍</div>
-<h3>Root Cause Analysis</h3>
-<p>Understand 5 Why, Fishbone analysis and systematic investigation of recurring problems.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🧮</div>
-<h3>Process Calculations</h3>
-<p>Explore material balance, yield, batch cycle time and basic manufacturing calculations.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🎯</div>
-<h3>Operational Excellence</h3>
-<p>Connect safety, quality, delivery, cost, people and continuous improvement.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-</div>
+<section class="wrap soft" id="production-topics">
+  <div class="section-head"><h2>Explore Production & Operational Excellence Topics</h2><p>Choose a subject to jump to its practical guide. Use the search box to find a topic quickly.</p></div>
+  <div class="searchbar"><input id="topicSearch" type="search" placeholder="Search topics: OEE, yield, bottleneck, Lean, batch..." aria-label="Search production topics"></div>
+  <div class="topic-grid" id="topicGrid">
+    <article class="topic" data-search="production planning control scheduling capacity material manpower"><div class="emoji">🏭</div><h3>Production Planning & Control</h3><p>Translate demand into a practical production plan with capacity, materials, manpower and schedule control.</p><a href="#planning">Explore topic →</a></article>
+    <article class="topic" data-search="batch manufacturing chemical batch process operation charging reaction filtration drying distillation"><div class="emoji">⚗️</div><h3>Batch Manufacturing & Process Operations</h3><p>Understand batch sequence, process parameters, equipment readiness, documentation and stage-wise control.</p><a href="#batch">Explore topic →</a></article>
+    <article class="topic" data-search="process optimization bottleneck cycle time constraints throughput"><div class="emoji">⚙️</div><h3>Process Optimization & Bottleneck Analysis</h3><p>Find constraints, quantify losses and improve throughput without compromising safe operating limits.</p><a href="#optimization">Explore topic →</a></article>
+    <article class="topic" data-search="oee availability performance quality manufacturing kpi"><div class="emoji">📊</div><h3>OEE & Manufacturing KPIs</h3><p>Measure availability, performance and quality, then convert results into improvement actions.</p><a href="#kpi-calculations">Explore topic →</a></article>
+    <article class="topic" data-search="lean manufacturing muda waste timwoods flow pull kanban"><div class="emoji">🔄</div><h3>Lean Manufacturing</h3><p>Identify non-value-added activities and improve flow, lead time, workplace organization and productivity.</p><a href="#lean">Explore topic →</a></article>
+    <article class="topic" data-search="kaizen 5s workplace organization sort set shine standardize sustain"><div class="emoji">💡</div><h3>Kaizen & 5S</h3><p>Build a disciplined workplace through small improvements, visual controls and standardization.</p><a href="#kaizen">Explore topic →</a></article>
+    <article class="topic" data-search="six sigma dmaic define measure analyze improve control variation"><div class="emoji">📈</div><h3>Six Sigma & DMAIC</h3><p>Reduce process variation and defects using a structured, data-driven improvement methodology.</p><a href="#six-sigma">Explore topic →</a></article>
+    <article class="topic" data-search="root cause analysis 5 why fishbone pareto investigation"><div class="emoji">🔍</div><h3>Root Cause Analysis</h3><p>Investigate deviations and recurring losses systematically instead of treating symptoms.</p><a href="#rca">Explore topic →</a></article>
+    <article class="topic" data-search="production calculations yield material balance batch cycle time capacity"><div class="emoji">🧮</div><h3>Production Calculations</h3><p>Understand yield, material balance, cycle time, capacity, productivity and loss calculations.</p><a href="#kpi-calculations">Explore topic →</a></article>
+    <article class="topic" data-search="equipment reliability maintenance breakdown preventive predictive"><div class="emoji">🛠️</div><h3>Equipment Reliability</h3><p>Improve equipment availability through preventive maintenance, defect elimination and coordination.</p><a href="#reliability">Explore topic →</a></article>
+    <article class="topic" data-search="quality management right first time deviation rejection rework cGMP"><div class="emoji">✅</div><h3>Quality Management</h3><p>Control process consistency, deviations, rework, rejection, traceability and right-first-time execution.</p><a href="#quality">Explore topic →</a></article>
+    <article class="topic" data-search="energy resource efficiency steam power water solvent utilities"><div class="emoji">♻️</div><h3>Energy & Resource Efficiency</h3><p>Track utilities and material consumption to reduce avoidable losses and environmental impact.</p><a href="#energy">Explore topic →</a></article>
+  </div>
+  <p id="noResults" class="note hidden">No matching topic found. Try a different keyword.</p>
+</section>
+
+<section class="wrap" id="planning">
+  <div class="section-head"><h2>1. Production Planning & Control</h2><p>Planning ensures that the right product is manufactured in the right quantity, at the right time, using available and approved resources.</p></div>
+  <div class="content-grid">
+    <article class="content-card"><h3>Key Elements of Planning</h3><ul><li><strong>Demand and order review:</strong> confirm product, quantity, due date and priority.</li><li><strong>Capacity planning:</strong> check equipment capacity, cycle time, campaign sequence and available production hours.</li><li><strong>Material planning:</strong> verify raw materials, packaging, solvents, catalysts and approved alternatives.</li><li><strong>Manpower planning:</strong> ensure trained operators, supervisors, analysts and maintenance support are available.</li><li><strong>Schedule preparation:</strong> sequence batches considering cleaning, changeover, equipment compatibility and dispatch needs.</li><li><strong>Execution monitoring:</strong> compare actual progress with the approved plan and escalate constraints early.</li></ul></article>
+    <article class="content-card"><h3>Daily Planning Questions</h3><ul><li>What is planned versus what is completed?</li><li>Which equipment is available, under maintenance or awaiting cleaning?</li><li>Are all materials released and available?</li><li>Are batch documents and process instructions approved and current?</li><li>What is the current bottleneck and its impact on the next schedule?</li><li>What actions, owners and deadlines are required?</li></ul><div class="note">A production schedule is a controlled plan. Do not bypass quality release, safety checks, maintenance clearance or approved process instructions to recover schedule delays.</div></article>
+  </div>
+</section>
+
+<section class="wrap soft" id="batch">
+  <div class="section-head"><h2>2. Batch Manufacturing & Process Operations</h2><p>Batch manufacturing is common in chemical and pharmaceutical plants. Each batch must follow an approved sequence with defined controls, records and acceptance criteria.</p></div>
+  <div class="steps">
+    <div class="step"><strong>Pre-start readiness</strong><p>Confirm equipment status, line clearance, cleaning status, utilities, instruments and approved documents.</p></div>
+    <div class="step"><strong>Material verification</strong><p>Verify identity, batch number, quantity, status and traceability before dispensing or charging.</p></div>
+    <div class="step"><strong>Controlled operation</strong><p>Follow approved sequence and limits for charging, reaction, transfer and separation.</p></div>
+    <div class="step"><strong>In-process checks</strong><p>Record required temperature, pressure, pH, level, flow, time and analytical results.</p></div>
+    <div class="step"><strong>Batch close-out</strong><p>Reconcile yield, complete records, report deviations and hand over equipment safely.</p></div>
+  </div>
+  <div class="content-grid" style="margin-top:22px">
+    <article class="content-card"><h3>Typical Batch Record Information</h3><ul><li>Product name, batch number and approved batch size</li><li>Equipment identification and line clearance status</li><li>Raw material names, quantities and lot numbers</li><li>Step-wise instructions and critical process parameters</li><li>Actual start/end times, operator entries and independent checks</li><li>In-process test results, yield, reconciliation and deviations</li></ul></article>
+    <article class="content-card"><h3>Critical Process Control Principles</h3><ul><li>Operate within approved process limits and validated ranges where applicable.</li><li>Use calibrated instruments and functioning alarms/interlocks.</li><li>Do not make unauthorized changes to sequence, set points or batch quantities.</li><li>Investigate abnormal trends and deviations through the site system.</li><li>Ensure safe transfer, containment, ventilation and waste handling.</li></ul><div class="note">For hazardous or reactive chemistry, process-specific operating limits and approved procedures always take precedence over generic learning material.</div></article>
+  </div>
+</section>
+
+<section class="wrap" id="optimization">
+  <div class="section-head"><h2>3. Process Optimization & Bottleneck Analysis</h2><p>Optimization improves the overall process, not just one isolated operation. A local speed increase may simply move the constraint to another stage.</p></div>
+  <div class="content-grid">
+    <article class="content-card"><h3>How to Identify a Bottleneck</h3><ol><li>Map every major process step and record actual start/end times.</li><li>Compare processing time, waiting time, cleaning time and changeover time.</li><li>Review equipment utilization, queue length and work-in-process.</li><li>Check repeated stoppages, quality holds, utility interruptions and maintenance delays.</li><li>Use verified historical data and operator observations to confirm the constraint.</li></ol></article>
+    <article class="content-card"><h3>Structured Improvement Approach</h3><ol><li><strong>Define:</strong> quantify the loss and define the scope.</li><li><strong>Measure:</strong> collect reliable batch and equipment data.</li><li><strong>Analyze:</strong> identify the dominant causes and variation.</li><li><strong>Improve:</strong> evaluate controlled, risk-assessed improvement options.</li><li><strong>Control:</strong> verify results and update approved documents if changes are authorized.</li></ol></article>
+  </div>
+  <div class="note"><strong>Example:</strong> If a batch stage repeatedly takes longer than the planned duration, separate actual process time from waiting, sampling, utility, transfer and interruption time. Use trends and records to identify the cause. Do not increase feed rate, temperature, pressure or other process settings without formal technical review and authorization.</div>
+</section>
+
+<section class="wrap soft" id="kpi-calculations">
+  <div class="section-head"><h2>4. OEE, Production KPIs & Practical Calculations</h2><p>KPIs turn operating data into a clear picture of performance. Definitions and time bases must be consistent across the plant.</p></div>
+  <div class="content-grid">
+    <article class="content-card"><h3>Overall Equipment Effectiveness (OEE)</h3><p>OEE combines three factors to show how effectively planned production time is used.</p><div class="formula">OEE = Availability × Performance × Quality</div><div class="formula">Availability = Operating Time ÷ Planned Production Time × 100</div><div class="formula">Performance = (Ideal Cycle Time × Total Output) ÷ Operating Time × 100</div><div class="formula">Quality = Good Output ÷ Total Output × 100</div><p>Use consistent units and an agreed definition of planned production time, ideal cycle time and good output.</p></article>
+    <article class="content-card"><h3>Example OEE Calculation</h3><p>Assume planned production time is 480 minutes, operating time is 420 minutes, performance is 90% and quality is 98%.</p><div class="formula">Availability = 420 ÷ 480 × 100 = 87.5%</div><div class="formula">OEE = 0.875 × 0.90 × 0.98 = 77.18%</div><p>This example is illustrative. For batch plants, define an appropriate ideal cycle or standard rate and account for product mix and campaign conditions.</p></article>
+    <article class="content-card"><h3>Yield & Material Balance</h3><div class="formula">Yield (%) = Actual Good Product ÷ Theoretical Product × 100</div><div class="formula">Material Balance = Input − Output − Accumulation − Losses (as applicable)</div><p>Compare actual yield with the approved theoretical basis. Reconcile samples, retained material, residues, recovered solvent, waste and inventory differences using site-approved rules.</p></article>
+    <article class="content-card"><h3>Batch Cycle Time & Capacity</h3><div class="formula">Batch Cycle Time = Batch End Time − Batch Start Time</div><div class="formula">Average Cycle Time = Total Batch Hours ÷ Number of Completed Batches</div><div class="formula">Theoretical Capacity = Available Production Time ÷ Standard Cycle Time × Batch Size</div><p>Capacity estimates must account for cleaning, changeovers, planned maintenance, quality release, product mix and other constraints.</p></article>
+  </div>
+  <div class="table-wrap">
+    <table><thead><tr><th>KPI</th><th>What it tells you</th><th>Typical review question</th></tr></thead><tbody>
+      <tr><td>Plan attainment</td><td>Actual production compared with approved plan</td><td>Which orders or batches missed the plan, and why?</td></tr>
+      <tr><td>Batch cycle time</td><td>Elapsed time for a defined batch boundary</td><td>Which stage contributes most to the delay?</td></tr>
+      <tr><td>First-pass quality</td><td>Output meeting requirements without rework</td><td>Where are repeat deviations or reprocessing occurring?</td></tr>
+      <tr><td>Yield</td><td>Actual good output against theoretical basis</td><td>Are losses measured, explained and reconciled?</td></tr>
+      <tr><td>Equipment availability</td><td>Time equipment is available for planned operation</td><td>What are the major downtime categories?</td></tr>
+      <tr><td>Energy intensity</td><td>Utility consumed per unit of output</td><td>Which process stage has unusually high consumption?</td></tr>
+    </tbody></table>
+  </div>
+</section>
+
+<section class="wrap" id="lean">
+  <div class="section-head"><h2>5. Lean Manufacturing</h2><p>Lean focuses on customer value, smooth flow and elimination of activities that consume resources without adding value.</p></div>
+  <div class="content-grid">
+    <article class="content-card"><h3>Common Forms of Waste</h3><ul><li><strong>Overproduction:</strong> making more or earlier than required.</li><li><strong>Waiting:</strong> idle time for people, equipment, materials or approvals.</li><li><strong>Transportation:</strong> unnecessary movement of materials.</li><li><strong>Over-processing:</strong> work beyond what the requirement needs.</li><li><strong>Inventory:</strong> excess raw material, work-in-process or finished goods.</li><li><strong>Motion:</strong> unnecessary movement by people.</li><li><strong>Defects:</strong> rejection, rework and correction.</li><li><strong>Unused talent:</strong> not involving employees' skills and ideas.</li></ul></article>
+    <article class="content-card"><h3>Lean Tools</h3><ul><li>Value Stream Mapping (VSM)</li><li>Standard Work and visual management</li><li>5S workplace organization</li><li>Kanban and pull systems where suitable</li><li>Line balancing and flow improvement</li><li>Quick changeover (SMED) where applicable</li><li>Daily management and problem-solving boards</li></ul><p>Apply Lean only after considering process safety, product quality, regulatory requirements and equipment limitations.</p></article>
+  </div>
+</section>
+
+<section class="wrap soft" id="kaizen">
+  <div class="section-head"><h2>6. Kaizen & 5S</h2><p>Kaizen means continuous improvement through employee involvement, observation and disciplined follow-up.</p></div>
+  <div class="content-grid">
+    <article class="content-card"><h3>The 5S Method</h3><ol><li><strong>Sort:</strong> remove unnecessary items.</li><li><strong>Set in Order:</strong> arrange required items for easy identification and access.</li><li><strong>Shine:</strong> clean and inspect the workplace.</li><li><strong>Standardize:</strong> establish visual standards and responsibilities.</li><li><strong>Sustain:</strong> maintain the system through audits and habits.</li></ol></article>
+    <article class="content-card"><h3>Kaizen Implementation</h3><ol><li>Observe the work and identify a specific problem.</li><li>Describe the current condition with facts or data.</li><li>Invite the people who perform the task to suggest improvements.</li><li>Assess risk, quality and feasibility before approval.</li><li>Implement through the site's change-control process where required.</li><li>Measure the result, standardize and share learning.</li></ol></article>
+  </div>
+</section>
+
+<section class="wrap" id="six-sigma">
+  <div class="section-head"><h2>7. Six Sigma & DMAIC</h2><p>Six Sigma uses data and structured analysis to reduce defects and process variation.</p></div>
+  <div class="steps">
+    <div class="step"><strong>Define</strong><p>Define the problem, customer requirement, scope and measurable objective.</p></div>
+    <div class="step"><strong>Measure</strong><p>Validate the measurement system and establish the baseline.</p></div>
+    <div class="step"><strong>Analyze</strong><p>Identify and verify the important causes of variation.</p></div>
+    <div class="step"><strong>Improve</strong><p>Develop, assess and validate improvement options.</p></div>
+    <div class="step"><strong>Control</strong><p>Monitor the improved process and sustain the gains.</p></div>
+  </div>
+  <p style="margin-top:20px">Useful tools include process mapping, Pareto charts, cause-and-effect diagrams, check sheets, control charts, capability analysis and designed experiments where appropriate.</p>
+</section>
+
+<section class="wrap soft" id="rca">
+  <div class="section-head"><h2>8. Root Cause Analysis & Problem Solving</h2><p>Effective RCA separates facts from assumptions and identifies system causes, not only the last action before an event.</p></div>
+  <div class="content-grid">
+    <article class="content-card"><h3>Common RCA Tools</h3><ul><li><strong>5 Why:</strong> repeatedly ask why until a verifiable system cause is found.</li><li><strong>Fishbone Diagram:</strong> organize possible causes under categories such as People, Method, Machine, Material, Measurement and Environment.</li><li><strong>Pareto Analysis:</strong> prioritize the few categories contributing most to the loss.</li><li><strong>Trend Analysis:</strong> compare process variables, alarms, downtime and quality history.</li><li><strong>Fault Tree:</strong> map combinations of failures that can lead to an undesired event.</li></ul></article>
+    <article class="content-card"><h3>Good Investigation Discipline</h3><ul><li>Preserve records, trends, samples and equipment evidence.</li><li>Build a clear timeline using verified information.</li><li>Interview people without blame and distinguish observation from interpretation.</li><li>Check procedure adequacy, training, workload, design and management systems.</li><li>Assign corrective actions with owners, due dates and effectiveness checks.</li></ul></article>
+  </div>
+</section>
+
+<section class="wrap" id="reliability">
+  <div class="section-head"><h2>9. Equipment Reliability & Maintenance Coordination</h2><p>Production and maintenance teams share responsibility for safe, reliable equipment and effective maintenance planning.</p></div>
+  <div class="content-grid">
+    <article class="content-card"><h3>Maintenance Approaches</h3><ul><li><strong>Breakdown maintenance:</strong> repair after failure.</li><li><strong>Preventive maintenance:</strong> planned tasks at defined intervals.</li><li><strong>Predictive maintenance:</strong> use condition data to identify deterioration.</li><li><strong>Condition-based maintenance:</strong> intervene when measured condition reaches an action threshold.</li><li><strong>Reliability improvement:</strong> eliminate recurring failure modes through engineering and RCA.</li></ul></article>
+    <article class="content-card"><h3>Production Handover to Maintenance</h3><ul><li>Describe the equipment symptom and operating history.</li><li>Identify process isolation and permit requirements through approved systems.</li><li>Communicate product, chemical and contamination hazards.</li><li>Agree equipment handover, maintenance completion and return-to-service checks.</li><li>Confirm guards, instruments, interlocks and protective devices are restored and verified as required.</li></ul><div class="note">Never treat a maintenance job as complete until the authorized return-to-service and pre-start checks are completed.</div></article>
+  </div>
+</section>
+
+<section class="wrap soft" id="quality">
+  <div class="section-head"><h2>10. Quality Management in Production</h2><p>Quality is built into each process step through approved instructions, trained people, verified materials and reliable measurements.</p></div>
+  <div class="content-grid">
+    <article class="content-card"><h3>Production Quality Controls</h3><ul><li>Use current approved SOPs, batch records and specifications.</li><li>Verify material identity, status, quantity and traceability.</li><li>Perform in-process checks at defined stages.</li><li>Maintain calibrated instruments and suitable sampling practices.</li><li>Record actual values and events accurately at the time of activity.</li><li>Report deviations, out-of-specification results and data integrity concerns promptly.</li></ul></article>
+    <article class="content-card"><h3>Quality Performance Measures</h3><ul><li>Right-first-time batch completion</li><li>Batch rejection and reprocessing rate</li><li>Deviation recurrence</li><li>Customer complaints and returns</li><li>Documentation errors and review observations</li><li>Corrective and preventive action effectiveness</li></ul></article>
+  </div>
+</section>
+
+<section class="wrap" id="energy">
+  <div class="section-head"><h2>11. Energy & Resource Efficiency</h2><p>Measure resource consumption against production output and investigate unusual changes before setting reduction targets.</p></div>
+  <div class="content-grid">
+    <article class="content-card"><h3>Resources to Monitor</h3><ul><li>Steam and thermal energy</li><li>Electricity and motor load</li><li>Cooling water and chilled water</li><li>Compressed air and nitrogen</li><li>Process water and cleaning water</li><li>Solvents, catalysts and other process materials</li><li>Wastewater, emissions and process residues</li></ul></article>
+    <article class="content-card"><h3>Useful Performance Indicators</h3><div class="formula">Specific Energy Consumption = Energy Used ÷ Good Production Output</div><div class="formula">Specific Water Consumption = Water Used ÷ Good Production Output</div><p>Compare like-for-like products, batches, campaigns and operating conditions. Consider product quality, safety, environmental compliance and equipment limits when evaluating savings.</p></article>
+  </div>
+</section>
+
+<section class="wrap soft" id="daily-review">
+  <div class="section-head"><h2>12. Daily Production Review & Shift Handover</h2><p>A short, fact-based review keeps the team aligned on output, constraints, quality, safety and actions.</p></div>
+  <div class="checklist">
+    <label class="check"><input type="checkbox"> Planned versus actual production reviewed</label>
+    <label class="check"><input type="checkbox"> Batch status and next-shift priorities confirmed</label>
+    <label class="check"><input type="checkbox"> Equipment availability and breakdowns reviewed</label>
+    <label class="check"><input type="checkbox"> Raw material and utility constraints checked</label>
+    <label class="check"><input type="checkbox"> Quality status, deviations and holds communicated</label>
+    <label class="check"><input type="checkbox"> Process abnormalities and safety observations discussed</label>
+    <label class="check"><input type="checkbox"> Maintenance jobs and equipment handovers reviewed</label>
+    <label class="check"><input type="checkbox"> Action owners and due dates recorded</label>
+  </div>
+  <div class="note">This checklist is a learning aid. Use your site's approved shift handover, production review and escalation formats.</div>
+</section>
+
+<section class="wrap">
+  <div class="section-head"><h2>Frequently Asked Questions</h2><p>Quick explanations of common production management concepts.</p></div>
+  <details class="accordion"><summary>What is the difference between production and productivity?</summary><div class="answer">Production is the quantity of goods manufactured. Productivity is the relationship between output and the resources used to produce it, such as labour hours, machine hours or material input.</div></details>
+  <details class="accordion"><summary>What is a bottleneck in manufacturing?</summary><div class="answer">A bottleneck is the process step or resource that constrains the throughput of the overall system. Improving a non-constraint may not increase total output.</div></details>
+  <details class="accordion"><summary>Why is batch cycle time important?</summary><div class="answer">It helps assess capacity, schedule reliability and process losses. It should be broken into process, waiting, sampling, transfer, cleaning and interruption time so the improvement opportunity is visible.</div></details>
+  <details class="accordion"><summary>Is higher OEE always the only production goal?</summary><div class="answer">No. OEE is one performance measure. Safety, product quality, compliance, delivery, cost, reliability and people performance must be considered together.</div></details>
+  <details class="accordion"><summary>Can production parameters be changed to reduce cycle time?</summary><div class="answer">Only through the site's authorized technical review and change-control process. Changes must be assessed for process safety, product quality, equipment capability, validation and regulatory requirements before implementation.</div></details>
 </section>
 
 <section class="cta">
-<h2>Make Every Process Better</h2>
-<p>Measure performance, solve problems and improve continuously.</p>
-<a class="btn" href="quiz.html">Test Your Knowledge</a>
+  <h2>Turn Production Data into Better Decisions</h2>
+  <p>Keep learning, measure the process, involve the people who do the work and verify every improvement. Safe and sustainable performance is the real measure of production excellence.</p>
+  <div class="hero-actions" style="justify-content:center">
+    <a class="btn btn-gold" href="quiz.html">Test Your Knowledge</a>
+    <a class="btn btn-outline" href="learning.html">Explore Learning Resources</a>
+    <a class="btn btn-outline" href="contact.html">Contact the Academy</a>
+  </div>
 </section>
+</main>
 
 <footer>
-<p><strong>GURURAYOFHOPE PROCESS SAFETY ACADEMY</strong></p>
-<p>Learn • Stay Safe • Save Lives</p>
-<p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a></p>
-<p>© 2026 GuruRayOfHope. All rights reserved.</p>
+  <p><strong>GURURAYOFHOPE PROCESS SAFETY ACADEMY</strong></p>
+  <p>Learn • Stay Safe • Save Lives</p>
+  <p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="process-safety.html">Process Safety</a> | <a href="industrial-safety.html">Industrial Safety</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a></p>
+  <p>© 2026 GuruRayOfHope. All rights reserved.</p>
 </footer>
+<a class="backtop" href="#" aria-label="Back to top">↑</a>
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+    menuBtn.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+  });
+  const topicSearch = document.getElementById('topicSearch');
+  const topicCards = [...document.querySelectorAll('.topic')];
+  const noResults = document.getElementById('noResults');
+  topicSearch.addEventListener('input', () => {
+    const query = topicSearch.value.trim().toLowerCase();
+    let visible = 0;
+    topicCards.forEach(card => {
+      const match = (card.innerText + ' ' + card.dataset.search).toLowerCase().includes(query);
+      card.classList.toggle('hidden', !match);
+      if (match) visible++;
+    });
+    noResults.classList.toggle('hidden', visible !== 0);
+  });
+</script>
 </body>
 </html>
