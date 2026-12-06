@@ -3,270 +3,316 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Explore industrial safety practices, PTW, LOTO, confined space safety, fire prevention, chemical handling and emergency response.">
-<title>Industrial Safety | GuruRayOfHope Academy</title>
+<meta name="description" content="Comprehensive industrial safety knowledge hub covering occupational safety, risk assessment, permit to work, LOTO, confined spaces, work at height, chemical safety, fire prevention, emergency response, inspections and incident learning.">
+<meta name="keywords" content="industrial safety, occupational health and safety, PTW, LOTO, confined space, work at height, chemical safety, fire safety, risk assessment, industrial hygiene">
+<meta name="author" content="GuruRayOfHope Process Safety Academy">
+<meta property="og:title" content="Industrial Safety Knowledge Hub | GuruRayOfHope">
+<meta property="og:description" content="Practical industrial safety guidance for workers, supervisors, engineers and safety professionals.">
+<meta property="og:type" content="website">
+<title>Industrial Safety Knowledge Hub | GuruRayOfHope Process Safety Academy</title>
 <style>
+:root{--navy:#07182d;--navy2:#12395d;--gold:#e5b94f;--ink:#24364b;--muted:#607086;--pale:#f3f6fa;--line:#dfe6ee;--white:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;color:#26364a;line-height:1.7}
-a{text-decoration:none;color:inherit}
-header{background:#07182d;color:white;padding:18px 5%}
-.brand{font-size:21px;font-weight:bold}
-.brand span{display:block;color:#e5b94f;font-size:10px;letter-spacing:2px}
-nav{display:flex;flex-wrap:wrap;gap:19px;margin-top:15px}
-nav a{font-size:13px;color:white}
-nav a:hover{color:#e5b94f}
-.hero{background:linear-gradient(120deg,#07182d,#174267);color:white;padding:75px 7%}
-.hero small{color:#e5b94f;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:clamp(35px,5vw,52px);margin:14px 0}
-.hero p{max-width:760px;color:#dbe5ef;font-size:17px}
-.container{max-width:1150px;margin:auto;padding:65px 22px}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{color:#102b49;font-size:30px}
-.heading p{color:#64748b;margin-top:8px}
-.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{border:1px solid #e1e8ef;border-radius:12px;padding:25px;background:white;transition:.2s}
-.card:hover{border-color:#d6a938;transform:translateY(-4px);box-shadow:0 10px 25px #10243b12}
-.icon{font-size:27px;margin-bottom:12px}
-.card h3{color:#102b49;font-size:18px;margin-bottom:9px}
-.card p{color:#64748b;font-size:14px;margin-bottom:13px}
-.card a{color:#9b741c;font-size:13px;font-weight:bold}
-.intro{background:#f3f6fa}
-.intro h2{color:#102b49;margin-bottom:15px;font-size:29px}
-.intro p{margin-bottom:14px}
-.notice{background:#fff7df;border-left:4px solid #d6a938;padding:20px;margin-top:25px;border-radius:6px}
-.cta{background:#102b49;color:white;text-align:center;padding:55px 20px}
-.cta h2{font-size:29px;margin-bottom:12px}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.72;background:#fff}
+a{color:inherit;text-decoration:none}
+.topbar{background:var(--navy);color:#fff;padding:12px 4%;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:94px}
+.brand-link{display:flex;align-items:center;gap:13px;flex-shrink:0}
+.brand-link img{width:68px;height:68px;object-fit:contain}
+.brand-text{display:flex;flex-direction:column;gap:2px}
+.brand-text strong{font-size:21px;letter-spacing:.5px}
+.brand-text span{font-size:11px;color:var(--gold);letter-spacing:2px;font-weight:bold}
+.brand-text small{font-size:11px;color:#dbe5ef}
+#mainNav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:15px}
+#mainNav a{font-size:12px;color:#fff}
+#mainNav a:hover{color:var(--gold)}
+.menu-btn{display:none;background:transparent;color:#fff;border:1px solid #718096;border-radius:6px;padding:7px 11px;font-size:22px}
+.hero{background:linear-gradient(120deg,#07182d,#174267);color:#fff;padding:72px max(7%,calc((100% - 1120px)/2))}
+.hero small{color:var(--gold);letter-spacing:3px;font-weight:bold}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.15;margin:13px 0 17px}
+.hero p{max-width:800px;color:#dbe5ef;font-size:17px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-meta span{border:1px solid #6d8298;border-radius:30px;padding:5px 12px;font-size:12px;color:#e6edf5}
+.container{max-width:1160px;margin:auto;padding:58px 22px}
+.section-heading{text-align:center;margin-bottom:30px}
+.section-heading h2{color:var(--navy2);font-size:clamp(25px,3vw,32px);line-height:1.25}
+.section-heading p{color:var(--muted);margin-top:8px}
+.intro{background:var(--pale)}
+.intro h2{color:var(--navy2);font-size:29px;margin-bottom:14px}
+.intro p{margin:0 0 13px}
+.notice{background:#fff7df;border-left:4px solid var(--gold);padding:17px 19px;margin-top:20px;border-radius:6px}
+.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.quick-link{border:1px solid var(--line);border-radius:9px;padding:14px;background:#fff;font-weight:bold;font-size:13px;color:var(--navy2);transition:.2s}
+.quick-link:hover{border-color:var(--gold);transform:translateY(-2px)}
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.card{border:1px solid var(--line);border-radius:12px;padding:22px;background:#fff;transition:.2s}
+.card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 9px 22px #10243b12}
+.icon{font-size:26px;margin-bottom:8px}
+.card h3{font-size:17px;color:var(--navy2);margin-bottom:7px;line-height:1.35}
+.card p{font-size:13px;color:var(--muted);margin-bottom:12px}
+.card a,.text-link{font-size:13px;font-weight:bold;color:#956d13}
+.detail-section{border-top:1px solid var(--line)}
+.detail-section:nth-of-type(even){background:#fafbfd}
+.detail-section h2{font-size:27px;color:var(--navy2);margin-bottom:12px}
+.detail-section h3{font-size:18px;color:var(--navy2);margin:20px 0 8px}
+.detail-section p{margin:0 0 12px}
+.detail-section ul,.detail-section ol{padding-left:22px;margin:8px 0 15px}
+.detail-section li{margin:5px 0}
+.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:start}
+.info-panel{background:var(--pale);border:1px solid var(--line);border-radius:10px;padding:20px}
+.info-panel h3{margin-top:0}
+.callout{background:#eef5fb;border-left:4px solid #2f6f9f;padding:15px 18px;border-radius:5px;margin:17px 0}
+.warning{background:#fff2ef;border-left:4px solid #c34c39;padding:15px 18px;border-radius:5px;margin:17px 0}
+.check-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.check-item{background:#fff;border:1px solid var(--line);border-radius:8px;padding:13px;font-size:14px}
+.table-wrap{overflow-x:auto;margin:15px 0}
+table{width:100%;border-collapse:collapse;min-width:620px;background:#fff}
+th,td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top;font-size:13px}
+th{background:var(--navy2);color:#fff}
+tr:nth-child(even) td{background:#f8fafc}
+.cta{background:var(--navy2);color:#fff;text-align:center;padding:52px 20px}
+.cta h2{font-size:29px;margin-bottom:10px}
 .cta p{color:#d3dfeb;margin-bottom:20px}
-.btn{display:inline-block;background:#e5b94f;color:#10243b;padding:12px 23px;border-radius:6px;font-weight:bold}
-footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px}
-footer a{color:#e5b94f}
-@media(max-width:850px){.topics{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){
-.topics{grid-template-columns:1fr}
-nav{gap:12px}
-nav a{font-size:12px}
-.hero{padding:55px 22px}
-}
-  
-/* Header Logo and Brand Alignment Fix */
-.topbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  min-height: 90px;
-  padding: 10px 3%;
-}
-
-.brand-link {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
-  flex-shrink: 0;
-}
-
-.brand-link img {
-  width: 70px !important;
-  height: 70px !important;
-  max-width: 70px;
-  object-fit: contain;
-  display: block;
-}
-
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.brand-text strong {
-  font-size: 22px;
-  color: #ffffff;
-}
-
-.brand-text span {
-  font-size: 12px;
-  color: #e5b94f;
-  letter-spacing: 2px;
-}
-
-.brand-text small {
-  font-size: 11px;
-  color: #dbe5ef;
-}
-
-#mainNav {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-}
-
-@media (max-width: 900px) {
-  .topbar {
-    flex-wrap: wrap;
-  }
-
-  #mainNav {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
-  
-/* Desktop and Mobile Menu Correction */
-
-.menu-btn {
-  display: none !important;
-}
-
-#mainNav {
-  display: flex !important;
-  flex-direction: row;
-  align-items: center;
-  gap: 22px;
-}
-
-@media (max-width: 900px) {
-  .menu-btn {
-    display: block !important;
-  }
-
-  #mainNav {
-    display: none !important;
-    flex-direction: column;
-    align-items: flex-start;
-    width: 100%;
-  }
-
-  #mainNav.open {
-    display: flex !important;
-  }
-}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:11px 22px;border-radius:6px;font-weight:bold}
+footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px;font-size:13px}
+footer a{color:var(--gold)}
+.backtop{display:inline-block;margin-top:18px;color:#956d13;font-weight:bold;font-size:13px}
+@media(max-width:980px){.topbar{flex-wrap:wrap}.menu-btn{display:block}#mainNav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:12px 0 5px}#mainNav.open{display:flex}.quick-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.topic-grid{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}.check-grid{grid-template-columns:1fr}.hero{padding:52px 22px}.container{padding:43px 18px}}
+@media(max-width:480px){.topic-grid{grid-template-columns:1fr}.quick-grid{grid-template-columns:repeat(2,1fr)}.brand-link img{width:56px;height:56px}.brand-text strong{font-size:17px}.brand-text span{font-size:9px}.brand-text small{font-size:10px}}
 </style>
 </head>
 <body>
-
-<header>
-  <div class="topbar">
-
-    <a class="brand brand-link" href="index.html">
-      <img
-        src="logo.png"
-        alt="GuruRayOfHope Process Safety Academy Logo">
-
-      <div class="brand-text">
-        <strong>GURURAYOFHOPE</strong>
-        <span>PROCESS SAFETY ACADEMY</span>
-        <small>Learn • Stay Safe • Save Lives</small>
-      </div>
-    </a>
-
-    <button class="menu-btn" id="menuBtn"
-      aria-label="Open navigation"
-      aria-expanded="false">☰</button>
-
-    <nav id="mainNav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="process-safety.html">Process Safety</a>
-      <a href="industrial-safety.html">Industrial Safety</a>
-      <a href="production.html">Production</a>
-      <a href="learning.html">Learning</a>
-      <a href="quiz.html">Quiz</a>
-      <a href="resources.html">Resources</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-
-  </div>
+<header class="topbar">
+  <a class="brand-link" href="index.html">
+    <img src="logo.png" alt="GuruRayOfHope Process Safety Academy Logo">
+    <span class="brand-text"><strong>GURURAYOFHOPE</strong><span>PROCESS SAFETY ACADEMY</span><small>Learn • Stay Safe • Save Lives</small></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="mainNav" aria-label="Main navigation">
+    <a href="index.html">Home</a><a href="about.html">About Us</a><a href="process-safety.html">Process Safety</a>
+    <a href="industrial-safety.html">Industrial Safety</a><a href="production.html">Production</a><a href="learning.html">Learning</a>
+    <a href="quiz.html">Quiz</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a>
+  </nav>
 </header>
 
 <section class="hero">
-<small>INDUSTRIAL SAFETY KNOWLEDGE HUB</small>
-<h1>Every Safe Action Matters</h1>
-<p>Explore practical workplace safety knowledge, safe work systems and accident prevention practices for industrial environments.</p>
+  <small>INDUSTRIAL SAFETY KNOWLEDGE HUB</small>
+  <h1>Industrial Safety: From Hazard Awareness to Safe Work Execution</h1>
+  <p>A practical learning hub covering workplace risk control, occupational health, safe work systems, equipment safety, chemical handling and emergency preparedness for workers, operators, supervisors, engineers and safety professionals.</p>
+  <div class="hero-meta"><span>Hazard Recognition</span><span>Risk Control</span><span>Safe Work Systems</span><span>Incident Prevention</span></div>
 </section>
 
-<section class="container intro">
-<h2>Understanding Industrial Safety</h2>
-<p>Industrial Safety focuses on identifying workplace hazards, controlling risks and preventing injuries, occupational illnesses and property damage.</p>
-<p>Effective safety management requires competent people, safe equipment, proper procedures, supervision and active participation from everyone at the workplace.</p>
-<div class="notice"><strong>Safety Reminder:</strong> Always follow approved site procedures, risk assessments, permits and applicable legal requirements before performing hazardous work.</div>
+<section class="intro">
+<div class="container">
+  <h2>Understanding Industrial Safety</h2>
+  <p>Industrial safety is the application of engineering controls, safe work practices, competent supervision and effective management systems to prevent work-related injuries, occupational illnesses, fires, equipment damage and other unwanted events.</p>
+  <p>A strong safety system does not depend only on PPE or individual caution. It begins with identifying hazards, assessing risk, eliminating or reducing exposure, maintaining equipment, planning work and verifying that controls remain effective throughout the task.</p>
+  <div class="notice"><strong>Critical safety reminder:</strong> This knowledge hub supports learning. Always follow the latest approved site procedures, task risk assessment, permit conditions, equipment instructions and applicable legal requirements. Stop work and seek competent guidance whenever conditions differ from the approved plan.</div>
+</div>
 </section>
 
-<section class="container">
-<div class="heading">
-<h2>Explore Industrial Safety Topics</h2>
-<p>Learn essential safety practices for daily industrial operations.</p>
+<section class="container" id="topics">
+  <div class="section-heading"><h2>Explore Industrial Safety Topics</h2><p>Select a subject to study its purpose, key controls and practical field requirements.</p></div>
+  <div class="topic-grid">
+    <article class="card"><div class="icon">🧭</div><h3>Safety Fundamentals & Culture</h3><p>Safety principles, responsibilities, leadership, worker participation and learning culture.</p><a href="#fundamentals">Study topic →</a></article>
+    <article class="card"><div class="icon">⚠️</div><h3>Hazard Identification & Risk Assessment</h3><p>Hazard spotting, risk ranking, hierarchy of controls, JSA and dynamic risk review.</p><a href="#risk">Study topic →</a></article>
+    <article class="card"><div class="icon">📋</div><h3>Permit to Work System</h3><p>Work authorization, permit coordination, isolation checks, handover and closure.</p><a href="#ptw">Study topic →</a></article>
+    <article class="card"><div class="icon">🔒</div><h3>LOTO & Energy Isolation</h3><p>Electrical, mechanical, hydraulic, pneumatic, thermal and stored-energy control.</p><a href="#loto">Study topic →</a></article>
+    <article class="card"><div class="icon">🧑‍🚒</div><h3>Confined Space Safety</h3><p>Entry assessment, atmospheric testing, attendant duties and rescue readiness.</p><a href="#confined">Study topic →</a></article>
+    <article class="card"><div class="icon">🪜</div><h3>Work at Height</h3><p>Fall prevention, access systems, fall protection, dropped objects and rescue plans.</p><a href="#height">Study topic →</a></article>
+    <article class="card"><div class="icon">🔥</div><h3>Fire & Hot Work Safety</h3><p>Ignition control, fire watch, hot-work authorization and emergency readiness.</p><a href="#fire">Study topic →</a></article>
+    <article class="card"><div class="icon">☣️</div><h3>Chemical Handling & Storage</h3><p>SDS, compatibility, transfer operations, exposure prevention and spill control.</p><a href="#chemical">Study topic →</a></article>
+    <article class="card"><div class="icon">⚙️</div><h3>Machine & Equipment Safety</h3><p>Machine guarding, rotating equipment, lifting tools and safe maintenance.</p><a href="#machine">Study topic →</a></article>
+    <article class="card"><div class="icon">🦺</div><h3>PPE & Occupational Hygiene</h3><p>PPE selection, exposure assessment, ergonomics, noise, heat and health protection.</p><a href="#ppe">Study topic →</a></article>
+    <article class="card"><div class="icon">🚨</div><h3>Emergency Response</h3><p>Alarm response, evacuation, communication, drills, first aid and incident command.</p><a href="#emergency">Study topic →</a></article>
+    <article class="card"><div class="icon">🔍</div><h3>Inspection & Incident Learning</h3><p>Safety observations, near misses, investigations, corrective actions and audits.</p><a href="#inspection">Study topic →</a></article>
+    <article class="card"><div class="icon">⚡</div><h3>Electrical Safety</h3><p>Electrical isolation, inspection, temporary supplies and shock prevention.</p><a href="#electrical">Study topic →</a></article>
+    <article class="card"><div class="icon">🏗️</div><h3>Lifting & Material Handling</h3><p>Lifting plans, rigging checks, load control and manual handling ergonomics.</p><a href="#lifting">Study topic →</a></article>
+    <article class="card"><div class="icon">📊</div><h3>Safety Management & KPIs</h3><p>Training, contractor safety, audit systems, leading and lagging indicators.</p><a href="#management">Study topic →</a></article>
+  </div>
+</section>
+
+<section class="container" id="quick-reference">
+  <div class="section-heading"><h2>Quick Reference Guide</h2><p>Jump directly to commonly used safe work systems and field controls.</p></div>
+  <div class="quick-grid">
+    <a class="quick-link" href="#ptw">Permit to Work</a><a class="quick-link" href="#loto">LOTO</a>
+    <a class="quick-link" href="#confined">Confined Space</a><a class="quick-link" href="#height">Work at Height</a>
+    <a class="quick-link" href="#fire">Hot Work & Fire Watch</a><a class="quick-link" href="#chemical">Chemical Transfer</a>
+    <a class="quick-link" href="#electrical">Electrical Safety</a><a class="quick-link" href="#lifting">Lifting Operations</a>
+  </div>
+</section>
+
+<section class="detail-section" id="fundamentals"><div class="container">
+<h2>1. Industrial Safety Fundamentals and Safety Culture</h2>
+<div class="two-col"><div>
+<p>Industrial safety is a shared responsibility supported by clear leadership, competent people, safe plant design, effective procedures and continuous learning. Every person has a role in identifying unsafe conditions and preventing harm.</p>
+<h3>Core principles</h3><ul>
+<li>Identify hazards before starting work and reassess when conditions change.</li>
+<li>Apply the hierarchy of controls, prioritizing elimination and engineering controls over reliance on PPE.</li>
+<li>Use only equipment for which the person is trained and authorized.</li>
+<li>Report near misses, unsafe conditions and control failures promptly.</li>
+<li>Never bypass guards, interlocks or safety devices without an approved management process.</li>
+<li>Stop work when the task cannot be completed within the approved controls.</li>
+</ul></div><aside class="info-panel"><h3>Hierarchy of Controls</h3><ol><li><strong>Elimination:</strong> Remove the hazard.</li><li><strong>Substitution:</strong> Replace it with a lower-risk option.</li><li><strong>Engineering:</strong> Isolate people from the hazard.</li><li><strong>Administrative:</strong> Procedures, training, scheduling and supervision.</li><li><strong>PPE:</strong> Protect the individual from remaining exposure.</li></ol><p>Use multiple layers where one control alone is insufficient.</p></aside></div>
+</div></section>
+
+<section class="detail-section" id="risk"><div class="container">
+<h2>2. Hazard Identification and Risk Assessment</h2>
+<p>Hazard identification is the systematic recognition of anything with the potential to cause injury, illness, environmental harm or property damage. Risk assessment considers the likelihood and consequence of harm, taking existing controls into account.</p>
+<h3>Common methods</h3><ul><li>Workplace inspection and safety observation</li><li>Job Safety Analysis (JSA) or Job Hazard Analysis (JHA)</li><li>Task risk assessment and pre-job briefing</li><li>What-if review, checklist review and structured team assessment</li><li>Change review when equipment, material, process or work conditions change</li></ul>
+<h3>Practical risk assessment sequence</h3><ol><li>Define the job scope and task steps.</li><li>Identify hazards for each step, including simultaneous operations.</li><li>Identify who may be exposed and how.</li><li>Evaluate risk using the site's approved matrix.</li><li>Select controls using the hierarchy of controls.</li><li>Assign responsible persons and verify controls at the job site.</li><li>Review the assessment if conditions change or an unexpected hazard appears.</li></ol>
+<div class="callout"><strong>Field example:</strong> Before opening a chemical line, verify the line identity, process contents, pressure and temperature status, isolation method, draining and flushing requirements, residual chemical hazards, PPE, containment and emergency arrangements through the approved site procedure.</div>
+</div></section>
+
+<section class="detail-section" id="ptw"><div class="container">
+<h2>3. Permit to Work (PTW) System</h2>
+<p>A Permit to Work is a formal communication and authorization system used to control specified hazardous or non-routine work. A permit does not make a job safe by itself. Safety depends on correct hazard assessment, effective isolation, field verification, competent execution and coordination.</p>
+<h3>Typical permit categories</h3><ul><li>Hot work permit</li><li>Cold work permit</li><li>Confined space entry permit</li><li>Electrical work permit</li><li>Work at height permit</li><li>Excavation or ground disturbance permit</li><li>Line breaking or equipment opening authorization</li><li>Radiography permit, where applicable</li></ul>
+<h3>Permit lifecycle</h3><ol><li>Define scope, location, equipment and work period.</li><li>Conduct task risk assessment and identify SIMOPS conflicts.</li><li>Identify required isolations, draining, purging, testing and barriers.</li><li>Verify conditions at the worksite with the issuing and performing authorities.</li><li>Conduct toolbox talk and confirm worker understanding.</li><li>Monitor conditions and suspend the permit if the job or plant condition changes.</li><li>At completion, account for people and tools, reinstate equipment through the approved process and formally close the permit.</li></ol>
+<div class="warning"><strong>Do not:</strong> Start work on an expired, incomplete or mismatched permit. Never treat a permit signature as a substitute for physical verification of field conditions.</div>
+</div></section>
+
+<section class="detail-section" id="loto"><div class="container">
+<h2>4. Lockout Tagout (LOTO) and Energy Isolation</h2>
+<p>LOTO prevents unexpected energization, start-up or release of stored energy while people are installing, inspecting, cleaning or maintaining equipment. The isolation method must be suitable for the equipment and the site-approved energy control procedure.</p>
+<h3>Energy sources to consider</h3><ul><li>Electrical power and capacitors</li><li>Mechanical movement, rotating parts, springs and counterweights</li><li>Hydraulic and pneumatic pressure</li><li>Steam, hot liquids, thermal energy and cryogenic fluids</li><li>Gravity, suspended loads and elevated components</li><li>Process chemicals, pressure, vacuum and trapped material</li></ul>
+<h3>General LOTO workflow</h3><ol><li>Identify all energy sources and affected equipment.</li><li>Notify affected personnel and shut down using the normal procedure.</li><li>Isolate each energy source using approved isolation devices.</li><li>Apply personal locks and tags according to site rules.</li><li>Release, restrain or otherwise control stored energy.</li><li>Verify the zero-energy state using the approved test or try method.</li><li>Perform the work while maintaining isolation integrity.</li><li>After work, inspect the area, account for personnel and tools, remove locks under the approved rules and restore energy in a controlled manner.</li></ol>
+<div class="callout"><strong>Critical point:</strong> A stop button, selector switch, DCS command or interlock is not automatically an energy-isolating device. Use the designated physical isolation points and approved verification method.</div>
+</div></section>
+
+<section class="detail-section" id="confined"><div class="container">
+<h2>5. Confined Space Safety</h2>
+<p>A confined space may have restricted entry or exit, is not designed for continuous occupancy and may contain serious atmospheric, engulfment, mechanical or other hazards. Entry must be controlled under the applicable legal requirements and site procedure.</p>
+<h3>Key hazards</h3><ul><li>Oxygen deficiency or oxygen enrichment</li><li>Flammable or explosive atmosphere</li><li>Toxic gases or vapours</li><li>Engulfment, flooding or unexpected material entry</li><li>Heat stress, poor access, mechanical movement and electrical hazards</li></ul>
+<h3>Essential safeguards</h3><ul><li>Identify and isolate all connected process, mechanical and electrical sources.</li><li>Drain, clean, purge or ventilate only by approved methods suitable for the material and equipment.</li><li>Test the atmosphere with a suitable, calibrated instrument by a competent person, at appropriate levels and intervals.</li><li>Specify acceptable entry conditions and continuous or periodic monitoring as required by the risk assessment.</li><li>Provide a trained attendant, reliable communication and an entry log.</li><li>Prepare a site-specific rescue plan with suitable equipment and trained responders before entry.</li></ul>
+<div class="warning"><strong>Never attempt an improvised rescue entry.</strong> An unprotected rescuer can become another casualty. Activate the planned rescue response and follow the site emergency procedure.</div>
+</div></section>
+
+<section class="detail-section" id="height"><div class="container">
+<h2>6. Work at Height and Fall Prevention</h2>
+<p>Work at height includes work where a person could fall and suffer injury. The preferred approach is to avoid work at height where reasonably practicable, then prevent falls, and finally minimize the distance and consequences of a fall.</p>
+<h3>Key controls</h3><ul><li>Plan the task and select suitable access equipment such as a properly erected scaffold or appropriate platform.</li><li>Inspect ladders, scaffolds, platforms, guardrails and fall protection equipment before use and at required intervals.</li><li>Use certified anchorage and compatible fall protection systems selected by competent persons.</li><li>Protect openings and edges; barricade areas below where objects may fall.</li><li>Secure tools and materials against dropping.</li><li>Consider weather, wind, lighting, electrical proximity and rescue arrangements.</li><li>Ensure workers are trained and medically fit where required by site rules.</li></ul>
+<div class="callout"><strong>Rescue planning:</strong> A fall arrest system may prevent a person from hitting the ground, but suspension after a fall creates a serious emergency. A practical rescue plan and capable rescue arrangements must be ready before the work begins.</div>
+</div></section>
+
+<section class="detail-section" id="fire"><div class="container">
+<h2>7. Fire Prevention, Hot Work and Fire Watch</h2>
+<p>Fire requires fuel, oxygen and an ignition source. Industrial fire prevention focuses on controlling these elements, preventing leaks and accumulation, maintaining detection and protection systems and preparing people to respond.</p>
+<h3>Hot work controls</h3><ul><li>Obtain the required hot work authorization and complete the task risk assessment.</li><li>Identify combustible materials, flammable vapours, connected lines and adjacent areas.</li><li>Isolate, drain, clean or gas-test equipment as specified by the approved procedure.</li><li>Provide suitable fire extinguishers and a trained fire watch where required.</li><li>Protect drains, openings and nearby equipment from sparks and hot slag.</li><li>Stop work if gas-test results, process conditions or surrounding activities change.</li><li>Complete post-work fire watch for the period specified by the site procedure.</li></ul>
+<h3>Fire response principles</h3><p>Raise the alarm, notify the control room or emergency team, follow the site emergency plan and evacuate when instructed. Only trained and authorized persons should attempt incipient-stage firefighting when a safe escape route is maintained.</p>
+</div></section>
+
+<section class="detail-section" id="chemical"><div class="container">
+<h2>8. Chemical Handling, Storage and Transfer Safety</h2>
+<p>Chemical hazards may include toxicity, corrosivity, flammability, reactivity, oxidizing properties, pressure and environmental harm. Safe handling requires knowledge of the material, compatible equipment, controlled transfer and readiness for abnormal conditions.</p>
+<h3>Before handling a chemical</h3><ul><li>Review the current Safety Data Sheet (SDS) and site risk assessment.</li><li>Confirm chemical identity, concentration, container integrity and compatibility.</li><li>Check that transfer lines, hoses, gaskets, pumps and connections are suitable for the chemical and operating conditions.</li><li>Verify the destination tank, available capacity, line-up, venting and required containment.</li><li>Confirm bonding and grounding requirements for flammable liquid transfer.</li><li>Wear PPE selected from the SDS and task assessment; verify emergency shower and eyewash availability where required.</li><li>Use approved sampling, draining, purging and spill response procedures.</li></ul>
+<h3>Storage and segregation</h3><p>Segregate incompatible chemicals, protect containers from damage and unsuitable conditions, provide secondary containment where required, maintain clear labels and access routes, and inspect storage areas routinely.</p>
+<div class="warning"><strong>Never rely on smell</strong> to identify a gas or confirm that an atmosphere is safe. Use appropriate detection instruments and approved testing procedures.</div>
+</div></section>
+
+<section class="detail-section" id="machine"><div class="container">
+<h2>9. Machine, Equipment and Mechanical Safety</h2>
+<p>Moving machinery can cause entanglement, crushing, cutting, shearing and impact injuries. Guards and safety devices must remain in place and functional during operation.</p>
+<h3>Safe operating practices</h3><ul><li>Use fixed or interlocked guards designed for the hazard; never defeat them to save time.</li><li>Keep hands, loose clothing, jewellery and tools away from moving parts.</li><li>Use designated tools for clearing blockages and follow isolation procedures before intervention.</li><li>Inspect emergency stops and safety devices according to the maintenance schedule.</li><li>Ensure only trained persons operate forklifts, cranes, hoists and specialized machinery.</li><li>Report abnormal vibration, noise, leakage, overheating or damaged guards.</li></ul>
+</div></section>
+
+<section class="detail-section" id="ppe"><div class="container">
+<h2>10. Personal Protective Equipment (PPE) and Occupational Hygiene</h2>
+<p>PPE is the last line of defense against hazards that remain after higher-level controls have been applied. It must be selected for the specific exposure, correctly fitted, compatible with other PPE, maintained and replaced when damaged or expired.</p>
+<div class="table-wrap"><table><thead><tr><th>Exposure / Hazard</th><th>Possible protection (subject to assessment)</th><th>Important limitation</th></tr></thead><tbody>
+<tr><td>Impact or flying particles</td><td>Safety glasses, goggles or face shield</td><td>Face shields generally supplement, not replace, suitable eye protection.</td></tr>
+<tr><td>Chemical splash</td><td>Chemical-resistant gloves, suit, apron and eye/face protection</td><td>Material compatibility and breakthrough time must be checked.</td></tr>
+<tr><td>Noise</td><td>Suitable earplugs or earmuffs</td><td>Fit, exposure level and communication needs matter.</td></tr>
+<tr><td>Respiratory exposure</td><td>Correct respirator and filter or supplied-air system</td><td>Requires hazard assessment, fit testing and a respiratory protection program.</td></tr>
+<tr><td>Foot and head hazards</td><td>Safety footwear and suitable helmet</td><td>Choose the rating and type for the actual site hazard.</td></tr>
+</tbody></table></div>
+<h3>Occupational hygiene topics</h3><ul><li>Noise and vibration exposure</li><li>Heat stress and thermal comfort</li><li>Dust, fumes, vapours and gases</li><li>Ergonomics and manual handling</li><li>Lighting, ventilation and workplace sanitation</li><li>Exposure monitoring, health surveillance and hygiene practices where applicable</li></ul>
+</div></section>
+
+<section class="detail-section" id="emergency"><div class="container">
+<h2>11. Emergency Preparedness and Response</h2>
+<p>Emergency preparedness ensures that people know how to raise an alarm, communicate, evacuate, account for personnel and support response teams. Plans must reflect credible site scenarios and be tested through suitable drills.</p>
+<h3>Core elements</h3><ul><li>Recognized alarm signals and emergency communication channels</li><li>Defined roles for incident control, area wardens, first aiders and response teams</li><li>Clearly marked escape routes, assembly points and personnel accountability</li><li>Emergency equipment inspection and accessibility</li><li>Site-specific response plans for fire, chemical release, medical emergency and other credible events</li><li>Drill evaluation, corrective actions and refresher training</li></ul>
+<div class="callout"><strong>Worker action:</strong> Stop work, raise the alarm, warn nearby people if safe, move by the designated escape route and report to the assembly point. Do not re-enter until authorized by the emergency controller.</div>
+</div></section>
+
+<section class="detail-section" id="inspection"><div class="container">
+<h2>12. Safety Inspections, Observations and Incident Learning</h2>
+<p>Inspections and observations help identify unsafe conditions and work practices before they lead to harm. Near-miss reporting provides valuable learning even when no injury or damage occurred.</p>
+<h3>Good inspection practice</h3><ul><li>Use a defined scope and checklist appropriate to the area or activity.</li><li>Observe actual work practices, not only paperwork.</li><li>Record the hazard, potential consequence, immediate action and responsible owner.</li><li>Assign corrective actions with realistic due dates and risk-based priority.</li><li>Verify completion and confirm that the action controls the original risk.</li><li>Review recurring findings for systemic causes.</li></ul>
+<h3>Incident investigation</h3><p>Secure the scene, provide assistance, preserve relevant evidence, collect factual information, interview people respectfully and identify both immediate and underlying causes. Actions should strengthen systems and controls rather than simply blame individuals.</p>
+</div></section>
+
+<section class="detail-section" id="electrical"><div class="container">
+<h2>13. Electrical Safety</h2>
+<p>Electrical hazards include electric shock, arc flash, burns, fire and unexpected energization. Electrical work must be performed by authorized and competent persons under the applicable electrical safety rules.</p>
+<ul><li>Identify the correct circuit and isolation point before work.</li><li>Apply approved lockout and tagging requirements.</li><li>Prove the test instrument on a known source, test for absence of voltage and re-prove the instrument, following the approved procedure.</li><li>Use tools, test equipment and PPE rated for the task and electrical environment.</li><li>Inspect cables, plugs, temporary supplies and portable equipment before use.</li><li>Keep electrical equipment away from water and unsuitable hazardous atmospheres.</li><li>Maintain approach distances and barriers around exposed energized parts.</li></ul>
+<div class="warning"><strong>Never assume a circuit is dead</strong> because a switch is OFF, an indicator is dark or a control-room display shows stopped.</div>
+</div></section>
+
+<section class="detail-section" id="lifting"><div class="container">
+<h2>14. Lifting Operations and Material Handling</h2>
+<p>Lifting risks include dropped loads, equipment failure, struck-by incidents, overturning and contact with overhead services. Lifting operations should be planned and supervised in proportion to their complexity and risk.</p>
+<h3>Key checks</h3><ul><li>Confirm load weight, center of gravity, lifting points and travel path.</li><li>Select lifting equipment and accessories with adequate rated capacity and valid inspection status.</li><li>Inspect slings, shackles, hooks, wire ropes and safety latches before use.</li><li>Use competent operators, riggers and signalers.</li><li>Establish an exclusion zone and never allow people under a suspended load.</li><li>Consider wind, ground condition, overhead obstructions and nearby operations.</li><li>Use mechanical aids and team-lifting methods for manual handling where appropriate.</li></ul>
+</div></section>
+
+<section class="detail-section" id="management"><div class="container">
+<h2>15. Industrial Safety Management, Training and Performance</h2>
+<p>An effective safety management system defines responsibilities, competence requirements, operating controls, contractor arrangements, inspections, emergency plans, incident learning and periodic review.</p>
+<h3>Important management elements</h3><ul><li>Leadership commitment and worker consultation</li><li>Legal and other requirements register</li><li>Competence, induction and task-specific training</li><li>Contractor selection, coordination and supervision</li><li>Management of change for workplace and equipment changes</li><li>Document control, audits and management review</li><li>Corrective and preventive action tracking</li></ul>
+<h3>Safety performance indicators</h3><p>Use a balanced set of leading indicators (such as training completion, inspection quality, overdue corrective actions and safety-critical equipment checks) and lagging indicators (such as injuries, lost-time cases and occupational illness data). Interpret metrics with context; a low incident count alone does not prove that risks are well controlled.</p>
+</div></section>
+
+<section class="container" id="field-checklist">
+<div class="section-heading"><h2>Pre-Job Industrial Safety Checklist</h2><p>A practical discussion aid. Use the approved site checklist for formal authorization.</p></div>
+<div class="check-grid">
+<div class="check-item">☐ Job scope, location and responsible persons are clear.</div>
+<div class="check-item">☐ Hazards and task risk assessment have been reviewed.</div>
+<div class="check-item">☐ Required permit and approvals are valid.</div>
+<div class="check-item">☐ Equipment and energy sources are correctly isolated where required.</div>
+<div class="check-item">☐ Tools, access equipment and safety devices are inspected.</div>
+<div class="check-item">☐ PPE is suitable, compatible and in good condition.</div>
+<div class="check-item">☐ Gas testing, ventilation or monitoring is arranged where required.</div>
+<div class="check-item">☐ SIMOPS, barricading and communication arrangements are addressed.</div>
+<div class="check-item">☐ Emergency equipment, escape route and rescue plan are available as required.</div>
+<div class="check-item">☐ Toolbox talk is completed and all workers understand stop-work conditions.</div>
 </div>
-<div class="topics">
-<article class="card">
-<div class="icon">📋</div>
-<h3>Permit to Work (PTW)</h3>
-<p>Understand permit systems, work authorization, precautions and job-site verification.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🔒</div>
-<h3>Lockout Tagout (LOTO)</h3>
-<p>Learn energy isolation principles, lock application, verification and safe restoration.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🧑‍🚒</div>
-<h3>Confined Space Safety</h3>
-<p>Understand confined space hazards, authorization, atmospheric testing and rescue planning.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🪜</div>
-<h3>Work at Height</h3>
-<p>Explore fall prevention, access equipment, fall protection and rescue preparedness.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🔥</div>
-<h3>Fire & Explosion Safety</h3>
-<p>Understand ignition sources, fire prevention, emergency arrangements and response.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">☣️</div>
-<h3>Chemical Handling Safety</h3>
-<p>Learn about chemical hazards, SDS, storage, transfer and exposure prevention.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🦺</div>
-<h3>PPE & Personal Safety</h3>
-<p>Understand PPE selection, correct use, inspection and limitations of protective equipment.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🚨</div>
-<h3>Emergency Response</h3>
-<p>Explore emergency alarms, evacuation, communication, drills and response responsibilities.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-<article class="card">
-<div class="icon">🔍</div>
-<h3>Safety Inspection & Observation</h3>
-<p>Learn workplace inspections, hazard reporting, near-miss reporting and corrective actions.</p>
-<a href="learning.html">Explore Learning →</a>
-</article>
-</div>
+<div class="notice"><strong>Important:</strong> This checklist is a learning prompt, not a substitute for a permit, isolation certificate, confined-space entry authorization, lifting plan or any legally required document.</div>
 </section>
 
 <section class="cta">
 <h2>Work Safely. Every Task. Every Day.</h2>
-<p>Recognize hazards, follow approved procedures and prevent incidents.</p>
+<p>Recognize hazards, verify controls, communicate clearly and stop when conditions are unsafe.</p>
 <a class="btn" href="quiz.html">Test Your Safety Knowledge</a>
 </section>
 
 <footer>
 <p><strong>GURURAYOFHOPE PROCESS SAFETY ACADEMY</strong></p>
 <p>Learn • Stay Safe • Save Lives</p>
-<p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a></p>
+<p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="process-safety.html">Process Safety</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a></p>
 <p>© 2026 GuruRayOfHope. All rights reserved.</p>
+<a class="backtop" href="#">Back to Top ↑</a>
 </footer>
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const mainNav = document.getElementById('mainNav');
+if (menuBtn && mainNav) {
+  menuBtn.addEventListener('click', () => {
+    const isOpen = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+    menuBtn.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+    menuBtn.textContent = isOpen ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.setAttribute('aria-label', 'Open navigation');
+      menuBtn.textContent = '☰';
+    });
+  });
+}
+</script>
 </body>
 </html>
