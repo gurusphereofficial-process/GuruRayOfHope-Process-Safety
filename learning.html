@@ -1,281 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Explore practical learning modules in process safety, industrial safety, chemical manufacturing, Lean Management and Six Sigma.">
-<title>Learning Center | GuruRayOfHope</title>
+<meta name="keywords" content="process safety learning, HAZOP, HIRA, PSM, PTW, LOTO, chemical manufacturing, Lean, Six Sigma, Kaizen, 5S">
+<meta name="author" content="GuruRayOfHope Process Safety Academy"><meta name="robots" content="index, follow">
+<meta name="theme-color" content="#07182d">
+<title>Learning Center | GuruRayOfHope Process Safety Academy</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;color:#26364a;line-height:1.7}
-a{text-decoration:none;color:inherit}
-header {
-    background: #07182d;
-    color: white;
-    padding: 0 3%;
-}
-
-.topbar {
-    max-width: 1250px;
-    min-height: 92px;
-    margin: auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-}
-
-.brand-link {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    text-decoration: none;
-    min-width: 230px;
-}
-
-.brand-link img {
-    width: 85px;
-    height: 85px;
-    object-fit: contain;
-    display: block;
-}
-
-.brand-text {
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-}
-
-.brand-text strong {
-    color: white;
-    font-size: 23px;
-}
-
-.brand-text span {
-    color: #e5b94f;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-.brand-text small {
-    color: #dbe5ef;
-    font-size: 11px;
-}
-
-#mainNav {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-}
-
-#mainNav a {
-    color: white;
-    font-size: 14px;
-    text-decoration: none;
-}
-
-#mainNav a:hover {
-    color: #e5b94f;
-}
-
-.menu-btn {
-    display: none;
-}
-.hero{background:linear-gradient(120deg,#07182d,#174267);color:white;padding:75px 7%}
-.hero small{color:#e5b94f;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:clamp(35px,5vw,52px);margin:14px 0}
-.hero p{max-width:760px;color:#dbe5ef;font-size:17px}
-.container{max-width:1150px;margin:auto;padding:65px 22px}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{color:#102b49;font-size:30px}
-.heading p{color:#64748b;margin-top:8px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{border:1px solid #e1e8ef;border-radius:12px;padding:25px;background:white;transition:.2s}
-.card:hover{border-color:#d6a938;transform:translateY(-4px);box-shadow:0 10px 25px #10243b12}
-.icon{font-size:28px;margin-bottom:12px}
-.card h3{color:#102b49;font-size:18px;margin-bottom:9px}
-.card p{color:#64748b;font-size:14px;margin-bottom:15px}
-.card a{color:#9b741c;font-size:13px;font-weight:bold}
-.info{background:#f3f6fa}
-.info h2{color:#102b49;margin-bottom:15px}
-.info p{margin-bottom:12px}
-.cta{background:#102b49;color:white;text-align:center;padding:55px 20px}
-.cta h2{color:white;font-size:29px;margin-bottom:12px}
-.cta p{color:#d3dfeb;margin-bottom:20px}
-.btn{display:inline-block;background:#e5b94f;color:#10243b;padding:12px 23px;border-radius:6px;font-weight:bold}
-footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px}
-footer a{color:#e5b94f}
-@media(max-width:900px){
-  .topbar{
-    flex-wrap:wrap;
-    padding:12px 0;
-  }
-
-  .menu-btn{
-    display:block;
-  }
-
-  #mainNav{
-    display:none;
-    width:100%;
-    flex-direction:column;
-    align-items:flex-start;
-    padding:12px 0;
-    gap:14px;
-  }
-
-  #mainNav.open{
-    display:flex;
-  }
-
-  .cards{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
-}
-
-@media(max-width:560px){
-  .cards{
-    grid-template-columns:1fr;
-  }
-
-  .hero{
-    padding:55px 22px;
-  }
-}
-</style>
-</head>
-<body>
-
-<header>
-    <div class="topbar">
-
-        <a class="brand-link" href="index.html">
-            <img src="logo.png"
-                 alt="GuruRayOfHope Process Safety Academy Logo">
-
-            <div class="brand-text">
-                <strong>GURURAYOFHOPE</strong>
-                <span>PROCESS SAFETY ACADEMY</span>
-                <small>Learn • Stay Safe • Save Lives</small>
-            </div>
-        </a>
-
-        <button class="menu-btn" id="menuBtn"
-                aria-label="Open navigation"
-                aria-expanded="false">☰</button>
-
-        <nav id="mainNav">
-            <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="process-safety.html">Process Safety</a>
-            <a href="industrial-safety.html">Industrial Safety</a>
-            <a href="production.html">Production</a>
-            <a href="learning.html">Learning</a>
-            <a href="quiz.html">Quiz</a>
-            <a href="resources.html">Resources</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-
-    </div>
-</header>
-
-<section class="hero">
-<small>ACADEMY LEARNING CENTER</small>
-<h1>Learn Today. Improve Every Day.</h1>
-<p>Build your technical knowledge with structured educational resources covering process safety, industrial safety and manufacturing excellence.</p>
-</section>
-
-<section class="container info">
-<h2>Welcome to Our Learning Center</h2>
-<p>The Learning Center brings together educational topics for chemical industry professionals, engineers, supervisors, safety practitioners and students.</p>
-<p>Explore the fundamentals, understand important concepts and develop practical knowledge. Learning materials are intended for education and must be applied in accordance with approved site procedures, applicable standards and competent supervision.</p>
-</section>
-
-<section class="container">
-<div class="heading">
-<h2>Explore Learning Categories</h2>
-<p>Select a subject area to begin your learning journey.</p>
-</div>
-
-<div class="cards">
-<article class="card">
-<div class="icon">🛡️</div>
-<h3>Process Safety Fundamentals</h3>
-<p>Understand process hazards, prevention principles, safety culture and major accident prevention.</p>
-<a href="process-safety.html">Explore Process Safety →</a>
-</article>
-
-<article class="card">
-<div class="icon">⚠️</div>
-<h3>HAZOP & HIRA</h3>
-<p>Learn hazard identification, risk assessment, guide words and safeguard evaluation.</p>
-<a href="process-safety.html">Explore Topics →</a>
-</article>
-
-<article class="card">
-<div class="icon">📋</div>
-<h3>PSM 14 Elements</h3>
-<p>Study the key elements of Process Safety Management and their role in safe operations.</p>
-<a href="process-safety.html">Explore Topics →</a>
-</article>
-
-<article class="card">
-<div class="icon">🔒</div>
-<h3>PTW & LOTO</h3>
-<p>Understand work authorization, energy isolation, verification and safe work practices.</p>
-<a href="industrial-safety.html">Explore Safety →</a>
-</article>
-
-<article class="card">
-<div class="icon">🏭</div>
-<h3>Chemical Manufacturing</h3>
-<p>Explore industrial processes, equipment fundamentals, production systems and operating concepts.</p>
-<a href="production.html">Explore Production →</a>
-</article>
-
-<article class="card">
-<div class="icon">📈</div>
-<h3>Lean Management</h3>
-<p>Learn waste elimination, value stream thinking, flow and continuous improvement.</p>
-<a href="production.html">Explore Excellence →</a>
-</article>
-
-<article class="card">
-<div class="icon">🎯</div>
-<h3>Six Sigma & DMAIC</h3>
-<p>Understand data-driven problem solving and the five phases of DMAIC.</p>
-<a href="production.html">Explore Excellence →</a>
-</article>
-
-<article class="card">
-<div class="icon">💡</div>
-<h3>Kaizen & 5S</h3>
-<p>Discover workplace organization, standardization and continuous improvement methods.</p>
-<a href="production.html">Explore Excellence →</a>
-</article>
-
-<article class="card">
-<div class="icon">🧮</div>
-<h3>Process Calculations</h3>
-<p>Build understanding of material balance, yield, batch cycle time and production calculations.</p>
-<a href="production.html">Explore Production →</a>
-</article>
-</div>
-</section>
-
-<section class="cta">
-<h2>Knowledge Is the Foundation of Safe Operations</h2>
-<p>Keep learning. Apply knowledge responsibly. Improve continuously.</p>
-<a class="btn" href="quiz.html">Test Your Knowledge</a>
-</section>
-
-<footer>
-<p><strong>GURURAYOFHOPE PROCESS SAFETY ACADEMY</strong></p>
-<p>Learn • Stay Safe • Save Lives</p>
-<p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="resources.html">Resources</a> | <a href="contact.html">Contact</a></p>
-<p>© 2026 GuruRayOfHope. All rights reserved.</p>
-</footer>
-
-</body>
-</html>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial,sans-serif;color:#26364a;line-height:1.7}a{text-decoration:none;color:inherit}
+header{background:#07182d;color:white;padding:0 3%}.topbar{max-width:1250px;min-height:92px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand-link{display:flex;align-items:center;gap:12px;min-width:230px}.brand-link img{width:85px;height:85px;object-fit:contain}.brand-text strong{display:block;color:white;font-size:23px}.brand-text span{display:block;color:#e5b94f;font-size:12px;font-weight:bold;letter-spacing:2px}.brand-text small{color:#dbe5ef;font-size:11px}
+#mainNav{display:flex;align-items:center;gap:18px}#mainNav a{color:white;font-size:14px}#mainNav a:hover{color:#e5b94f}.menu-btn{display:none}
+.hero{background:linear-gradient(120deg,#07182d,#174267);color:white;padding:75px 7%}.hero small{color:#e5b94f;letter-spacing:3px;font-weight:bold}.hero h1{font-size:clamp(35px,5vw,52px);margin:14px 0}.hero p{max-width:760px;color:#dbe5ef;font-size:17px}
+.container{max-width:1150px;margin:auto;padding:65px 22px}.heading{text-align:center;margin-bottom:35px}.heading h2{color:#102b49;font-size:30px}.heading p{color:#64748b;margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{border:1px solid #e1e8ef;border-radius:12px;padding:25px;background:white;transition:.2s;display:flex;flex-direction:column;min-height:330px}
+.card:hover{border-color:#d6a938;transform:translateY(-4px);box-shadow:0 10px 25px #10243b12}.icon{font-size:28px;margin-bottom:12px}.card h3{color:#102b49;font-size:18px;margin-bottom:9px}.card p{color:#64748b;font-size:14px;margin-bottom:20px;flex:1}
+.topic-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;align-self:flex-start;background:#102b49;color:#fff!important;padding:11px 16px;border-radius:7px;font-size:13px;font-weight:bold;border:1px solid #e5b94f;transition:.2s}
+.topic-button:hover{background:#e5b94f;color:#10243b!important;transform:translateY(-2px);box-shadow:0 5px 14px #10243b22}
+.info{background:#f3f6fa}.info h2{color:#102b49;margin-bottom:15px}.info p{margin-bottom:12px}.cta{background:#102b49;color:white;text-align:center;padding:55px 20px}.cta h2{color:white;font-size:29px;margin-bottom:12px}.cta p{color:#d3dfeb;margin-bottom:20px}.btn{display:inline-block;background:#e5b94f;color:#10243b;padding:12px 23px;border-radius:6px;font-weight:bold}
+footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px;font-size:13px}footer a{color:#e5b94f}
+@media(max-width:900px){.topbar{flex-wrap:wrap;padding:12px 0}.menu-btn{display:block;background:#e5b94f;border:0;border-radius:6px;padding:8px 12px;font-size:20px}#mainNav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:12px 0;gap:14px}#mainNav.open{display:flex}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.hero{padding:55px 22px}.brand-link img{width:65px;height:65px}.brand-text strong{font-size:19px}}
+</style></head><body>
+<header><div class="topbar"><a class="brand-link" href="index.html"><img src="logo.png" alt="GuruRayOfHope Process Safety Academy Logo"><div class="brand-text"><strong>GURURAYOFHOPE</strong><span>PROCESS SAFETY ACADEMY</span><small>Learn • Stay Safe • Save Lives</small></div></a>
+<button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav id="mainNav"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="process-safety.html">Process Safety</a><a href="industrial-safety.html">Industrial Safety</a><a href="production.html">Production</a><a href="learning.html">Learning</a><a href="quiz.html">Quiz</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a></nav></div></header>
+<section class="hero"><small>ACADEMY LEARNING CENTER</small><h1>Learn Today. Improve Every Day.</h1><p>Build your technical knowledge with structured educational resources covering process safety, industrial safety and manufacturing excellence.</p></section>
+<section class="container info"><h2>Welcome to Our Learning Center</h2><p>The Learning Center brings together educational topics for chemical industry professionals, engineers, supervisors, safety practitioners and students.</p><p>Explore the fundamentals, understand important concepts and develop practical knowledge. Learning materials are intended for education and must be applied in accordance with approved site procedures, applicable standards and competent supervision.</p></section>
+<section class="container"><div class="heading"><h2>Explore Learning Categories</h2><p>Select a subject area to begin your learning journey.</p></div><div class="cards">
+<article class="card"><div class="icon">🛡️</div><h3>Process Safety Fundamentals</h3><p>Understand process hazards, prevention principles, safety culture and major accident prevention.</p><a class="topic-button" href="learning-process-safety.html" target="_blank" rel="noopener">Explore Category <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="icon">⚠️</div><h3>HAZOP & HIRA</h3><p>Learn hazard identification, risk assessment, guide words and safeguard evaluation.</p><a class="topic-button" href="learning-hazop-hira.html" target="_blank" rel="noopener">Explore Category <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="icon">📋</div><h3>PSM 14 Elements</h3><p>Study the key elements of Process Safety Management and their role in safe operations.</p><a class="topic-button" href="learning-psm-14-elements.html" target="_blank" rel="noopener">Explore Category <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="icon">🔒</div><h3>PTW & LOTO</h3><p>Understand work authorization, energy isolation, verification and safe work practices.</p><a class="topic-button" href="learning-ptw-loto.html" target="_blank" rel="noopener">Explore Category <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="icon">🏭</div><h3>Chemical Manufacturing</h3><p>Explore industrial processes, equipment fundamentals, production systems and operating concepts.</p><a class="topic-button" href="learning-chemical-manufacturing.html" target="_blank" rel="noopener">Explore Category <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="icon">📈</div><h3>Lean Management</h3><p>Learn waste elimination, value stream thinking, flow and continuous improvement.</p><a class="topic-button" href="learning-lean-management.html" target="_blank" rel="noopener">Explore Category <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="icon">🎯</div><h3>Six Sigma & DMAIC</h3><p>Understand data-driven problem solving and the five phases of DMAIC.</p><a class="topic-button" href="learning-six-sigma-dmaic.html" target="_blank" rel="noopener">Explore Category <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="icon">💡</div><h3>Kaizen & 5S</h3><p>Discover workplace organization, standardization and continuous improvement methods.</p><a class="topic-button" href="learning-kaizen-5s.html" target="_blank" rel="noopener">Explore Category <span aria-hidden="true">↗</span></a></article>
+<article class="card"><div class="icon">🧮</div><h3>Process Calculations</h3><p>Build understanding of material balance, yield, batch cycle time and production calculations.</p><a class="topic-button" href="learning-process-calculations.html" target="_blank" rel="noopener">Explore Category <span aria-hidden="true">↗</span></a></article>
+</div></section><section class="cta"><h2>Knowledge Is the Foundation of Safe Operations</h2><p>Keep learning. Apply knowledge responsibly. Improve continuously.</p><a class="btn" href="quiz.html">Test Your Knowledge</a></section>
+<footer><p><strong>GURURAYOFHOPE PROCESS SAFETY ACADEMY</strong></p><p>Learn • Stay Safe • Save Lives</p><p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="resources.html">Resources</a> | <a href="contact.html">Contact</a></p><p>© 2026 GuruRayOfHope. All rights reserved.</p></footer>
+<script>const menuBtn=document.getElementById('menuBtn');const nav=document.getElementById('mainNav');menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});</script></body></html>
