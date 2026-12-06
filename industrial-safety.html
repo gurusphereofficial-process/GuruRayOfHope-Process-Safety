@@ -50,7 +50,7 @@ a{color:inherit;text-decoration:none}
 .icon{font-size:26px;margin-bottom:8px}
 .card h3{font-size:17px;color:var(--navy2);margin-bottom:7px;line-height:1.35}
 .card p{font-size:13px;color:var(--muted);margin-bottom:12px}
-.card a,.text-link{font-size:13px;font-weight:bold;color:#956d13}
+.card a,.text-link{font-size:13px;font-weight:bold;color:#956d13}.card .topic-button{display:inline-block;background:var(--navy2);color:#fff;padding:9px 15px;border-radius:6px;margin-top:4px}.card .topic-button:hover{background:#1b527f}
 .detail-section{border-top:1px solid var(--line)}
 .detail-section:nth-of-type(even){background:#fafbfd}
 .detail-section h2{font-size:27px;color:var(--navy2);margin-bottom:12px}
@@ -113,156 +113,35 @@ footer a{color:var(--gold)}
 </section>
 
 <section class="container" id="topics">
-  <div class="section-heading"><h2>Explore Industrial Safety Topics</h2><p>Select a subject to study its purpose, key controls and practical field requirements.</p></div>
+  <div class="section-heading"><h2>Explore Industrial Safety Topics</h2><p>Choose a topic to open its dedicated learning page with practical guidance, field checks and a knowledge review.</p></div>
   <div class="topic-grid">
-    <article class="card"><div class="icon">🧭</div><h3>Safety Fundamentals & Culture</h3><p>Safety principles, responsibilities, leadership, worker participation and learning culture.</p><a href="#fundamentals">Study topic →</a></article>
-    <article class="card"><div class="icon">⚠️</div><h3>Hazard Identification & Risk Assessment</h3><p>Hazard spotting, risk ranking, hierarchy of controls, JSA and dynamic risk review.</p><a href="#risk">Study topic →</a></article>
-    <article class="card"><div class="icon">📋</div><h3>Permit to Work System</h3><p>Work authorization, permit coordination, isolation checks, handover and closure.</p><a href="#ptw">Study topic →</a></article>
-    <article class="card"><div class="icon">🔒</div><h3>LOTO & Energy Isolation</h3><p>Electrical, mechanical, hydraulic, pneumatic, thermal and stored-energy control.</p><a href="#loto">Study topic →</a></article>
-    <article class="card"><div class="icon">🧑‍🚒</div><h3>Confined Space Safety</h3><p>Entry assessment, atmospheric testing, attendant duties and rescue readiness.</p><a href="#confined">Study topic →</a></article>
-    <article class="card"><div class="icon">🪜</div><h3>Work at Height</h3><p>Fall prevention, access systems, fall protection, dropped objects and rescue plans.</p><a href="#height">Study topic →</a></article>
-    <article class="card"><div class="icon">🔥</div><h3>Fire & Hot Work Safety</h3><p>Ignition control, fire watch, hot-work authorization and emergency readiness.</p><a href="#fire">Study topic →</a></article>
-    <article class="card"><div class="icon">☣️</div><h3>Chemical Handling & Storage</h3><p>SDS, compatibility, transfer operations, exposure prevention and spill control.</p><a href="#chemical">Study topic →</a></article>
-    <article class="card"><div class="icon">⚙️</div><h3>Machine & Equipment Safety</h3><p>Machine guarding, rotating equipment, lifting tools and safe maintenance.</p><a href="#machine">Study topic →</a></article>
-    <article class="card"><div class="icon">🦺</div><h3>PPE & Occupational Hygiene</h3><p>PPE selection, exposure assessment, ergonomics, noise, heat and health protection.</p><a href="#ppe">Study topic →</a></article>
-    <article class="card"><div class="icon">🚨</div><h3>Emergency Response</h3><p>Alarm response, evacuation, communication, drills, first aid and incident command.</p><a href="#emergency">Study topic →</a></article>
-    <article class="card"><div class="icon">🔍</div><h3>Inspection & Incident Learning</h3><p>Safety observations, near misses, investigations, corrective actions and audits.</p><a href="#inspection">Study topic →</a></article>
-    <article class="card"><div class="icon">⚡</div><h3>Electrical Safety</h3><p>Electrical isolation, inspection, temporary supplies and shock prevention.</p><a href="#electrical">Study topic →</a></article>
-    <article class="card"><div class="icon">🏗️</div><h3>Lifting & Material Handling</h3><p>Lifting plans, rigging checks, load control and manual handling ergonomics.</p><a href="#lifting">Study topic →</a></article>
-    <article class="card"><div class="icon">📊</div><h3>Safety Management & KPIs</h3><p>Training, contractor safety, audit systems, leading and lagging indicators.</p><a href="#management">Study topic →</a></article>
+    <article class="card"><div class="icon">🧭</div><h3>Safety Fundamentals & Culture</h3><p>Safety principles, responsibilities, leadership, worker participation and learning culture.</p><a class="topic-button" href="industrial-safety-fundamentals.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">⚠️</div><h3>Hazard Identification & Risk Assessment</h3><p>Hazard spotting, risk ranking, hierarchy of controls, JSA and dynamic risk review.</p><a class="topic-button" href="industrial-safety-risk.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">📋</div><h3>Permit to Work System</h3><p>Work authorization, permit coordination, isolation checks, handover and closure.</p><a class="topic-button" href="industrial-safety-ptw.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">🔒</div><h3>LOTO & Energy Isolation</h3><p>Electrical, mechanical, hydraulic, pneumatic, thermal and stored-energy control.</p><a class="topic-button" href="industrial-safety-loto.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">🧑‍🚒</div><h3>Confined Space Safety</h3><p>Entry assessment, atmospheric testing, attendant duties and rescue readiness.</p><a class="topic-button" href="industrial-safety-confined.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">🪜</div><h3>Work at Height</h3><p>Fall prevention, access systems, fall protection, dropped objects and rescue plans.</p><a class="topic-button" href="industrial-safety-height.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">🔥</div><h3>Fire & Hot Work Safety</h3><p>Ignition control, fire watch, hot-work authorization and emergency readiness.</p><a class="topic-button" href="industrial-safety-fire.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">☣️</div><h3>Chemical Handling & Storage</h3><p>SDS, compatibility, transfer operations, exposure prevention and spill control.</p><a class="topic-button" href="industrial-safety-chemical.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">⚙️</div><h3>Machine & Equipment Safety</h3><p>Machine guarding, rotating equipment, lifting tools and safe maintenance.</p><a class="topic-button" href="industrial-safety-machine.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">🦺</div><h3>PPE & Occupational Hygiene</h3><p>PPE selection, exposure assessment, ergonomics, noise, heat and health protection.</p><a class="topic-button" href="industrial-safety-ppe.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">🚨</div><h3>Emergency Response</h3><p>Alarm response, evacuation, communication, drills, first aid and incident command.</p><a class="topic-button" href="industrial-safety-emergency.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">🔍</div><h3>Inspection & Incident Learning</h3><p>Safety observations, near misses, investigations, corrective actions and audits.</p><a class="topic-button" href="industrial-safety-inspection.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">⚡</div><h3>Electrical Safety</h3><p>Electrical isolation, inspection, temporary supplies and shock prevention.</p><a class="topic-button" href="industrial-safety-electrical.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">🏗️</div><h3>Lifting & Material Handling</h3><p>Lifting plans, rigging checks, load control and manual handling ergonomics.</p><a class="topic-button" href="industrial-safety-lifting.html">Explore Topic →</a></article>
+    <article class="card"><div class="icon">📊</div><h3>Safety Management & KPIs</h3><p>Training, contractor safety, audit systems, leading and lagging indicators.</p><a class="topic-button" href="industrial-safety-management.html">Explore Topic →</a></article>
   </div>
 </section>
 
 <section class="container" id="quick-reference">
-  <div class="section-heading"><h2>Quick Reference Guide</h2><p>Jump directly to commonly used safe work systems and field controls.</p></div>
+  <div class="section-heading"><h2>Quick Reference Guide</h2><p>Open dedicated learning pages for commonly used safe work systems and field controls.</p></div>
   <div class="quick-grid">
-    <a class="quick-link" href="#ptw">Permit to Work</a><a class="quick-link" href="#loto">LOTO</a>
-    <a class="quick-link" href="#confined">Confined Space</a><a class="quick-link" href="#height">Work at Height</a>
-    <a class="quick-link" href="#fire">Hot Work & Fire Watch</a><a class="quick-link" href="#chemical">Chemical Transfer</a>
-    <a class="quick-link" href="#electrical">Electrical Safety</a><a class="quick-link" href="#lifting">Lifting Operations</a>
+    <a class="quick-link" href="industrial-safety-ptw.html">Permit to Work</a><a class="quick-link" href="industrial-safety-loto.html">LOTO</a>
+    <a class="quick-link" href="industrial-safety-confined.html">Confined Space</a><a class="quick-link" href="industrial-safety-height.html">Work at Height</a>
+    <a class="quick-link" href="industrial-safety-fire.html">Hot Work & Fire Watch</a><a class="quick-link" href="industrial-safety-chemical.html">Chemical Transfer</a>
+    <a class="quick-link" href="industrial-safety-electrical.html">Electrical Safety</a><a class="quick-link" href="industrial-safety-lifting.html">Lifting Operations</a>
   </div>
 </section>
-
-<section class="detail-section" id="fundamentals"><div class="container">
-<h2>1. Industrial Safety Fundamentals and Safety Culture</h2>
-<div class="two-col"><div>
-<p>Industrial safety is a shared responsibility supported by clear leadership, competent people, safe plant design, effective procedures and continuous learning. Every person has a role in identifying unsafe conditions and preventing harm.</p>
-<h3>Core principles</h3><ul>
-<li>Identify hazards before starting work and reassess when conditions change.</li>
-<li>Apply the hierarchy of controls, prioritizing elimination and engineering controls over reliance on PPE.</li>
-<li>Use only equipment for which the person is trained and authorized.</li>
-<li>Report near misses, unsafe conditions and control failures promptly.</li>
-<li>Never bypass guards, interlocks or safety devices without an approved management process.</li>
-<li>Stop work when the task cannot be completed within the approved controls.</li>
-</ul></div><aside class="info-panel"><h3>Hierarchy of Controls</h3><ol><li><strong>Elimination:</strong> Remove the hazard.</li><li><strong>Substitution:</strong> Replace it with a lower-risk option.</li><li><strong>Engineering:</strong> Isolate people from the hazard.</li><li><strong>Administrative:</strong> Procedures, training, scheduling and supervision.</li><li><strong>PPE:</strong> Protect the individual from remaining exposure.</li></ol><p>Use multiple layers where one control alone is insufficient.</p></aside></div>
-</div></section>
-
-<section class="detail-section" id="risk"><div class="container">
-<h2>2. Hazard Identification and Risk Assessment</h2>
-<p>Hazard identification is the systematic recognition of anything with the potential to cause injury, illness, environmental harm or property damage. Risk assessment considers the likelihood and consequence of harm, taking existing controls into account.</p>
-<h3>Common methods</h3><ul><li>Workplace inspection and safety observation</li><li>Job Safety Analysis (JSA) or Job Hazard Analysis (JHA)</li><li>Task risk assessment and pre-job briefing</li><li>What-if review, checklist review and structured team assessment</li><li>Change review when equipment, material, process or work conditions change</li></ul>
-<h3>Practical risk assessment sequence</h3><ol><li>Define the job scope and task steps.</li><li>Identify hazards for each step, including simultaneous operations.</li><li>Identify who may be exposed and how.</li><li>Evaluate risk using the site's approved matrix.</li><li>Select controls using the hierarchy of controls.</li><li>Assign responsible persons and verify controls at the job site.</li><li>Review the assessment if conditions change or an unexpected hazard appears.</li></ol>
-<div class="callout"><strong>Field example:</strong> Before opening a chemical line, verify the line identity, process contents, pressure and temperature status, isolation method, draining and flushing requirements, residual chemical hazards, PPE, containment and emergency arrangements through the approved site procedure.</div>
-</div></section>
-
-<section class="detail-section" id="ptw"><div class="container">
-<h2>3. Permit to Work (PTW) System</h2>
-<p>A Permit to Work is a formal communication and authorization system used to control specified hazardous or non-routine work. A permit does not make a job safe by itself. Safety depends on correct hazard assessment, effective isolation, field verification, competent execution and coordination.</p>
-<h3>Typical permit categories</h3><ul><li>Hot work permit</li><li>Cold work permit</li><li>Confined space entry permit</li><li>Electrical work permit</li><li>Work at height permit</li><li>Excavation or ground disturbance permit</li><li>Line breaking or equipment opening authorization</li><li>Radiography permit, where applicable</li></ul>
-<h3>Permit lifecycle</h3><ol><li>Define scope, location, equipment and work period.</li><li>Conduct task risk assessment and identify SIMOPS conflicts.</li><li>Identify required isolations, draining, purging, testing and barriers.</li><li>Verify conditions at the worksite with the issuing and performing authorities.</li><li>Conduct toolbox talk and confirm worker understanding.</li><li>Monitor conditions and suspend the permit if the job or plant condition changes.</li><li>At completion, account for people and tools, reinstate equipment through the approved process and formally close the permit.</li></ol>
-<div class="warning"><strong>Do not:</strong> Start work on an expired, incomplete or mismatched permit. Never treat a permit signature as a substitute for physical verification of field conditions.</div>
-</div></section>
-
-<section class="detail-section" id="loto"><div class="container">
-<h2>4. Lockout Tagout (LOTO) and Energy Isolation</h2>
-<p>LOTO prevents unexpected energization, start-up or release of stored energy while people are installing, inspecting, cleaning or maintaining equipment. The isolation method must be suitable for the equipment and the site-approved energy control procedure.</p>
-<h3>Energy sources to consider</h3><ul><li>Electrical power and capacitors</li><li>Mechanical movement, rotating parts, springs and counterweights</li><li>Hydraulic and pneumatic pressure</li><li>Steam, hot liquids, thermal energy and cryogenic fluids</li><li>Gravity, suspended loads and elevated components</li><li>Process chemicals, pressure, vacuum and trapped material</li></ul>
-<h3>General LOTO workflow</h3><ol><li>Identify all energy sources and affected equipment.</li><li>Notify affected personnel and shut down using the normal procedure.</li><li>Isolate each energy source using approved isolation devices.</li><li>Apply personal locks and tags according to site rules.</li><li>Release, restrain or otherwise control stored energy.</li><li>Verify the zero-energy state using the approved test or try method.</li><li>Perform the work while maintaining isolation integrity.</li><li>After work, inspect the area, account for personnel and tools, remove locks under the approved rules and restore energy in a controlled manner.</li></ol>
-<div class="callout"><strong>Critical point:</strong> A stop button, selector switch, DCS command or interlock is not automatically an energy-isolating device. Use the designated physical isolation points and approved verification method.</div>
-</div></section>
-
-<section class="detail-section" id="confined"><div class="container">
-<h2>5. Confined Space Safety</h2>
-<p>A confined space may have restricted entry or exit, is not designed for continuous occupancy and may contain serious atmospheric, engulfment, mechanical or other hazards. Entry must be controlled under the applicable legal requirements and site procedure.</p>
-<h3>Key hazards</h3><ul><li>Oxygen deficiency or oxygen enrichment</li><li>Flammable or explosive atmosphere</li><li>Toxic gases or vapours</li><li>Engulfment, flooding or unexpected material entry</li><li>Heat stress, poor access, mechanical movement and electrical hazards</li></ul>
-<h3>Essential safeguards</h3><ul><li>Identify and isolate all connected process, mechanical and electrical sources.</li><li>Drain, clean, purge or ventilate only by approved methods suitable for the material and equipment.</li><li>Test the atmosphere with a suitable, calibrated instrument by a competent person, at appropriate levels and intervals.</li><li>Specify acceptable entry conditions and continuous or periodic monitoring as required by the risk assessment.</li><li>Provide a trained attendant, reliable communication and an entry log.</li><li>Prepare a site-specific rescue plan with suitable equipment and trained responders before entry.</li></ul>
-<div class="warning"><strong>Never attempt an improvised rescue entry.</strong> An unprotected rescuer can become another casualty. Activate the planned rescue response and follow the site emergency procedure.</div>
-</div></section>
-
-<section class="detail-section" id="height"><div class="container">
-<h2>6. Work at Height and Fall Prevention</h2>
-<p>Work at height includes work where a person could fall and suffer injury. The preferred approach is to avoid work at height where reasonably practicable, then prevent falls, and finally minimize the distance and consequences of a fall.</p>
-<h3>Key controls</h3><ul><li>Plan the task and select suitable access equipment such as a properly erected scaffold or appropriate platform.</li><li>Inspect ladders, scaffolds, platforms, guardrails and fall protection equipment before use and at required intervals.</li><li>Use certified anchorage and compatible fall protection systems selected by competent persons.</li><li>Protect openings and edges; barricade areas below where objects may fall.</li><li>Secure tools and materials against dropping.</li><li>Consider weather, wind, lighting, electrical proximity and rescue arrangements.</li><li>Ensure workers are trained and medically fit where required by site rules.</li></ul>
-<div class="callout"><strong>Rescue planning:</strong> A fall arrest system may prevent a person from hitting the ground, but suspension after a fall creates a serious emergency. A practical rescue plan and capable rescue arrangements must be ready before the work begins.</div>
-</div></section>
-
-<section class="detail-section" id="fire"><div class="container">
-<h2>7. Fire Prevention, Hot Work and Fire Watch</h2>
-<p>Fire requires fuel, oxygen and an ignition source. Industrial fire prevention focuses on controlling these elements, preventing leaks and accumulation, maintaining detection and protection systems and preparing people to respond.</p>
-<h3>Hot work controls</h3><ul><li>Obtain the required hot work authorization and complete the task risk assessment.</li><li>Identify combustible materials, flammable vapours, connected lines and adjacent areas.</li><li>Isolate, drain, clean or gas-test equipment as specified by the approved procedure.</li><li>Provide suitable fire extinguishers and a trained fire watch where required.</li><li>Protect drains, openings and nearby equipment from sparks and hot slag.</li><li>Stop work if gas-test results, process conditions or surrounding activities change.</li><li>Complete post-work fire watch for the period specified by the site procedure.</li></ul>
-<h3>Fire response principles</h3><p>Raise the alarm, notify the control room or emergency team, follow the site emergency plan and evacuate when instructed. Only trained and authorized persons should attempt incipient-stage firefighting when a safe escape route is maintained.</p>
-</div></section>
-
-<section class="detail-section" id="chemical"><div class="container">
-<h2>8. Chemical Handling, Storage and Transfer Safety</h2>
-<p>Chemical hazards may include toxicity, corrosivity, flammability, reactivity, oxidizing properties, pressure and environmental harm. Safe handling requires knowledge of the material, compatible equipment, controlled transfer and readiness for abnormal conditions.</p>
-<h3>Before handling a chemical</h3><ul><li>Review the current Safety Data Sheet (SDS) and site risk assessment.</li><li>Confirm chemical identity, concentration, container integrity and compatibility.</li><li>Check that transfer lines, hoses, gaskets, pumps and connections are suitable for the chemical and operating conditions.</li><li>Verify the destination tank, available capacity, line-up, venting and required containment.</li><li>Confirm bonding and grounding requirements for flammable liquid transfer.</li><li>Wear PPE selected from the SDS and task assessment; verify emergency shower and eyewash availability where required.</li><li>Use approved sampling, draining, purging and spill response procedures.</li></ul>
-<h3>Storage and segregation</h3><p>Segregate incompatible chemicals, protect containers from damage and unsuitable conditions, provide secondary containment where required, maintain clear labels and access routes, and inspect storage areas routinely.</p>
-<div class="warning"><strong>Never rely on smell</strong> to identify a gas or confirm that an atmosphere is safe. Use appropriate detection instruments and approved testing procedures.</div>
-</div></section>
-
-<section class="detail-section" id="machine"><div class="container">
-<h2>9. Machine, Equipment and Mechanical Safety</h2>
-<p>Moving machinery can cause entanglement, crushing, cutting, shearing and impact injuries. Guards and safety devices must remain in place and functional during operation.</p>
-<h3>Safe operating practices</h3><ul><li>Use fixed or interlocked guards designed for the hazard; never defeat them to save time.</li><li>Keep hands, loose clothing, jewellery and tools away from moving parts.</li><li>Use designated tools for clearing blockages and follow isolation procedures before intervention.</li><li>Inspect emergency stops and safety devices according to the maintenance schedule.</li><li>Ensure only trained persons operate forklifts, cranes, hoists and specialized machinery.</li><li>Report abnormal vibration, noise, leakage, overheating or damaged guards.</li></ul>
-</div></section>
-
-<section class="detail-section" id="ppe"><div class="container">
-<h2>10. Personal Protective Equipment (PPE) and Occupational Hygiene</h2>
-<p>PPE is the last line of defense against hazards that remain after higher-level controls have been applied. It must be selected for the specific exposure, correctly fitted, compatible with other PPE, maintained and replaced when damaged or expired.</p>
-<div class="table-wrap"><table><thead><tr><th>Exposure / Hazard</th><th>Possible protection (subject to assessment)</th><th>Important limitation</th></tr></thead><tbody>
-<tr><td>Impact or flying particles</td><td>Safety glasses, goggles or face shield</td><td>Face shields generally supplement, not replace, suitable eye protection.</td></tr>
-<tr><td>Chemical splash</td><td>Chemical-resistant gloves, suit, apron and eye/face protection</td><td>Material compatibility and breakthrough time must be checked.</td></tr>
-<tr><td>Noise</td><td>Suitable earplugs or earmuffs</td><td>Fit, exposure level and communication needs matter.</td></tr>
-<tr><td>Respiratory exposure</td><td>Correct respirator and filter or supplied-air system</td><td>Requires hazard assessment, fit testing and a respiratory protection program.</td></tr>
-<tr><td>Foot and head hazards</td><td>Safety footwear and suitable helmet</td><td>Choose the rating and type for the actual site hazard.</td></tr>
-</tbody></table></div>
-<h3>Occupational hygiene topics</h3><ul><li>Noise and vibration exposure</li><li>Heat stress and thermal comfort</li><li>Dust, fumes, vapours and gases</li><li>Ergonomics and manual handling</li><li>Lighting, ventilation and workplace sanitation</li><li>Exposure monitoring, health surveillance and hygiene practices where applicable</li></ul>
-</div></section>
-
-<section class="detail-section" id="emergency"><div class="container">
-<h2>11. Emergency Preparedness and Response</h2>
-<p>Emergency preparedness ensures that people know how to raise an alarm, communicate, evacuate, account for personnel and support response teams. Plans must reflect credible site scenarios and be tested through suitable drills.</p>
-<h3>Core elements</h3><ul><li>Recognized alarm signals and emergency communication channels</li><li>Defined roles for incident control, area wardens, first aiders and response teams</li><li>Clearly marked escape routes, assembly points and personnel accountability</li><li>Emergency equipment inspection and accessibility</li><li>Site-specific response plans for fire, chemical release, medical emergency and other credible events</li><li>Drill evaluation, corrective actions and refresher training</li></ul>
-<div class="callout"><strong>Worker action:</strong> Stop work, raise the alarm, warn nearby people if safe, move by the designated escape route and report to the assembly point. Do not re-enter until authorized by the emergency controller.</div>
-</div></section>
-
-<section class="detail-section" id="inspection"><div class="container">
-<h2>12. Safety Inspections, Observations and Incident Learning</h2>
-<p>Inspections and observations help identify unsafe conditions and work practices before they lead to harm. Near-miss reporting provides valuable learning even when no injury or damage occurred.</p>
-<h3>Good inspection practice</h3><ul><li>Use a defined scope and checklist appropriate to the area or activity.</li><li>Observe actual work practices, not only paperwork.</li><li>Record the hazard, potential consequence, immediate action and responsible owner.</li><li>Assign corrective actions with realistic due dates and risk-based priority.</li><li>Verify completion and confirm that the action controls the original risk.</li><li>Review recurring findings for systemic causes.</li></ul>
-<h3>Incident investigation</h3><p>Secure the scene, provide assistance, preserve relevant evidence, collect factual information, interview people respectfully and identify both immediate and underlying causes. Actions should strengthen systems and controls rather than simply blame individuals.</p>
-</div></section>
-
-<section class="detail-section" id="electrical"><div class="container">
-<h2>13. Electrical Safety</h2>
-<p>Electrical hazards include electric shock, arc flash, burns, fire and unexpected energization. Electrical work must be performed by authorized and competent persons under the applicable electrical safety rules.</p>
-<ul><li>Identify the correct circuit and isolation point before work.</li><li>Apply approved lockout and tagging requirements.</li><li>Prove the test instrument on a known source, test for absence of voltage and re-prove the instrument, following the approved procedure.</li><li>Use tools, test equipment and PPE rated for the task and electrical environment.</li><li>Inspect cables, plugs, temporary supplies and portable equipment before use.</li><li>Keep electrical equipment away from water and unsuitable hazardous atmospheres.</li><li>Maintain approach distances and barriers around exposed energized parts.</li></ul>
-<div class="warning"><strong>Never assume a circuit is dead</strong> because a switch is OFF, an indicator is dark or a control-room display shows stopped.</div>
-</div></section>
-
-<section class="detail-section" id="lifting"><div class="container">
-<h2>14. Lifting Operations and Material Handling</h2>
-<p>Lifting risks include dropped loads, equipment failure, struck-by incidents, overturning and contact with overhead services. Lifting operations should be planned and supervised in proportion to their complexity and risk.</p>
-<h3>Key checks</h3><ul><li>Confirm load weight, center of gravity, lifting points and travel path.</li><li>Select lifting equipment and accessories with adequate rated capacity and valid inspection status.</li><li>Inspect slings, shackles, hooks, wire ropes and safety latches before use.</li><li>Use competent operators, riggers and signalers.</li><li>Establish an exclusion zone and never allow people under a suspended load.</li><li>Consider wind, ground condition, overhead obstructions and nearby operations.</li><li>Use mechanical aids and team-lifting methods for manual handling where appropriate.</li></ul>
-</div></section>
-
-<section class="detail-section" id="management"><div class="container">
-<h2>15. Industrial Safety Management, Training and Performance</h2>
-<p>An effective safety management system defines responsibilities, competence requirements, operating controls, contractor arrangements, inspections, emergency plans, incident learning and periodic review.</p>
-<h3>Important management elements</h3><ul><li>Leadership commitment and worker consultation</li><li>Legal and other requirements register</li><li>Competence, induction and task-specific training</li><li>Contractor selection, coordination and supervision</li><li>Management of change for workplace and equipment changes</li><li>Document control, audits and management review</li><li>Corrective and preventive action tracking</li></ul>
-<h3>Safety performance indicators</h3><p>Use a balanced set of leading indicators (such as training completion, inspection quality, overdue corrective actions and safety-critical equipment checks) and lagging indicators (such as injuries, lost-time cases and occupational illness data). Interpret metrics with context; a low incident count alone does not prove that risks are well controlled.</p>
-</div></section>
 
 <section class="container" id="field-checklist">
 <div class="section-heading"><h2>Pre-Job Industrial Safety Checklist</h2><p>A practical discussion aid. Use the approved site checklist for formal authorization.</p></div>
