@@ -46,6 +46,29 @@ footer h3,footer h4{color:var(--gold);margin-bottom:12px}footer p,footer a{font-
 @media(max-width:1050px){nav{gap:10px}nav a{font-size:11px}}
 @media(max-width:850px){.topbar{min-height:72px}.menu-btn{display:block}nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy);padding:12px 22px 20px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid #ffffff20}nav.open{display:flex}nav a{padding:11px 4px;border-bottom:1px solid #ffffff18;font-size:14px}.hero-inner{grid-template-columns:1fr}.hero{padding:62px 22px}.hero-panel{max-width:620px}.cards{grid-template-columns:repeat(2,1fr)}.footer-inner{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.brand img{width:58px;height:58px}.brand-text strong{font-size:17px}.brand-text span{font-size:9px}.hero h1{font-size:37px}.hero p{font-size:15px}.cards{grid-template-columns:1fr}.section{padding:52px 17px}.section-head h2{font-size:27px}.footer-inner{grid-template-columns:1fr}.cta h2{font-size:26px}}
+.youtube-btn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 9px;
+padding: 12px 20px;
+background: #ff0033;
+color: #ffffff;
+border-radius: 6px;
+font-size: 13px;
+font-weight: bold;
+transition: .2s ease;
+}
+
+.youtube-btn svg {
+width: 21px;
+height: 21px;
+}
+
+.youtube-btn:hover {
+background: #cc0029;
+transform: translateY(-2px);
+}
 </style>
 </head>
 <body>
@@ -60,7 +83,21 @@ footer h3,footer h4{color:var(--gold);margin-bottom:12px}footer p,footer a{font-
 <div class="eyebrow">Learn • Stay Safe • Save Lives</div>
 <h1>Building Safer Industries Through <span>Knowledge</span></h1>
 <p>Explore practical learning resources in Process Safety, Industrial Safety, Chemical Manufacturing, Production Excellence and Quality Management. Learn skills that help create safer and more productive workplaces.</p>
-<div class="actions"><a class="btn btn-gold" href="process-safety.html">Explore Process Safety</a><a class="btn btn-outline" href="learning.html">Start Learning</a></div>
+<div class="actions">
+<a class="btn btn-gold" href="process-safety.html">Explore Process Safety</a>
+
+<a class="btn btn-outline" href="learning.html">Start Learning</a>
+
+<a class="youtube-btn"
+href="https://youtube.com/@gururayofhope"
+target="_blank" rel="noopener noreferrer"
+aria-label="Visit GuruRayOfHope YouTube Channel">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/>
+</svg>
+YouTube
+</a>
+</div>
 </div><div class="hero-panel"><h3>Explore Our Academy</h3><ul>
 <li>✓ Process Safety Management</li><li>✓ HAZOP, HIRA and Risk Assessment</li><li>✓ PTW, LOTO and Industrial Safety</li><li>✓ Production and Lean Excellence</li><li>✓ Quality Management, ISO 9001 and GMP</li><li>✓ Quizzes and Interview Preparation</li>
 </ul></div></div></section>
