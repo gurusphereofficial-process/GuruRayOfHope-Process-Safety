@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free Chemical Safety Fundamentals course covering chemical hazards, labels, SDS, storage, handling, exposure controls, spills and emergency response.">
+<title>Chemical Safety Fundamentals | GuruRayOfHope</title>
+<style>
+:root{--navy:#101d36;--navy2:#1b3155;--gold:#f2bd4a;--ink:#172033;--muted:#5c687b;--paper:#f4f6fa;--line:#dce2ec;--green:#16794b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+.wrap{max-width:1050px;margin:auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:46px 20px 42px;border-bottom:5px solid var(--gold)}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:1.4px;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;margin:10px 0 14px}header p{max-width:760px;color:#e2e9f5;margin:0;font-size:1.08rem}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.pill{background:#ffffff18;border:1px solid #ffffff40;border-radius:30px;padding:6px 12px;font-size:.9rem}
+main{padding:28px 0 55px}.panel,.lesson,.quiz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin:0 0 20px;box-shadow:0 5px 18px rgba(18,34,61,.045)}
+h2{color:var(--navy);margin:0 0 12px;font-size:1.55rem}h3{color:var(--navy2);margin:18px 0 7px;font-size:1.12rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.tile{background:#f7f9fc;border:1px solid var(--line);padding:14px;border-radius:10px}.tile strong{display:block;color:var(--navy)}
+.lesson{scroll-margin-top:18px}.lesson-number{color:#946300;font-weight:700;font-size:.82rem;letter-spacing:1px;text-transform:uppercase}
+.callout{background:#fff8e7;border-left:4px solid var(--gold);padding:13px 16px;border-radius:7px;margin:14px 0}
+.note{background:#edf5ff;border-left:4px solid #4b83c4;padding:13px 16px;border-radius:7px;margin:14px 0}
+ul{padding-left:22px}li{margin:5px 0}.diagram{background:var(--navy);color:#fff;padding:16px;border-radius:10px;text-align:center;font-weight:700}
+button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:11px 17px;font-weight:700;cursor:pointer}button:hover{background:#29466f}
+.question{padding:15px 0;border-top:1px solid var(--line)}.question:first-of-type{border-top:0}.question p{font-weight:700;margin:0 0 8px}.question label{display:block;padding:5px 0;cursor:pointer}.result{font-weight:700;margin-top:14px}
+.links{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px}.links a,footer a{color:var(--gold);font-weight:700;text-decoration:none}
+.small{font-size:.92rem;color:var(--muted)}.progress{height:8px;background:#e7ebf2;border-radius:20px;overflow:hidden;margin-top:10px}.progress span{display:block;height:100%;width:0;background:var(--gold)}
+footer{background:var(--navy);color:#dce5f3;padding:24px 20px;text-align:center}
+@media(max-width:600px){.panel,.lesson,.quiz{padding:18px}.wrap{padding:0 14px}header{padding:36px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Free Professional Learning Course</div>
+<h1>Chemical Safety Fundamentals</h1>
+<p>Learn how to recognize chemical hazards, understand labels and Safety Data Sheets, store and handle chemicals safely, control exposure and respond to spills and emergencies.</p>
+<div class="meta"><span class="pill">8 Learning Modules</span><span class="pill">Chemical Plant Examples</span><span class="pill">Interactive Quiz</span><span class="pill">Beginner Friendly</span></div>
+</div></header>
+<main class="wrap">
+<section class="panel">
+<h2>Course Overview</h2>
+<p>Chemicals are used throughout chemical, pharmaceutical, agrochemical and other manufacturing industries. They may present health, fire, reactivity, corrosion or environmental hazards. Safe chemical management requires reliable information, suitable engineering controls, trained people and approved procedures.</p>
+<div class="grid">
+<div class="tile"><strong>Who should attend?</strong>Production, warehouse, laboratory, maintenance, EHS staff, supervisors and contractors.</div>
+<div class="tile"><strong>What you will learn</strong>How to identify chemical hazards and apply basic controls during storage, transfer and use.</div>
+<div class="tile"><strong>Learning approach</strong>Simple explanations, industrial examples and a short knowledge check.</div>
+</div>
+<div class="callout"><strong>Learning objective:</strong> Use chemical hazard information to recognize risks, select suitable controls and know when specialist guidance is required.</div>
+</section>
+<section class="panel">
+<h2>Course Modules</h2>
+<ol>
+<li>Introduction to Chemical Hazards</li>
+<li>GHS Labels, Pictograms and Safety Data Sheets</li>
+<li>Chemical Classification and Routes of Exposure</li>
+<li>Safe Chemical Storage and Segregation</li>
+<li>Safe Chemical Handling and Transfer</li>
+<li>Exposure Prevention and Personal Protective Equipment</li>
+<li>Chemical Spills, Leaks and Emergency Response</li>
+<li>Chemical Safety Management and Practical Case Study</li>
+</ol>
+<div class="progress"><span id="progressBar"></span></div>
+<p class="small" id="progressText">Start learning to track your module progress on this page.</p>
+</section>
+
+<section class="lesson" id="m1">
+<div class="lesson-number">Module 01</div><h2>Introduction to Chemical Hazards</h2>
+<p>A chemical hazard is an intrinsic property of a substance or mixture that can cause harm. The actual risk depends on the hazard, the amount present, the way people may be exposed and the effectiveness of controls.</p>
+<h3>Common categories of chemical hazards</h3><ul><li><strong>Toxic:</strong> May cause harmful health effects through inhalation, skin contact, ingestion or other exposure routes.</li><li><strong>Corrosive:</strong> Can damage skin, eyes or materials.</li><li><strong>Flammable:</strong> Can ignite under suitable conditions.</li><li><strong>Oxidizing:</strong> May cause or intensify fire by supporting combustion.</li><li><strong>Reactive:</strong> May react dangerously with incompatible substances, heat, water or other conditions.</li><li><strong>Environmental:</strong> May harm aquatic life or the environment.</li></ul>
+<h3>Hazard versus risk</h3><p>Hazard describes the potential to cause harm. Risk considers the likelihood and severity of harm under the actual conditions of use.</p>
+<div class="callout"><strong>Plant example:</strong> A corrosive chemical in a closed, compatible and well-maintained transfer system may have controlled exposure risk. A leaking hose connection can create a much higher risk of splash and contact.</div>
+</section>
+
+<section class="lesson" id="m2">
+<div class="lesson-number">Module 02</div><h2>GHS Labels, Pictograms and Safety Data Sheets</h2>
+<p>The <strong>Globally Harmonized System (GHS)</strong> provides a framework for classifying and communicating chemical hazards. Local implementation and legal requirements can vary.</p>
+<h3>What to check on a chemical label</h3><ul><li>Product identifier and supplier information.</li><li>Hazard pictograms.</li><li>Signal word, such as Danger or Warning, where assigned.</li><li>Hazard statements describing the nature of the hazard.</li><li>Precautionary statements describing prevention, response, storage and disposal measures.</li></ul>
+<h3>Safety Data Sheet (SDS)</h3><p>An SDS provides detailed information about a chemical. Commonly used sections include:</p>
+<ul><li>Section 1: Identification.</li><li>Section 2: Hazard identification.</li><li>Section 4: First-aid measures.</li><li>Section 5: Fire-fighting measures.</li><li>Section 6: Accidental release measures.</li><li>Section 7: Handling and storage.</li><li>Section 8: Exposure controls and personal protection.</li><li>Section 10: Stability and reactivity.</li></ul>
+<div class="callout"><strong>Plant example:</strong> Before receiving a new solvent, the responsible team should review its current SDS, label, compatibility, storage requirements and emergency measures before approving its use.</div>
+<div class="note"><strong>Remember:</strong> Use the current SDS for the exact product and supplier. Do not rely on an old printout or an SDS for a similar-sounding chemical.</div>
+</section>
+
+<section class="lesson" id="m3">
+<div class="lesson-number">Module 03</div><h2>Chemical Classification and Routes of Exposure</h2>
+<p>Understanding how a chemical can enter or affect the body helps determine suitable exposure controls.</p>
+<h3>Main routes of exposure</h3><ul><li><strong>Inhalation:</strong> Breathing vapours, gases, mists, fumes or dusts.</li><li><strong>Skin absorption or contact:</strong> A chemical may pass through skin or cause local damage.</li><li><strong>Eye contact:</strong> Splashes, dust or vapour may injure the eyes.</li><li><strong>Ingestion:</strong> Chemicals may enter the mouth through contaminated hands, food or drink.</li></ul>
+<h3>Factors that influence exposure</h3><p>Consider the chemical's physical form, concentration, volatility, quantity, temperature, task duration, ventilation, work method and the possibility of leaks or splashes.</p>
+<div class="callout"><strong>Plant example:</strong> Opening a sampling point on a volatile chemical line may release vapour or cause a splash. A closed sampling arrangement, suitable ventilation and an approved sampling procedure can reduce exposure potential.</div>
+<div class="note"><strong>Important:</strong> Odour is not a reliable method of detecting hazardous exposure. Some chemicals have poor warning properties, and a person's ability to smell a substance can vary.</div>
+</section>
+
+<section class="lesson" id="m4">
+<div class="lesson-number">Module 04</div><h2>Safe Chemical Storage and Segregation</h2>
+<p>Chemicals must be stored in compatible containers and locations that meet their hazard, temperature, ventilation, containment and regulatory requirements. Incompatible materials must be segregated to prevent dangerous reactions if a leak or spill occurs.</p>
+<h3>Good storage practices</h3><ul><li>Maintain clear identification and labels on containers.</li><li>Use compatible containers and suitable secondary containment where required.</li><li>Segregate incompatible chemicals based on SDS information and a compatibility assessment.</li><li>Keep flammable chemicals away from ignition sources and store them in approved arrangements.</li><li>Protect containers from heat, direct sunlight, moisture or physical damage as applicable.</li><li>Keep aisles, exits, emergency equipment and access routes clear.</li><li>Inspect storage areas and containers for leaks, corrosion, damage and expiry or stability concerns.</li></ul>
+<h3>Compatibility matters</h3><p>Do not assume that chemicals can be stored together because they are in sealed containers. A spill, fire or container failure can bring incompatible substances into contact.</p>
+<div class="callout"><strong>Plant example:</strong> Acids and alkalis, oxidizers and flammables, or water-reactive substances and water sources may require specific segregation. Always use the chemical-specific SDS and an approved compatibility assessment.</div>
+</section>
+
+<section class="lesson" id="m5">
+<div class="lesson-number">Module 05</div><h2>Safe Chemical Handling and Transfer</h2>
+<p>Chemical transfer tasks can create exposure, spill, fire and reaction hazards. The safest approach is to use a properly designed system, minimize open handling and follow the approved operating procedure.</p>
+<h3>Before starting a transfer</h3><ul><li>Confirm the correct chemical, source, destination and required quantity.</li><li>Check the approved procedure, line identification and equipment suitability.</li><li>Verify that hoses, couplings, seals and connections are compatible and in good condition.</li><li>Confirm required ventilation, containment, grounding or bonding and other controls based on the chemical and task assessment.</li><li>Check that the destination has adequate capacity and the correct connection is selected.</li><li>Confirm emergency arrangements and suitable spill equipment are available.</li></ul>
+<h3>During and after transfer</h3><ul><li>Monitor the operation as required by the procedure.</li><li>Do not leave a transfer unattended unless the system and procedure specifically permit it.</li><li>Stop and report leaks, abnormal pressure, unexpected flow or equipment damage.</li><li>Depressurize, drain or disconnect only using the approved safe method.</li><li>Close, cap, label and return equipment to its designated condition.</li></ul>
+<div class="callout"><strong>Plant example:</strong> During tanker unloading, verify the tanker identity, chemical documentation, receiving tank, line-up, hose condition, overfill controls, earthing/bonding where required and communication arrangements under the approved unloading checklist.</div>
+</section>
+
+<section class="lesson" id="m6">
+<div class="lesson-number">Module 06</div><h2>Exposure Prevention and Personal Protective Equipment</h2>
+<p>The preferred strategy is to prevent or minimize chemical release at source. PPE is selected for the remaining risk and must not replace feasible engineering controls.</p>
+<h3>Hierarchy of controls for chemical exposure</h3><ul><li><strong>Elimination:</strong> Remove the need to use the hazardous chemical where practicable.</li><li><strong>Substitution:</strong> Use a less hazardous alternative after a proper technical review.</li><li><strong>Engineering:</strong> Closed transfer, enclosure, local exhaust ventilation and suitable containment.</li><li><strong>Administrative:</strong> Procedures, training, restricted access, exposure monitoring and hygiene rules.</li><li><strong>PPE:</strong> Chemical-compatible gloves, goggles, face protection, protective clothing and respiratory protection where assessed as necessary.</li></ul>
+<h3>PPE selection</h3><p>Glove and suit material must be compatible with the specific chemical and exposure conditions. Respiratory protection requires a proper hazard assessment, suitable selection, fit testing where applicable, training, maintenance and a respiratory protection programme.</p>
+<div class="note"><strong>Do not guess PPE compatibility.</strong> Check the SDS, manufacturer compatibility data and your site's approved PPE selection guidance. A glove suitable for one solvent may not protect against another.</div>
+<div class="callout"><strong>Plant example:</strong> For a corrosive chemical sampling task, use an engineered closed sampling system where available, then select the required PPE based on the approved task risk assessment and chemical-specific information.</div>
+</section>
+
+<section class="lesson" id="m7">
+<div class="lesson-number">Module 07</div><h2>Chemical Spills, Leaks and Emergency Response</h2>
+<p>A chemical spill or leak can create health, fire, reactivity and environmental hazards. The correct response depends on the chemical, quantity, location, release conditions and available trained resources.</p>
+<h3>Initial response principles</h3><ol><li>Raise the alarm and warn people in the affected area.</li><li>Move away from the release and approach only as directed by the emergency plan.</li><li>Do not touch, walk through or attempt to identify an unknown substance by smell.</li><li>Isolate the area and restrict access under the site emergency arrangements.</li><li>Notify the control room or emergency response team with the information available from a safe location.</li><li>Only trained and authorized responders with suitable equipment should assess and control the release.</li></ol>
+<h3>First aid</h3><p>Follow the chemical-specific SDS and site emergency medical arrangements. Use designated emergency showers or eyewash facilities when required and seek prompt medical evaluation. Do not delay emergency care while searching for paperwork.</p>
+<div class="note"><strong>Never attempt an uncontrolled cleanup.</strong> Do not neutralize, absorb, wash away or enter a contaminated area unless the response has been assessed and you are trained, equipped and authorized.</div>
+<div class="callout"><strong>Plant example:</strong> If a drum of an unknown or highly hazardous chemical leaks in a warehouse, raise the alarm, keep people away and let the designated response team identify the substance and determine the response method.</div>
+</section>
+
+<section class="lesson" id="m8">
+<div class="lesson-number">Module 08</div><h2>Chemical Safety Management and Practical Case Study</h2>
+<p><strong>Scenario:</strong> A production team plans to introduce a new raw material for a batch process. The material will be received in drums and transferred to a day tank.</p>
+<h3>Questions before introduction</h3><ul><li>Has the chemical been technically reviewed and approved?</li><li>Is the current supplier SDS available and understood?</li><li>Have health, fire, reactivity and environmental hazards been assessed?</li><li>Are storage locations and segregation arrangements suitable?</li><li>Are the drum, pump, hose, seals, piping and destination tank compatible?</li><li>Are ventilation, containment and exposure controls adequate?</li><li>Have operating procedures, PPE selection, training and emergency arrangements been updated?</li><li>Has the required management-of-change and pre-startup review process been completed?</li></ul>
+<h3>Ongoing chemical safety management</h3><p>Maintain an accurate chemical inventory, current SDS access, container labelling, compatibility information, inspections, training records and incident learning. Review controls when chemicals, suppliers, quantities, equipment or process conditions change.</p>
+<div class="callout"><strong>Takeaway:</strong> Chemical safety begins before a container reaches the plant and continues through receiving, storage, transfer, use, waste handling and disposal.</div>
+</section>
+
+<section class="quiz" id="quiz">
+<div class="lesson-number">Knowledge Check</div><h2>Test Your Understanding</h2>
+<form id="quizForm">
+<div class="question"><p>1. What does a chemical hazard describe?</p><label><input type="radio" name="q1" value="a"> The potential of a chemical to cause harm</label><label><input type="radio" name="q1" value="b"> Only the amount stored in a warehouse</label><label><input type="radio" name="q1" value="c"> The colour of the container</label></div>
+<div class="question"><p>2. Which SDS section commonly provides handling and storage information?</p><label><input type="radio" name="q2" value="a"> Section 2</label><label><input type="radio" name="q2" value="b"> Section 7</label><label><input type="radio" name="q2" value="c"> Section 15</label></div>
+<div class="question"><p>3. Is smell a reliable way to confirm that the atmosphere is safe?</p><label><input type="radio" name="q3" value="a"> Yes, always</label><label><input type="radio" name="q3" value="b"> Only for solvents</label><label><input type="radio" name="q3" value="c"> No</label></div>
+<div class="question"><p>4. What should guide chemical segregation?</p><label><input type="radio" name="q4" value="a"> Container colour alone</label><label><input type="radio" name="q4" value="b"> Chemical compatibility information and an approved assessment</label><label><input type="radio" name="q4" value="c"> Available floor space only</label></div>
+<div class="question"><p>5. Is PPE a replacement for feasible engineering controls?</p><label><input type="radio" name="q5" value="a"> Yes</label><label><input type="radio" name="q5" value="b"> No</label></div>
+<div class="question"><p>6. What is the appropriate first response to an unknown chemical spill?</p><label><input type="radio" name="q6" value="a"> Touch it to identify the material</label><label><input type="radio" name="q6" value="b"> Wash it into the drain</label><label><input type="radio" name="q6" value="c"> Raise the alarm, move away and notify the response team</label></div>
+<button type="submit">Check My Answers</button><div class="result" id="quizResult" aria-live="polite"></div>
+</form>
+</section>
+
+<section class="panel">
+<h2>Important Safety Disclaimer</h2>
+<p class="small">This course is for general learning and awareness. It is not a chemical handling procedure, emergency response plan, exposure assessment or authorization to perform work. Always use the current SDS for the exact chemical and supplier, applicable regulations, approved site procedures and competent-person guidance. Chemical compatibility, PPE, ventilation, transfer systems, spill response and waste disposal must be assessed for the actual substance and task. Never handle an unknown release or enter a contaminated area unless trained, equipped and authorized.</p>
+<div class="links"><a href="courses.html">← Back to Free Courses</a><a href="learning.html">Learning Centre</a><a href="index.html">Home</a></div>
+</section>
+</main>
+<footer><div class="wrap">GuruRayOfHope Process Safety Academy<br><span class="small" style="color:#dce5f3">Learn • Stay Safe • Save Lives</span></div></footer>
+<script>
+const answers={q1:"a",q2:"b",q3:"c",q4:"b",q5:"b",q6:"c"};
+document.getElementById("quizForm").addEventListener("submit",function(e){
+ e.preventDefault();let score=0;const total=Object.keys(answers).length;
+ for(const [q,a] of Object.entries(answers)){const selected=this.querySelector('input[name="'+q+'"]:checked');if(selected&&selected.value===a)score++;}
+ const result=document.getElementById("quizResult");
+ result.textContent="Your score: "+score+" / "+total+". "+(score>=5?"Excellent work!":"Review the modules and try again.");
+ result.style.color=score>=5?"#16794b":"#9a5b00";
+});
+const modules=[...document.querySelectorAll(".lesson")],seen=new Set();
+const bar=document.getElementById("progressBar"),txt=document.getElementById("progressText");
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){seen.add(entry.target.id);bar.style.width=(seen.size/modules.length*100)+"%";txt.textContent=seen.size+" of "+modules.length+" modules visited.";}});},{threshold:.35});
+modules.forEach(m=>observer.observe(m));
+</script>
+</body>
+</html>
