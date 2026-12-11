@@ -2,277 +2,366 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Explore process safety, industrial safety, quality management, production excellence, chemical industry checklists and practical learning resources from GuruRayOfHope Process Safety Academy.">
-<meta name="keywords" content="Process Safety Resources, HAZOP Checklist, HIRA, PTW, LOTO, Industrial Safety, Chemical Safety, Quality Management, ISO 9001, Production Excellence">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the GuruRayOfHope Process Safety Academy resource library: process safety, chemical safety, industrial safety, production, quality, learning guides, checklists and knowledge tools.">
+<meta name="keywords" content="Process Safety Resources, Chemical Industry Safety, HAZOP, HIRA, PSM, PTW, LOTO, PSSR, Incident Investigation, Production Excellence, ISO 9001, GMP, Lean Six Sigma">
 <meta name="author" content="GuruRayOfHope Process Safety Academy">
 <meta name="theme-color" content="#07182d">
 <title>Resource Library | GuruRayOfHope Process Safety Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <style>
-:root{--navy:#07182d;--navy2:#174267;--gold:#e5b94f;--ink:#102b49;--text:#26364a;--muted:#64748b;--line:#dce5ef;--pale:#f4f7fb;--white:#fff}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.7;background:var(--pale)}
-a{text-decoration:none}
-header{background:var(--navy);color:white;padding:0 3%}
-.topbar{max-width:1250px;min-height:96px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand-link{display:flex;align-items:center;gap:12px;min-width:230px;color:white}
-.brand-link img{width:70px;height:70px;object-fit:contain}
-.brand-text strong{display:block;font-size:21px;letter-spacing:.3px}
-.brand-text span{display:block;color:var(--gold);font-size:11px;font-weight:bold;letter-spacing:2px}
-.brand-text small{display:block;color:#dbe5ef;font-size:11px;margin-top:4px}
-#mainNav{display:flex;align-items:center;gap:17px}
-#mainNav a{color:white;font-size:13px;white-space:nowrap}
-#mainNav a:hover,#mainNav a[aria-current="page"]{color:var(--gold)}
-.menu-btn{display:none;background:transparent;color:white;border:1px solid #71839a;border-radius:7px;padding:7px 12px;font-size:22px;cursor:pointer}
-.hero{background:linear-gradient(120deg,var(--navy),var(--navy2));color:white;padding:58px 7%}
-.hero-inner{max-width:1150px;margin:auto}
-.hero small{color:var(--gold);font-weight:bold;letter-spacing:3px}
-.hero h1{font-size:clamp(32px,5vw,48px);line-height:1.15;margin:13px 0}
-.hero p{max-width:780px;color:#dbe5ef;font-size:17px}
-.container{max-width:1200px;margin:auto;padding:48px 22px 58px}
-.section-heading{text-align:center;margin-bottom:28px}
-.section-heading h2{font-size:clamp(25px,3vw,32px);line-height:1.25;color:var(--ink)}
-.section-heading p{color:var(--muted);margin-top:8px;font-size:16px}
-.search-wrap{max-width:620px;margin:0 auto 30px}
-.search-wrap label{display:block;color:var(--ink);font-weight:bold;margin-bottom:7px}
-.search-wrap input{width:100%;padding:13px 15px;border:1px solid #cbd7e4;border-radius:9px;background:white;font-size:16px;outline:none}
-.search-wrap input:focus{border-color:#b88a24;box-shadow:0 0 0 3px #e5b94f33}
-.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{display:flex;flex-direction:column;align-items:flex-start;min-height:300px;background:white;border:1px solid var(--line);border-radius:14px;padding:25px;box-shadow:0 3px 12px #10243b08;transition:transform .2s,border-color .2s,box-shadow .2s}
-.card:hover{border-color:#d6a938;transform:translateY(-3px);box-shadow:0 12px 26px #10243b12}
-.icon{display:flex;align-items:center;justify-content:center;width:52px;height:52px;margin-bottom:15px;border-radius:12px;background:#f3f6fa;font-size:28px}
-.card h3{color:var(--ink);font-size:19px;line-height:1.35;margin-bottom:10px}
-.card p{color:var(--muted);font-size:15px;line-height:1.65;margin-bottom:20px;flex:1}
-.card .card-link{
-display:flex;
-width:100%;
-min-height:54px;
-align-items:center;
-justify-content:center;
-gap:10px;
-margin-top:auto;
-padding:14px 18px;
-border:2px solid #d6a938;
-border-radius:9px;
-background:#0b2b4b;
-color:#ffffff !important;
-font-size:15px;
-font-weight:700;
-line-height:1.35;
-text-align:center;
-box-shadow:0 4px 12px rgba(7,24,45,.16);
-transition:background .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease;
+:root{
+ --navy:#07182d;--navy2:#12395d;--navy3:#1d527d;--gold:#e5b94f;
+ --ink:#102b49;--text:#26364a;--muted:#64748b;--line:#dce5ef;
+ --pale:#f4f7fb;--white:#fff;--softgold:#fff7e3;--green:#176b50;
+ --shadow:0 10px 28px rgba(7,24,45,.07)
 }
-.card .card-link:hover{
-background:#174267;
-border-color:#e5b94f;
-color:#ffffff !important;
-transform:translateY(-2px);
-box-shadow:0 7px 16px rgba(7,24,45,.22);
-}
-.card .card-link:focus-visible{
-outline:3px solid #e5b94f;
-outline-offset:3px;
-}
-.card .card-link span{font-size:18px}
-.no-results{display:none;text-align:center;padding:25px;color:var(--muted);background:white;border:1px solid var(--line);border-radius:10px}
-.info-panel{background:white;border:1px solid var(--line);border-radius:14px;padding:28px;margin-top:34px}
-.info-panel h2{color:var(--ink);font-size:23px;margin-bottom:12px}
-.info-panel ul{padding-left:22px;color:#526174;columns:2;column-gap:35px}
-.info-panel li{margin:7px 0;break-inside:avoid}
-.notice{background:#fff8e6;border-left:4px solid #d6a938;padding:16px 18px;margin-top:22px;border-radius:5px;color:#654d19;font-size:14px}
-footer{background:#061222;color:#cbd5e1;text-align:center;padding:27px 15px;margin-top:0;font-size:14px}
-footer a{color:var(--gold)}
-@media(max-width:1050px){#mainNav{gap:11px}#mainNav a{font-size:12px}.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{margin:0;background:var(--pale);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:inherit}
+button,input{font:inherit}
+.skip-link{position:absolute;left:-9999px;top:8px;background:#fff;color:var(--navy);padding:10px 14px;z-index:99}
+.skip-link:focus{left:8px}
+.site-header{background:var(--navy);color:#fff;padding:0 3%;border-bottom:3px solid var(--gold)}
+.topbar{max-width:1260px;min-height:92px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;min-width:220px;text-decoration:none;color:#fff}
+.brand img{width:66px;height:66px;object-fit:contain}
+.brand strong{display:block;font-size:20px;letter-spacing:.3px}
+.brand span{display:block;color:var(--gold);font-size:10px;font-weight:bold;letter-spacing:1.8px}
+.brand small{display:block;color:#dbe5ef;font-size:11px;margin-top:4px}
+.menu-btn{display:none;background:transparent;color:#fff;border:1px solid #71839a;border-radius:8px;padding:7px 12px;font-size:22px;cursor:pointer}
+.main-nav{display:flex;align-items:center;gap:16px}
+.main-nav a{color:#fff;font-size:13px;text-decoration:none;white-space:nowrap;padding:8px 0}
+.main-nav a:hover,.main-nav a[aria-current=page]{color:var(--gold)}
+.hero{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;padding:58px 7% 52px}
+.hero-inner{max-width:1160px;margin:auto}
+.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,49px);line-height:1.13;margin:13px 0 12px;max-width:850px}
+.hero p{max-width:790px;color:#dbe5ef;font-size:17px;margin:0}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 17px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}
+.hero-btn.primary{background:var(--gold);color:var(--navy)}
+.hero-btn.secondary{border:1px solid #9fb3c8;color:#fff}
+.container{max-width:1200px;margin:auto;padding:42px 22px 60px}
+.intro{text-align:center;margin:0 auto 25px;max-width:760px}
+.intro h2{color:var(--ink);font-size:clamp(24px,3vw,32px);margin:0 0 7px}
+.intro p{color:var(--muted);margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px auto 34px;max-width:850px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px;text-align:center}
+.stat strong{display:block;color:var(--navy);font-size:20px}
+.stat span{color:var(--muted);font-size:12px}
+.toolbar{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 28px;box-shadow:0 4px 15px rgba(7,24,45,.035)}
+.search-label{display:block;color:var(--ink);font-weight:700;margin-bottom:7px}
+.search-row{display:flex;gap:10px}
+.search-row input{width:100%;min-width:0;padding:13px 14px;border:1px solid #cbd7e4;border-radius:9px;background:#fff;color:var(--ink);outline:none}
+.search-row input:focus{border-color:#b88a24;box-shadow:0 0 0 3px #e5b94f35}
+.clear-btn{border:1px solid var(--line);background:#f7f9fc;color:var(--navy);border-radius:9px;padding:0 16px;font-weight:700;cursor:pointer}
+.filter-label{font-size:12px;color:var(--muted);font-weight:700;margin:15px 0 8px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter-btn{border:1px solid #d5deea;background:#f7f9fc;color:#34465c;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:700;cursor:pointer}
+.filter-btn:hover,.filter-btn[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.results-line{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:0 0 14px;color:var(--muted);font-size:13px}
+.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.resource-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:270px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 3px 12px rgba(16,36,59,.035);transition:transform .2s,border-color .2s,box-shadow .2s}
+.resource-card:hover{border-color:#d6a938;transform:translateY(-3px);box-shadow:var(--shadow)}
+.resource-card[hidden]{display:none}
+.card-top{display:flex;align-items:center;justify-content:space-between;width:100%;gap:10px;margin-bottom:14px}
+.card-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#f0f4f8;font-size:25px}
+.category-tag{font-size:10px;letter-spacing:.4px;text-transform:uppercase;font-weight:800;color:#75550e;background:var(--softgold);border:1px solid #f0dfa9;border-radius:999px;padding:5px 8px}
+.resource-card h3{color:var(--ink);font-size:18px;line-height:1.35;margin:0 0 8px}
+.resource-card p{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 17px;flex:1}
+.topic-list{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 17px}
+.topic-list span{font-size:11px;color:#526174;background:#f3f6fa;border-radius:5px;padding:3px 7px}
+.card-link{display:flex;width:100%;min-height:46px;align-items:center;justify-content:center;gap:9px;margin-top:auto;padding:11px 14px;border:1px solid var(--gold);border-radius:8px;background:#0b2b4b;color:#fff;text-decoration:none;font-size:14px;font-weight:700;text-align:center;transition:background .2s}
+.card-link:hover{background:var(--navy3)}
+.card-link:focus-visible,.filter-btn:focus-visible,.clear-btn:focus-visible,.menu-btn:focus-visible,.hero-btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.empty-state{display:none;text-align:center;padding:32px 18px;color:var(--muted);background:#fff;border:1px dashed #bdcbd9;border-radius:12px}
+.empty-state.show{display:block}
+.empty-state strong{display:block;color:var(--ink);font-size:17px;margin-bottom:5px}
+.section-panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px;margin-top:30px;box-shadow:0 3px 12px rgba(16,36,59,.03)}
+.section-panel h2{color:var(--ink);font-size:22px;margin:0 0 8px}
+.section-panel>p{color:var(--muted);margin:0 0 16px;font-size:14px}
+.pathway-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pathway{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:15px}
+.pathway strong{display:block;color:var(--navy);margin-bottom:5px}
+.pathway p{font-size:13px;color:var(--muted);margin:0}
+.notice{background:#fff8e6;border-left:4px solid var(--gold);padding:16px 18px;margin-top:22px;border-radius:6px;color:#654d19;font-size:13px}
+.request-panel{display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(120deg,#0b2948,#174267);color:#fff;border-radius:14px;padding:24px 26px;margin-top:28px}
+.request-panel h2{font-size:20px;margin:0 0 5px}
+.request-panel p{color:#dbe5ef;font-size:13px;margin:0}
+.request-panel a{flex-shrink:0;background:var(--gold);color:var(--navy);font-weight:800;text-decoration:none;border-radius:8px;padding:11px 15px;font-size:13px}
+footer{background:#061222;color:#cbd5e1;text-align:center;padding:27px 15px;font-size:13px}
+footer strong{color:#fff}
+footer .tagline{color:var(--gold);margin:3px 0}
+@media(max-width:1080px){.main-nav{gap:10px}.main-nav a{font-size:12px}.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:850px){
-.topbar{flex-wrap:wrap;padding:12px 0;min-height:unset}
-.menu-btn{display:block}
-#mainNav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:12px 0;gap:12px}
-#mainNav.open{display:flex}
-#mainNav a{font-size:15px}
+ .topbar{flex-wrap:wrap;padding:12px 0;min-height:unset}
+ .menu-btn{display:block}
+ .main-nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:10px 0 15px;gap:5px}
+ .main-nav.open{display:flex}
+ .main-nav a{font-size:15px;width:100%;padding:7px 0}
 }
-@media(max-width:600px){
-.brand-link{min-width:0}
-.brand-link img{width:58px;height:58px}
-.brand-text strong{font-size:17px}
-.brand-text span{font-size:9px;letter-spacing:1.2px}
-.brand-text small{font-size:10px}
-.hero{padding:45px 21px}
-.hero small{font-size:11px;letter-spacing:2px}
-.hero p{font-size:15px}
-.container{padding:36px 16px 44px}
-.section-heading{margin-bottom:22px}
-.section-heading p{font-size:14px}
-.resource-grid{grid-template-columns:1fr;gap:14px}
-.card{min-height:0;padding:21px}
-.card p{margin-bottom:12px}
-.info-panel{padding:21px;margin-top:24px}
-.info-panel h2{font-size:20px}
-.info-panel ul{columns:1}
+@media(max-width:650px){
+ .brand{min-width:0}.brand img{width:56px;height:56px}.brand strong{font-size:17px}.brand span{font-size:9px;letter-spacing:1.1px}.brand small{font-size:10px}
+ .hero{padding:43px 21px}.hero p{font-size:15px}.container{padding:32px 15px 44px}
+ .stats{gap:8px}.stat{padding:11px 5px}.stat strong{font-size:17px}.stat span{font-size:10px}
+ .resource-grid{grid-template-columns:1fr;gap:13px}.resource-card{min-height:0;padding:20px}
+ .pathway-grid{grid-template-columns:1fr}.request-panel{align-items:flex-start;flex-direction:column}
+ .search-row{flex-direction:column}.clear-btn{min-height:42px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-<div class="topbar">
-<a class="brand-link" href="index.html" aria-label="GuruRayOfHope home">
-<img src="logo.png" alt="GuruRayOfHope Process Safety Academy Logo">
-<div class="brand-text">
-<strong>GURURAYOFHOPE</strong>
-<span>PROCESS SAFETY ACADEMY</span>
-<small>Learn • Stay Safe • Save Lives</small>
-</div>
-</a>
-<button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
-<nav id="mainNav" aria-label="Main navigation">
-<a href="index.html">Home</a>
-<a href="about.html">About Us</a>
-<a href="process-safety.html">Process Safety</a>
-<a href="industrial-safety.html">Industrial Safety</a>
-<a href="production.html">Production</a>
-<a href="quality-management.html">Quality Management</a>
-<a href="learning.html">Learning</a>
-<a href="quiz.html">Quiz</a>
-<a href="resources.html" aria-current="page">Resources</a>
-<a href="contact.html">Contact</a>
-</nav>
-</div>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+ <div class="topbar">
+  <a class="brand" href="index.html" aria-label="GuruRayOfHope home">
+   <img src="logo.png" alt="GuruRayOfHope Process Safety Academy logo">
+   <span><strong>GURURAYOFHOPE</strong><span>PROCESS SAFETY ACADEMY</span><small>Learn • Stay Safe • Save Lives</small></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+  <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+   <a href="index.html">Home</a>
+   <a href="about.html">About Us</a>
+   <a href="process-safety.html">Process Safety</a>
+   <a href="industrial-safety.html">Industrial Safety</a>
+   <a href="production.html">Production</a>
+   <a href="quality-management.html">Quality Management</a>
+   <a href="learning.html">Learning</a>
+   <a href="quiz.html">Quiz</a>
+   <a href="resources.html" aria-current="page">Resources</a>
+   <a href="contact.html">Contact</a>
+  </nav>
+ </div>
 </header>
 
 <section class="hero">
-<div class="hero-inner">
-<small>KNOWLEDGE • TOOLS • PRACTICAL GUIDES</small>
-<h1>Safety Resources &amp; Knowledge Hub</h1>
-<p>Explore practical safety guides, checklists, learning materials and useful knowledge resources for chemical, pharmaceutical and manufacturing industries.</p>
-</div>
+ <div class="hero-inner">
+  <div class="eyebrow">Knowledge • Practical Guides • Learning Tools</div>
+  <h1>Industrial Knowledge &amp; Resource Library</h1>
+  <p>A structured learning hub for chemical, pharmaceutical and manufacturing professionals. Explore trusted learning pathways, practical topic guides, knowledge checks and reference material.</p>
+  <div class="hero-actions">
+   <a class="hero-btn primary" href="#library">Explore Resources ↓</a>
+   <a class="hero-btn secondary" href="learning.html">Browse Free Courses</a>
+  </div>
+ </div>
 </section>
 
-<main class="container">
-<div class="section-heading">
-<h2>Explore Our Resource Library</h2>
-<p>Choose a topic and strengthen your professional knowledge.</p>
-</div>
+<main class="container" id="main-content">
+ <section class="intro" aria-labelledby="intro-title">
+  <h2 id="intro-title">Your Professional Knowledge Hub</h2>
+  <p>Find a subject, choose a learning area and continue to the relevant section of the academy.</p>
+ </section>
 
-<div class="search-wrap">
-<label for="resourceSearch">Find a resource</label>
-<input id="resourceSearch" type="search" placeholder="Search process safety, HAZOP, quality, production..." autocomplete="off">
-</div>
+ <div class="stats" aria-label="Resource library highlights">
+  <div class="stat"><strong>10</strong><span>Knowledge categories</span></div>
+  <div class="stat"><strong>30+</strong><span>Free learning courses</span></div>
+  <div class="stat"><strong>Anytime</strong><span>Self-paced learning</span></div>
+ </div>
 
-<div class="resource-grid" id="resourceGrid">
-<article class="card">
-<div class="icon" aria-hidden="true">🛡️</div>
-<h3>Process Safety Management</h3>
-<p>Learn PSM fundamentals, process safety information, operating procedures and management systems.</p>
-<a class="card-link" href="process-safety.html">Explore Process Safety <span aria-hidden="true">→</span></a>
-</article>
-<article class="card">
-<div class="icon" aria-hidden="true">📋</div>
-<h3>HAZOP &amp; HIRA</h3>
-<p>Understand hazard identification, risk assessment, guide words, deviations and safeguards.</p>
-<a class="card-link" href="process-safety.html">Explore Safety Topics <span aria-hidden="true">→</span></a>
-</article>
-<article class="card">
-<div class="icon" aria-hidden="true">🔐</div>
-<h3>Permit to Work &amp; LOTO</h3>
-<p>Study safe work authorization, isolation principles and hazardous energy control.</p>
-<a class="card-link" href="industrial-safety.html">Explore Industrial Safety <span aria-hidden="true">→</span></a>
-</article>
-<article class="card">
-<div class="icon" aria-hidden="true">⚗️</div>
-<h3>Chemical Industry Safety</h3>
-<p>Learn about chemical hazards, safe handling, emergency preparedness and accident prevention.</p>
-<a class="card-link" href="industrial-safety.html">Explore Chemical Safety <span aria-hidden="true">→</span></a>
-</article>
-<article class="card">
-<div class="icon" aria-hidden="true">🏭</div>
-<h3>Production Excellence</h3>
-<p>Explore process improvement, operational performance, productivity and manufacturing systems.</p>
-<a class="card-link" href="production.html">Explore Production <span aria-hidden="true">→</span></a>
-</article>
-<article class="card">
-<div class="icon" aria-hidden="true">📚</div>
-<h3>Learning Materials</h3>
-<p>Build your knowledge through structured learning topics and practical educational content.</p>
-<a class="card-link" href="learning.html">Start Learning <span aria-hidden="true">→</span></a>
-</article>
-<article class="card">
-<div class="icon" aria-hidden="true">✅</div>
-<h3>Knowledge Assessment</h3>
-<p>Test your understanding of process safety, industrial safety and manufacturing excellence.</p>
-<a class="card-link" href="quiz.html">Attempt Quiz <span aria-hidden="true">→</span></a>
-</article>
-<article class="card">
-<div class="icon" aria-hidden="true">📈</div>
-<h3>Lean &amp; Six Sigma</h3>
-<p>Understand 5S, Kaizen, DMAIC, waste reduction and continuous improvement concepts.</p>
-<a class="card-link" href="production.html">Explore Production <span aria-hidden="true">→</span></a>
-</article>
-<article class="card">
-<div class="icon" aria-hidden="true">🚨</div>
-<h3>Incident Learning</h3>
-<p>Understand the importance of incident investigation, lessons learned and preventive actions.</p>
-<a class="card-link" href="industrial-safety.html">Explore Safety <span aria-hidden="true">→</span></a>
-</article>
-<article class="card">
-<div class="icon" aria-hidden="true">📊</div>
-<h3>Quality Management</h3>
-<p>Explore quality fundamentals, ISO 9001, GMP, documentation, deviations, CAPA and audits.</p>
-<a class="card-link" href="quality-management.html">Explore Quality Management <span aria-hidden="true">→</span></a>
-</article>
-</div>
+ <section id="library" aria-labelledby="library-title">
+  <div class="intro">
+   <h2 id="library-title">Explore the Resource Library</h2>
+   <p>Search by keyword or filter by subject to find the right learning area.</p>
+  </div>
+  <div class="toolbar">
+   <label class="search-label" for="resourceSearch">Search resources</label>
+   <div class="search-row">
+    <input id="resourceSearch" type="search" placeholder="Try HAZOP, chemical handling, GMP, LOTO..." autocomplete="off" aria-describedby="resultCount">
+    <button class="clear-btn" id="clearSearch" type="button">Clear</button>
+   </div>
+   <div class="filter-label">Filter by category</div>
+   <div class="filters" role="group" aria-label="Filter resource categories">
+    <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All Resources</button>
+    <button class="filter-btn" type="button" data-filter="process" aria-pressed="false">Process Safety</button>
+    <button class="filter-btn" type="button" data-filter="industrial" aria-pressed="false">Industrial Safety</button>
+    <button class="filter-btn" type="button" data-filter="chemical" aria-pressed="false">Chemical Safety</button>
+    <button class="filter-btn" type="button" data-filter="production" aria-pressed="false">Production</button>
+    <button class="filter-btn" type="button" data-filter="quality" aria-pressed="false">Quality</button>
+    <button class="filter-btn" type="button" data-filter="learning" aria-pressed="false">Learning &amp; Practice</button>
+   </div>
+  </div>
 
-<div class="no-results" id="noResults">No matching resources found. Try another keyword.</div>
+  <div class="results-line"><span id="resultCount" aria-live="polite">Showing 10 resource categories</span><span>Choose a card to explore</span></div>
 
-<section class="info-panel">
-<h2>Important Safety Checklists to Study</h2>
-<ul>
-<li>Permit to Work (PTW) review checklist</li>
-<li>Lockout Tagout (LOTO) verification checklist</li>
-<li>Pre-Startup Safety Review (PSSR) checklist</li>
-<li>Process hazard analysis preparation checklist</li>
-<li>Emergency preparedness review checklist</li>
-<li>Safety inspection and workplace observation checklist</li>
-<li>Incident investigation and corrective action checklist</li>
-</ul>
-<div class="notice">
-<strong>Important Note:</strong> These resources are intended for education and knowledge development. Always follow your site's approved procedures, applicable regulations and competent safety guidance before performing industrial activities.
-</div>
-</section>
+  <div class="resource-grid" id="resourceGrid">
+   <article class="resource-card" data-category="process" data-search="process safety management psm 14 elements process safety information operating procedures process hazard analysis mechanical integrity management of change pssr">
+    <div class="card-top"><div class="card-icon" aria-hidden="true">🛡️</div><span class="category-tag">Process Safety</span></div>
+    <h3>Process Safety Management</h3>
+    <p>Build an understanding of process safety systems, PSM elements, process risk controls and safe plant operation.</p>
+    <div class="topic-list"><span>PSM</span><span>PHA</span><span>MOC</span><span>PSSR</span></div>
+    <a class="card-link" href="process-safety.html">Explore Process Safety <span aria-hidden="true">→</span></a>
+   </article>
+
+   <article class="resource-card" data-category="process" data-search="hazop hira risk assessment hazard identification risk matrix safeguards guide words process hazard analysis">
+    <div class="card-top"><div class="card-icon" aria-hidden="true">📋</div><span class="category-tag">Risk Assessment</span></div>
+    <h3>HAZOP, HIRA &amp; Risk Assessment</h3>
+    <p>Study hazard identification, risk evaluation, HAZOP guide words, safeguards and risk-reduction principles.</p>
+    <div class="topic-list"><span>HAZOP</span><span>HIRA</span><span>Risk Matrix</span></div>
+    <a class="card-link" href="process-safety.html">Explore Risk Topics <span aria-hidden="true">→</span></a>
+   </article>
+
+   <article class="resource-card" data-category="industrial" data-search="permit to work ptw loto lockout tagout isolation hazardous energy hot work confined space work at height maintenance">
+    <div class="card-top"><div class="card-icon" aria-hidden="true">🔐</div><span class="category-tag">Industrial Safety</span></div>
+    <h3>Permit to Work &amp; LOTO</h3>
+    <p>Understand safe work authorization, isolation principles and control of hazardous energy during maintenance activities.</p>
+    <div class="topic-list"><span>PTW</span><span>LOTO</span><span>Isolation</span></div>
+    <a class="card-link" href="industrial-safety.html">Explore Industrial Safety <span aria-hidden="true">→</span></a>
+   </article>
+
+   <article class="resource-card" data-category="chemical" data-search="chemical safety hazardous chemicals handling storage compatibility sds msds ghs toxic gas flammable liquids static electricity">
+    <div class="card-top"><div class="card-icon" aria-hidden="true">⚗️</div><span class="category-tag">Chemical Safety</span></div>
+    <h3>Chemical Handling &amp; Storage</h3>
+    <p>Learn about chemical hazards, SDS information, compatibility, safe storage, exposure prevention and emergency precautions.</p>
+    <div class="topic-list"><span>SDS</span><span>GHS</span><span>Compatibility</span></div>
+    <a class="card-link" href="industrial-safety.html">Explore Chemical Safety <span aria-hidden="true">→</span></a>
+   </article>
+
+   <article class="resource-card" data-category="industrial" data-search="fire safety fire protection emergency response disaster management firefighting extinguisher evacuation incident lessons">
+    <div class="card-top"><div class="card-icon" aria-hidden="true">🚨</div><span class="category-tag">Emergency &amp; Fire</span></div>
+    <h3>Fire Safety &amp; Emergency Response</h3>
+    <p>Explore fire prevention, emergency preparedness, response fundamentals, evacuation and learning from industrial incidents.</p>
+    <div class="topic-list"><span>Fire Protection</span><span>Emergency</span><span>LFI</span></div>
+    <a class="card-link" href="industrial-safety.html">Explore Safety Topics <span aria-hidden="true">→</span></a>
+   </article>
+
+   <article class="resource-card" data-category="production" data-search="production excellence manufacturing operations process optimization productivity batch cycle time material balance efficiency">
+    <div class="card-top"><div class="card-icon" aria-hidden="true">🏭</div><span class="category-tag">Production</span></div>
+    <h3>Production &amp; Process Excellence</h3>
+    <p>Improve understanding of manufacturing operations, process performance, batch execution and production problem-solving.</p>
+    <div class="topic-list"><span>Operations</span><span>Optimization</span><span>Performance</span></div>
+    <a class="card-link" href="production.html">Explore Production <span aria-hidden="true">→</span></a>
+   </article>
+
+   <article class="resource-card" data-category="production" data-search="lean management six sigma dmaic kaizen 5s waste muda continuous improvement operational excellence">
+    <div class="card-top"><div class="card-icon" aria-hidden="true">📈</div><span class="category-tag">Continuous Improvement</span></div>
+    <h3>Lean Management &amp; Six Sigma</h3>
+    <p>Learn 5S, Kaizen, DMAIC, waste identification, process improvement and practical continuous improvement concepts.</p>
+    <div class="topic-list"><span>5S</span><span>Kaizen</span><span>DMAIC</span></div>
+    <a class="card-link" href="production.html">Explore Improvement Topics <span aria-hidden="true">→</span></a>
+   </article>
+
+   <article class="resource-card" data-category="quality" data-search="quality management iso 9001 gmp good manufacturing practice documentation deviation capa audit change control">
+    <div class="card-top"><div class="card-icon" aria-hidden="true">✅</div><span class="category-tag">Quality Management</span></div>
+    <h3>Quality Management &amp; GMP</h3>
+    <p>Understand quality systems, documentation practices, deviations, CAPA, audits and Good Manufacturing Practices.</p>
+    <div class="topic-list"><span>ISO 9001</span><span>GMP</span><span>CAPA</span></div>
+    <a class="card-link" href="quality-management.html">Explore Quality Management <span aria-hidden="true">→</span></a>
+   </article>
+
+   <article class="resource-card" data-category="learning" data-search="free courses learning materials study modules tutorials process safety industrial safety production quality management">
+    <div class="card-top"><div class="card-icon" aria-hidden="true">📚</div><span class="category-tag">Learning</span></div>
+    <h3>Free Courses &amp; Study Materials</h3>
+    <p>Access structured courses designed to build practical knowledge for chemical, pharmaceutical and manufacturing professionals.</p>
+    <div class="topic-list"><span>Self-paced</span><span>Modules</span><span>Examples</span></div>
+    <a class="card-link" href="learning.html">Browse Free Courses <span aria-hidden="true">→</span></a>
+   </article>
+
+   <article class="resource-card" data-category="learning" data-search="quiz knowledge assessment interview questions answers technical questions dcs operator production ehs process safety">
+    <div class="card-top"><div class="card-icon" aria-hidden="true">🧠</div><span class="category-tag">Practice &amp; Assessment</span></div>
+    <h3>Quizzes &amp; Knowledge Assessment</h3>
+    <p>Check your understanding of process safety, industrial safety, production and quality through knowledge assessments.</p>
+    <div class="topic-list"><span>Quiz</span><span>Practice</span><span>Revision</span></div>
+    <a class="card-link" href="quiz.html">Attempt a Quiz <span aria-hidden="true">→</span></a>
+   </article>
+  </div>
+
+  <div class="empty-state" id="emptyState" role="status">
+   <strong>No matching resource category found.</strong>
+   Try a different keyword or select “All Resources”.
+  </div>
+ </section>
+
+ <section class="section-panel" aria-labelledby="pathways-title">
+  <h2 id="pathways-title">Recommended Learning Pathways</h2>
+  <p>Not sure where to begin? Choose a pathway based on your professional role or learning goal.</p>
+  <div class="pathway-grid">
+   <div class="pathway"><strong>For Production Professionals</strong><p>Start with Production, Process Safety and Quality Management to connect daily operations with safe and consistent performance.</p></div>
+   <div class="pathway"><strong>For EHS &amp; Safety Professionals</strong><p>Start with Industrial Safety, Process Safety and Risk Assessment to strengthen hazard-control knowledge.</p></div>
+   <div class="pathway"><strong>For Students &amp; Job Seekers</strong><p>Start with Free Courses and use Quizzes to revise key concepts and check your understanding.</p></div>
+  </div>
+ </section>
+
+ <section class="section-panel" aria-labelledby="checklist-title">
+  <h2 id="checklist-title">Key Checklist Topics to Learn</h2>
+  <p>Use these topics as a study guide. Downloadable checklist files will be added when the academy publishes reviewed documents.</p>
+  <div class="pathway-grid">
+   <div class="pathway"><strong>Work Authorization</strong><p>Permit to Work review, isolation verification, LOTO and contractor safety.</p></div>
+   <div class="pathway"><strong>Process &amp; Equipment Safety</strong><p>PSSR preparation, process hazard analysis, equipment integrity and MOC review.</p></div>
+   <div class="pathway"><strong>Emergency &amp; Learning</strong><p>Emergency preparedness, incident reporting, investigation and corrective-action follow-up.</p></div>
+  </div>
+  <div class="notice"><strong>Important safety note:</strong> This website provides educational information and learning references. It does not replace approved site procedures, permits, risk assessments, legal requirements, equipment manuals or competent-person guidance. Always follow your organization's approved systems before carrying out work.</div>
+ </section>
+
+ <section class="request-panel">
+  <div><h2>Looking for a particular learning resource?</h2><p>Tell us which topic, checklist or learning guide would be useful to your professional development.</p></div>
+  <a href="contact.html">Contact the Academy →</a>
+ </section>
 </main>
 
 <footer>
-<p><strong>GuruRayOfHope Process Safety Academy</strong></p>
-<p>Learn • Stay Safe • Save Lives</p>
-<p>Practical Knowledge for Safer Industries</p>
-<p style="margin-top:12px">© 2026 GuruRayOfHope. All Rights Reserved.</p>
+ <p><strong>GuruRayOfHope Process Safety Academy</strong></p>
+ <p class="tagline">Learn • Stay Safe • Save Lives</p>
+ <p>Practical Knowledge for Safer Industries</p>
+ <p style="margin-top:12px">© 2026 GuruRayOfHope. All Rights Reserved.</p>
 </footer>
 
 <script>
-const menuBtn=document.getElementById("menuBtn");
-const mainNav=document.getElementById("mainNav");
-if(menuBtn&&mainNav){
-  menuBtn.addEventListener("click",function(){
-    const isOpen=mainNav.classList.toggle("open");
-    menuBtn.setAttribute("aria-expanded",String(isOpen));
-    menuBtn.setAttribute("aria-label",isOpen?"Close navigation":"Open navigation");
-    menuBtn.textContent=isOpen?"×":"☰";
+(function(){
+ const menuBtn=document.getElementById('menuBtn');
+ const mainNav=document.getElementById('mainNav');
+ if(menuBtn&&mainNav){
+  menuBtn.addEventListener('click',function(){
+   const open=mainNav.classList.toggle('open');
+   menuBtn.setAttribute('aria-expanded',String(open));
+   menuBtn.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+   menuBtn.textContent=open?'×':'☰';
   });
-}
-const resourceSearch=document.getElementById("resourceSearch");
-const resourceCards=[...document.querySelectorAll(".card")];
-const noResults=document.getElementById("noResults");
-resourceSearch.addEventListener("input",function(){
-  const query=this.value.trim().toLowerCase();
+  mainNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',function(){
+   mainNav.classList.remove('open');
+   menuBtn.setAttribute('aria-expanded','false');
+   menuBtn.setAttribute('aria-label','Open navigation');
+   menuBtn.textContent='☰';
+  }));
+ }
+ const search=document.getElementById('resourceSearch');
+ const cards=Array.from(document.querySelectorAll('.resource-card'));
+ const filters=Array.from(document.querySelectorAll('.filter-btn'));
+ const count=document.getElementById('resultCount');
+ const empty=document.getElementById('emptyState');
+ const clear=document.getElementById('clearSearch');
+ let activeFilter='all';
+ function update(){
+  const term=search.value.trim().toLowerCase();
   let visible=0;
-  resourceCards.forEach(card=>{
-    const match=card.innerText.toLowerCase().includes(query);
-    card.hidden=!match;
-    if(match)visible++;
+  cards.forEach(card=>{
+   const categoryMatch=activeFilter==='all'||card.dataset.category===activeFilter;
+   const text=(card.innerText+' '+(card.dataset.search||'')).toLowerCase();
+   const searchMatch=!term||text.includes(term);
+   const show=categoryMatch&&searchMatch;
+   card.hidden=!show;
+   if(show)visible++;
   });
-  noResults.style.display=visible?"none":"block";
-});
+  count.textContent='Showing '+visible+' of '+cards.length+' resource categories';
+  empty.classList.toggle('show',visible===0);
+ }
+ filters.forEach(button=>button.addEventListener('click',function(){
+  activeFilter=this.dataset.filter;
+  filters.forEach(item=>item.setAttribute('aria-pressed',String(item===this)));
+  update();
+ }));
+ search.addEventListener('input',update);
+ clear.addEventListener('click',function(){
+  search.value='';
+  activeFilter='all';
+  filters.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.filter==='all')));
+  update();
+  search.focus();
+ });
+ update();
+})();
 </script>
 </body>
 </html>
