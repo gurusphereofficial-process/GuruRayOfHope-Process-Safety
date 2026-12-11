@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Learn flammable liquid hazards, vapour risks, flash point awareness, static electricity, bonding, grounding, ignition control and safe transfer principles.">
+<title>Flammable Liquids &amp; Static Electricity | GuruRayOfHope</title>
+<style>
+:root{--navy:#101d35;--navy2:#1b3154;--gold:#e6b84a;--ink:#243047;--muted:#64748b;--paper:#f4f6fa;--line:#dce3ed;--green:#16845b;--red:#b83232}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+.wrap{max-width:1050px;margin:auto;padding:0 20px}header{background:linear-gradient(130deg,var(--navy),var(--navy2));color:#fff;padding:42px 20px 36px;border-bottom:5px solid var(--gold)}
+.eyebrow{color:var(--gold);font-size:.82rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin:10px 0 14px}header p{max-width:800px;color:#e3eaf4;margin:0}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:18px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}nav a{color:var(--navy);text-decoration:none;font-weight:700;font-size:.9rem}
+main{padding:30px 0 60px}.panel,.module,.quiz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin:0 0 20px;box-shadow:0 5px 18px rgba(16,29,53,.045)}
+h2{color:var(--navy);margin:0 0 12px;font-size:1.55rem}h3{color:var(--navy2);margin:16px 0 7px;font-size:1.15rem}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.stat{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:14px}.stat strong{display:block;color:var(--navy);font-size:1.2rem}
+.notice{border-left:4px solid var(--gold);background:#fff8e7;padding:14px 16px;border-radius:8px;margin-top:14px}.danger{border-left-color:var(--red);background:#fff2f2}
+.module{scroll-margin-top:85px}.module p{margin:8px 0}.module ul{padding-left:22px}.module li{margin:6px 0}.example{background:#f1f5fa;border-radius:9px;padding:13px 15px;margin-top:12px}
+.progress-shell{height:10px;background:#e6ebf2;border-radius:20px;overflow:hidden;margin:12px 0 5px}.progress-bar{height:100%;width:0;background:var(--green);transition:width .25s}
+.q{padding:16px 0;border-top:1px solid var(--line)}.q:first-of-type{border-top:0}.q label{display:block;margin:8px 0;cursor:pointer}.q input{margin-right:8px}
+button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:11px 17px;font-weight:700;cursor:pointer}button:hover{background:#263f68}#result{font-weight:700;margin-top:14px}
+footer{background:var(--navy);color:#dce5f2;padding:24px 20px;text-align:center}footer a{color:var(--gold)}
+@media(max-width:600px){.panel,.module,.quiz{padding:18px}.wrap{padding-left:15px;padding-right:15px}nav .wrap{gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">GuruRayOfHope Process Safety Academy</div>
+<h1>Flammable Liquids &amp; Static Electricity</h1>
+<p>Understand flammable liquid and vapour hazards, ignition sources, static charge generation, bonding and grounding principles, and safe industrial transfer practices.</p>
+</div></header>
+<nav><div class="wrap">
+<a href="courses.html">Course Catalogue</a><a href="learning.html">Learning Home</a><a href="#overview">Overview</a><a href="#modules">Modules</a><a href="#quiz">Knowledge Check</a>
+</div></nav>
+<main class="wrap">
+<section class="panel" id="overview">
+<h2>Course Overview</h2>
+<p>Flammable liquids are widely used in chemical, pharmaceutical, paint, coating and other manufacturing operations. Their vapours can form ignitable mixtures with air. Static electricity is one possible ignition source during activities such as liquid transfer, filling, filtration, mixing and movement of people or materials. Effective prevention requires suitable equipment design, ignition-source control, bonding and grounding where required, ventilation, procedures and trained personnel.</p>
+<div class="grid">
+<div class="stat"><strong>8 Modules</strong><span class="muted">Structured learning</span></div>
+<div class="stat"><strong>6 Questions</strong><span class="muted">Interactive quiz</span></div>
+<div class="stat"><strong>Plant Focus</strong><span class="muted">Chemical and pharma examples</span></div>
+</div>
+<div class="notice"><strong>Learning objective:</strong> Explain why flammable vapours and static discharge can create fire or explosion hazards, and identify the broad controls used to reduce ignition risk.</div>
+<div class="notice danger"><strong>Important safety limitation:</strong> This page is for learning only. It is not an engineering design guide or operating instruction. It does not specify safe transfer rates, equipment configurations, electrical limits or task steps. Follow the current site risk assessment, hazardous-area classification, approved SOPs, equipment design documents, applicable codes and competent engineering guidance.</div>
+</section>
+
+<section class="panel"><h2>Your Learning Progress</h2><p class="muted">Scroll through the modules. Completed modules are counted automatically during this visit.</p>
+<div class="progress-shell"><div class="progress-bar" id="progressBar"></div></div><strong id="progressText">0 of 8 modules viewed</strong></section>
+
+<div id="modules">
+<section class="module" id="m1"><h2>Module 1: Understanding Flammable Liquids</h2>
+<p>A flammable liquid can produce vapour that may ignite when mixed with air and exposed to an effective ignition source. The hazard depends on the liquid's properties, temperature, quantity, release conditions, ventilation and surrounding equipment.</p>
+<h3>Important concepts</h3><ul>
+<li><strong>Flash point:</strong> The lowest temperature, under a specified test method, at which a liquid gives off enough vapour to form an ignitable mixture near its surface.</li>
+<li><strong>Vapour pressure:</strong> A measure of a liquid's tendency to produce vapour at a given temperature.</li>
+<li><strong>Flammable range:</strong> The concentration range in air within which a particular vapour can ignite, subject to test conditions.</li>
+<li><strong>Autoignition temperature:</strong> A test-related temperature at which a substance may ignite without an external spark or flame.</li>
+</ul>
+<div class="example"><strong>Plant example:</strong> A solvent used in a pharmaceutical production area may release vapour during charging or transfer. A leak can create an ignitable atmosphere if vapour accumulates and an ignition source is present.</div>
+</section>
+
+<section class="module" id="m2"><h2>Module 2: Vapour Hazards and Fire or Explosion Risk</h2>
+<p>Many flammable liquid incidents involve vapour rather than the liquid itself. Vapour can travel from a release point, collect in low or poorly ventilated areas depending on its density and conditions, and reach an ignition source.</p>
+<h3>Conditions that can contribute to an incident</h3><ul>
+<li>Loss of containment from a hose, pump, flange, valve or container.</li>
+<li>Vapour accumulation due to inadequate ventilation or poor dispersion.</li>
+<li>Presence of an ignition source in a hazardous atmosphere.</li>
+<li>Failure to control equipment condition, leaks or abnormal operating conditions.</li>
+<li>Inadequate hazardous-area equipment selection or maintenance.</li>
+</ul>
+<p>Fire and explosion risk assessment should consider credible release scenarios, ventilation, area classification, ignition sources, occupancy and emergency arrangements.</p>
+<div class="notice">Never use smell as a reliable detector of a flammable atmosphere. Use approved detection and monitoring systems where the risk assessment requires them.</div>
+</section>
+
+<section class="module" id="m3"><h2>Module 3: Static Electricity Fundamentals</h2>
+<p>Static electricity is an imbalance of electrical charge on a surface or object. Charge can be generated when materials contact and separate, flow past one another or move relative to each other. If charge accumulates, a discharge may occur.</p>
+<h3>Industrial activities that may generate static charge</h3><ul>
+<li>Movement or transfer of liquids through pipes, hoses and filters.</li>
+<li>Filling, emptying, splashing or agitation of liquids.</li>
+<li>Movement of powders and other bulk solids.</li>
+<li>Unwinding plastic films, handling non-conductive containers or conveyor movement.</li>
+<li>People walking or moving materials, depending on footwear and floor conditions.</li>
+</ul>
+<p>A static discharge can become an ignition source if an ignitable atmosphere is present and the discharge has sufficient energy. The actual risk depends on material properties, process design and operating conditions.</p>
+<div class="example"><strong>Plant example:</strong> A solvent transfer operation may involve several connected items of equipment. The site's engineered static-control design and approved verification process are important parts of ignition prevention.</div>
+</section>
+
+<section class="module" id="m4"><h2>Module 4: Bonding and Grounding Principles</h2>
+<p><strong>Bonding</strong> electrically connects conductive objects so that a significant potential difference is less likely to develop between them. <strong>Grounding (earthing)</strong> provides an intentional connection to earth so that charge can dissipate, where the equipment and process design call for it.</p>
+<h3>Important awareness points</h3><ul>
+<li>Bonding and grounding serve related but different purposes.</li>
+<li>They must be designed for the actual equipment, material and process.</li>
+<li>Connections, clamps, cables and contact points need inspection and maintenance under an approved program.</li>
+<li>Paint, corrosion, loose connections or damaged conductors can affect electrical continuity.</li>
+<li>Personnel should use only approved equipment and verification methods.</li>
+</ul>
+<div class="notice danger"><strong>Remember:</strong> Do not assume that a clamp is effective because it looks connected. Do not improvise grounding arrangements. Follow the site's engineered design and authorized verification procedure.</div>
+</section>
+
+<section class="module" id="m5"><h2>Module 5: Safe Transfer and Filling Awareness</h2>
+<p>Liquid transfer can involve release, splash, vapour formation, static generation, overfill and connection errors. The required controls must be established by process and electrical engineering review and documented in approved procedures.</p>
+<h3>Control themes to understand</h3><ul>
+<li>Use designated, compatible and inspected transfer equipment.</li>
+<li>Control leaks and maintain closed systems where designed and practicable.</li>
+<li>Use the approved bonding and grounding arrangement where required.</li>
+<li>Manage ignition sources and use equipment suitable for the classified area.</li>
+<li>Provide suitable ventilation, overfill protection and emergency isolation where required by design.</li>
+<li>Verify material identity, destination and authorized line-up through site procedures.</li>
+<li>Stop and report damaged hoses, leaks, unusual vapour indications or failed safeguards.</li>
+</ul>
+<div class="example"><strong>Plant example:</strong> Before a solvent transfer, the authorized team follows its documented checks for material identity, equipment condition, connection integrity and required static-control measures. This course does not replace those task-specific instructions.</div>
+</section>
+
+<section class="module" id="m6"><h2>Module 6: Ignition Source Control and Hazardous Areas</h2>
+<p>Ignition sources include open flames, hot surfaces, sparks from mechanical or electrical equipment, welding and cutting, vehicles, static discharge and other energy sources. Hazardous-area classification helps identify locations where flammable gas or vapour may be present and informs equipment selection.</p>
+<h3>Key principles</h3><ul>
+<li>Follow site restrictions on smoking, hot work, vehicles and portable equipment.</li>
+<li>Use electrical and instrumentation equipment approved for the area classification.</li>
+<li>Maintain equipment integrity, enclosure condition and inspection records.</li>
+<li>Control hot work through the permit-to-work and gas-testing systems where applicable.</li>
+<li>Manage temporary equipment, tools and contractors under site controls.</li>
+<li>Do not bypass area safeguards or use unapproved devices in classified areas.</li>
+</ul>
+<div class="notice">Area classification and equipment suitability are engineering matters. Workers should know the local restrictions and follow the approved site arrangements.</div>
+</section>
+
+<section class="module" id="m7"><h2>Module 7: Detection, Fire Protection and Emergency Preparedness</h2>
+<p>Prevention is the priority, but facilities also need suitable detection, alarm, fire protection and emergency response arrangements based on the risk assessment and applicable requirements.</p>
+<h3>Preparedness elements may include</h3><ul>
+<li>Flammable gas or vapour detection where required by the risk assessment.</li>
+<li>Suitable alarms, emergency communication and defined response roles.</li>
+<li>Appropriately designed fire protection and firefighting systems.</li>
+<li>Emergency isolation and shutdown arrangements where provided by design.</li>
+<li>Clear escape routes, muster arrangements and periodic drills.</li>
+<li>Inspection, testing and maintenance of protective systems.</li>
+</ul>
+<div class="notice danger"><strong>During a suspected vapour release or fire:</strong> Do not operate electrical switches or equipment unless the emergency procedure specifically directs it. Raise the alarm, move to a safe location and follow the site's emergency plan. Only trained and authorized responders should undertake response actions.</div>
+</section>
+
+<section class="module" id="m8"><h2>Module 8: Inspection, Training and Management of Change</h2>
+<p>Static-control and flammable-liquid safeguards remain effective only when equipment is maintained, people are trained and changes are reviewed. A seemingly minor change can alter vapour release, charge generation, electrical continuity or hazardous-area conditions.</p>
+<h3>Good management practices</h3><ul>
+<li>Maintain approved inspection and testing programs for bonding, grounding and electrical equipment.</li>
+<li>Inspect transfer hoses, couplings, pumps, seals and storage equipment according to site requirements.</li>
+<li>Train workers on the specific chemicals, hazards, procedures and emergency arrangements.</li>
+<li>Investigate static-related shocks, near misses, leaks and ignition events.</li>
+<li>Use Management of Change (MOC) for relevant changes to materials, equipment, layout, process conditions or procedures.</li>
+<li>Verify readiness before returning modified equipment to service.</li>
+</ul>
+<div class="example"><strong>Learning case:</strong> A plant replaces a section of a solvent transfer hose with a different type. The change may affect chemical compatibility, electrical properties and the engineered static-control arrangement. Formal review and verification are needed before the equipment is used.</div>
+<p><strong>Takeaway:</strong> Flammable-liquid safety requires control of vapour releases and ignition sources. Static electricity must be addressed through suitable design, bonding and grounding where required, inspection, training and disciplined operation.</p>
+</section>
+</div>
+
+<section class="quiz" id="quiz"><h2>Knowledge Check</h2><p class="muted">Select one answer for each question, then submit to see your score.</p>
+<form id="quizForm">
+<div class="q"><strong>1. Why can a flammable liquid create a fire hazard?</strong>
+<label><input type="radio" name="q1" value="a"> It can release vapour that may form an ignitable mixture with air</label>
+<label><input type="radio" name="q1" value="b"> It always removes oxygen from the area</label>
+<label><input type="radio" name="q1" value="c"> It cannot produce vapour</label></div>
+<div class="q"><strong>2. What does flash point describe?</strong>
+<label><input type="radio" name="q2" value="a"> The boiling point of every liquid</label>
+<label><input type="radio" name="q2" value="b"> A test-based temperature at which enough vapour may form an ignitable mixture near the liquid surface</label>
+<label><input type="radio" name="q2" value="c"> The temperature at which a liquid freezes</label></div>
+<div class="q"><strong>3. What is static electricity?</strong>
+<label><input type="radio" name="q3" value="a"> A permanent source of cooling</label>
+<label><input type="radio" name="q3" value="b"> A type of process pressure</label>
+<label><input type="radio" name="q3" value="c"> An imbalance of electrical charge that may accumulate on an object or surface</label></div>
+<div class="q"><strong>4. What is the purpose of bonding?</strong>
+<label><input type="radio" name="q4" value="a"> To electrically connect conductive objects and reduce potential differences between them</label>
+<label><input type="radio" name="q4" value="b"> To increase vapour generation</label>
+<label><input type="radio" name="q4" value="c"> To replace all fire protection systems</label></div>
+<div class="q"><strong>5. Who should determine the engineered bonding and grounding arrangement?</strong>
+<label><input type="radio" name="q5" value="a"> Any person based on visual appearance</label>
+<label><input type="radio" name="q5" value="b"> Competent engineering personnel through the approved design and risk assessment process</label>
+<label><input type="radio" name="q5" value="c"> The delivery driver without site review</label></div>
+<div class="q"><strong>6. What should personnel do if a solvent leak or vapour release is suspected?</strong>
+<label><input type="radio" name="q6" value="a"> Search for the leak using a flame</label>
+<label><input type="radio" name="q6" value="b"> Continue work if the smell is weak</label>
+<label><input type="radio" name="q6" value="c"> Raise the alarm, move to safety and follow the site emergency plan</label></div>
+<button type="submit">Submit Answers</button><div id="result" role="status" aria-live="polite"></div>
+</form></section>
+
+<section class="panel"><h2>Course Completion Checklist</h2>
+<ul><li>Explain why flammable liquid vapours can create fire and explosion hazards.</li><li>Define flash point and describe its significance.</li><li>Explain how static charge can be generated during industrial activities.</li><li>Differentiate bonding and grounding at a basic level.</li><li>Identify the importance of ignition-source control and hazardous-area equipment.</li><li>Describe the high-level response to a suspected vapour release.</li></ul>
+<p class="muted">Completing this learning page does not certify a person to design, inspect, verify or operate a flammable-liquid transfer or static-control system.</p>
+</section>
+</main>
+<footer><strong>GuruRayOfHope Process Safety Academy</strong><br>Learn • Stay Safe • Save Lives<br><a href="courses.html">Back to Course Catalogue</a></footer>
+<script>
+const modules=[...document.querySelectorAll('.module')],viewed=new Set(),bar=document.getElementById('progressBar'),progressText=document.getElementById('progressText');
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){viewed.add(entry.target.id);bar.style.width=(viewed.size/modules.length*100)+'%';progressText.textContent=viewed.size+' of '+modules.length+' modules viewed';}});},{threshold:.35});
+modules.forEach(module=>observer.observe(module));
+document.getElementById('quizForm').addEventListener('submit',function(event){
+event.preventDefault();const answers={q1:'a',q2:'b',q3:'c',q4:'a',q5:'b',q6:'c'};let score=0,answered=0;
+Object.keys(answers).forEach(key=>{const selected=this.querySelector('input[name="'+key+'"]:checked');if(selected){answered++;if(selected.value===answers[key])score++;}});
+const result=document.getElementById('result');if(answered<6){result.textContent='Please answer all 6 questions. You have answered '+answered+' of 6.';return;}
+result.textContent='Your score: '+score+'/6. '+(score>=5?'Excellent understanding!':score>=3?'Good effort. Review the modules and try again.':'Please review the modules and retake the quiz.');
+});
+</script>
+</body>
+</html>
