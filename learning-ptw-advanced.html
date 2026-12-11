@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Advanced Permit to Work System training for chemical and pharmaceutical industries.">
+<title>Permit to Work System: Advanced Training | GuruRayOfHope</title>
+<style>
+:root{--navy:#071a33;--navy2:#102b4e;--gold:#f4c542;--ink:#17263a;--muted:#5b6b7d;--bg:#f3f6fa;--white:#fff;--line:#dce4ee;--green:#16845b}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(130deg,var(--navy),var(--navy2));color:#fff;padding:38px 20px}
+.wrap{max-width:1080px;margin:auto;padding:0 18px}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin:10px 0}header p{max-width:760px;color:#dbe6f3;margin-bottom:20px}
+.pills{display:flex;gap:9px;flex-wrap:wrap}.pill{border:1px solid #60738d;border-radius:30px;padding:5px 12px;font-size:.85rem}
+main{padding:28px 0 55px}.layout{display:grid;grid-template-columns:270px 1fr;gap:22px;align-items:start}
+.panel,.lesson,.notice{background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 18px #0b25400a}
+.panel{padding:18px;position:sticky;top:16px}.panel h2{font-size:1.05rem;margin:0 0 12px}.progress-track{height:9px;background:#e8edf4;border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:var(--green);transition:width .25s}
+#progressText{font-size:.85rem;color:var(--muted);margin:7px 0 16px}.module-list{display:grid;gap:7px}.module-list button{border:0;background:#f1f4f8;text-align:left;padding:10px 11px;border-radius:8px;color:var(--ink);cursor:pointer;font-size:.9rem}.module-list button.active{background:var(--navy);color:#fff}
+.content{min-width:0}.intro{padding:22px;margin-bottom:18px}.intro h2{margin-top:0}.lesson{padding:24px;margin-bottom:16px}.lesson h2{color:var(--navy);margin-top:0}.lesson h3{font-size:1.05rem;margin-bottom:5px}.lesson ul{padding-left:22px}.key{background:#fff8df;border-left:4px solid var(--gold);padding:12px 15px;border-radius:7px;margin:16px 0}.case{background:#edf5ff;border-left:4px solid #3b78bd;padding:13px 15px;border-radius:7px;margin:16px 0}
+.notice{padding:18px;margin-top:18px;border-left:4px solid #d69b16}.notice strong{color:var(--navy)}
+.quiz-question{padding:15px 0;border-bottom:1px solid var(--line)}.quiz-question:last-child{border:0}.quiz-question p{font-weight:700;margin:0 0 8px}.quiz-question label{display:block;margin:6px 0;cursor:pointer}.quiz-result{font-weight:700;margin-top:15px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{display:inline-block;text-decoration:none;border:0;border-radius:8px;padding:11px 16px;font-weight:700;cursor:pointer}.primary{background:var(--gold);color:var(--navy)}.secondary{background:#e9eef5;color:var(--navy)}
+footer{background:var(--navy);color:#dbe6f3;padding:22px;text-align:center;font-size:.9rem}a{color:#1c5b9a}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.panel{position:static}.module-list{grid-template-columns:1fr 1fr}.lesson{padding:19px}}
+@media(max-width:430px){.module-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">GuruRayOfHope Process Safety Academy</div>
+<h1>Permit to Work System<br>Advanced Training</h1>
+<p>Learn how to plan, authorize, coordinate, monitor and close high-risk work safely in chemical and pharmaceutical plants.</p>
+<div class="pills"><span class="pill">8 Learning Modules</span><span class="pill">Plant-based examples</span><span class="pill">Knowledge Check</span><span class="pill">Self-paced</span></div>
+</div></header>
+<main class="wrap"><div class="layout">
+<aside class="panel">
+<h2>Course Progress</h2><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><div id="progressText">0 of 8 modules completed</div>
+<h2>Modules</h2><nav class="module-list" id="moduleNav">
+<button class="active" data-target="m1">1. PTW Governance</button><button data-target="m2">2. Permit Planning</button><button data-target="m3">3. Roles & Authorization</button><button data-target="m4">4. SIMOPS Coordination</button><button data-target="m5">5. Isolation & Verification</button><button data-target="m6">6. Permit Validity</button><button data-target="m7">7. Suspension & Handover</button><button data-target="m8">8. Close-out & Audit</button>
+</nav>
+</aside>
+<section class="content">
+<article class="lesson intro"><h2>Course Overview</h2>
+<p>A Permit to Work (PTW) system is a formal method for controlling specified hazardous work. It confirms that hazards have been assessed, precautions are agreed, responsible people are identified and the work area is ready before work begins.</p>
+<p>This advanced course focuses on the quality of the complete permit lifecycle, not simply filling in a form. It is intended for production, maintenance, engineering, EHS and contractor-supervision personnel.</p>
+<div class="key"><strong>Learning outcome:</strong> Understand how a PTW system connects risk assessment, isolation, simultaneous operations, communication, field verification and safe restoration.</div></article>
+
+<article class="lesson module" id="m1"><h2>1. PTW Governance and Work Control</h2>
+<h3>What makes a PTW system effective?</h3><p>A permit is a documented authorization for a defined job, location, time period and set of precautions. It does not replace risk assessment, training, supervision or safe work procedures.</p>
+<ul><li>Define which jobs require permits and which controls apply.</li><li>Use a clear permit-to-work procedure with responsibilities and approval limits.</li><li>Link permits with risk assessments, method statements, isolation certificates and drawings where applicable.</li><li>Ensure the permit office or control room can identify active work across the site.</li></ul>
+<div class="case"><strong>Plant example:</strong> Maintenance plans to open a process line containing solvent residue. The PTW process should identify the line, contents, connected equipment, isolation requirements, draining, cleaning, testing and authorization before the job starts.</div>
+<div class="key"><strong>Remember:</strong> A signed permit is not proof that the field conditions are safe. Conditions must be verified at the worksite.</div></article>
+
+<article class="lesson module" id="m2"><h2>2. Permit Planning and Risk Assessment</h2>
+<p>Good permit control starts before the work crew reaches the job location. The job should be clearly defined and broken into practical steps.</p>
+<ul><li>Describe the exact task, equipment tag, location and work boundaries.</li><li>Review the latest approved P&amp;ID, layout or electrical drawing when relevant.</li><li>Identify hazards such as pressure, temperature, toxic exposure, flammable atmosphere, stored energy, falling objects and nearby operations.</li><li>Specify controls, responsible persons, required PPE, monitoring and emergency arrangements.</li><li>Confirm tools, competent workers, contractor documents and rescue arrangements where required.</li></ul>
+<div class="case"><strong>Plant example:</strong> For work inside a vessel, planning may need confined-space authorization, isolation certificates, gas testing, ventilation, an attendant, communication and a site-approved rescue plan. The exact requirements depend on the site procedure and applicable law.</div>
+<div class="key"><strong>Good practice:</strong> Avoid vague precautions such as “take care” or “use PPE”. State the specific control and who verifies it.</div></article>
+
+<article class="lesson module" id="m3"><h2>3. Roles, Responsibilities and Authorization</h2>
+<p>Every PTW system should clearly define who requests, prepares, checks, authorizes, receives and monitors the permit. Titles differ between organizations, so always follow the approved site responsibility matrix.</p>
+<ul><li><strong>Job requester:</strong> Defines the job scope, equipment and need for work.</li><li><strong>Area authority:</strong> Reviews operational conditions and confirms area readiness within assigned authority.</li><li><strong>Issuing authority:</strong> Checks permit requirements and authorizes work according to the site system.</li><li><strong>Performing authority:</strong> Briefs the work party, maintains work discipline and follows permit conditions.</li><li><strong>Gas tester / isolating authority:</strong> Performs assigned specialist checks within competence and authorization.</li><li><strong>Work party:</strong> Understands the hazards, controls, limits and stop-work expectations.</li></ul>
+<div class="key"><strong>Critical point:</strong> One person should not approve or verify controls outside their competence or delegated authority.</div></article>
+
+<article class="lesson module" id="m4"><h2>4. SIMOPS and Area Coordination</h2>
+<p>SIMOPS means simultaneous operations. Two individually controlled jobs can create additional risk when performed near each other or when one job affects another.</p>
+<ul><li>Review active permits in the same area and nearby process units.</li><li>Identify conflicting work, such as hot work near flammable-material transfer or line opening near personnel working below.</li><li>Check shared access, escape routes, ventilation, drains, utilities and emergency equipment.</li><li>Coordinate contractors and shifts through toolbox talks and permit-board or digital permit reviews.</li><li>Define who can stop or reschedule conflicting work.</li></ul>
+<div class="case"><strong>Plant example:</strong> A hot-work job is proposed near a tank farm while solvent unloading is planned. The area authority should evaluate the interaction and apply the site's approved restrictions, separation or scheduling controls before authorizing either activity.</div>
+<div class="key"><strong>Remember:</strong> Review the combined risk of activities, not just each permit in isolation.</div></article>
+
+<article class="lesson module" id="m5"><h2>5. Isolation, Lockout and Verification</h2>
+<p>Isolation protects people from hazardous energy or material release. The isolation plan must be suitable for the equipment and the hazards involved.</p>
+<ul><li>Identify all energy and process sources, including electrical, mechanical, hydraulic, pneumatic, thermal, chemical and stored energy.</li><li>Use the site's approved isolation standard and authorized isolating personnel.</li><li>Apply personal or group lockout arrangements as required by the site procedure.</li><li>Verify the effectiveness of isolation using approved methods appropriate to the system.</li><li>Record isolation points and certificates, and control any temporary changes formally.</li></ul>
+<div class="key"><strong>Important:</strong> A closed valve, an indication on a control screen or a verbal assurance alone may not demonstrate a safe isolation. Required positive isolation and verification depend on the hazard and approved engineering standard.</div>
+<div class="case"><strong>Plant example:</strong> Before maintenance on an agitator, the team must address electrical supply and any other stored or connected energy sources. The authorized procedure must define isolation, locking, testing and safe handback.</div></article>
+
+<article class="lesson module" id="m6"><h2>6. Permit Validity, Gas Testing and Field Monitoring</h2>
+<p>A permit is valid only within its stated scope, location, conditions and approved time period. A change in conditions can make the original authorization unsuitable.</p>
+<ul><li>State start time, expiry time, work location and job boundaries clearly.</li><li>Specify gas-test locations, acceptance criteria, test frequency and competent tester as required by the site procedure.</li><li>Monitor conditions when the risk assessment or permit requires continuous or repeat testing.</li><li>Reassess after alarms, process upsets, weather changes, ventilation failure or nearby work changes.</li><li>Stop work if controls are missing, conditions change or workers are uncertain.</li></ul>
+<div class="key"><strong>Gas testing note:</strong> Oxygen, flammable and toxic-gas testing requirements depend on the task, atmosphere and site standard. Use calibrated, suitable instruments and authorized personnel.</div></article>
+
+<article class="lesson module" id="m7"><h2>7. Permit Suspension, Shift Handover and Revalidation</h2>
+<p>Work may need to stop because of an alarm, emergency, shift change, change in process conditions, incomplete work or a conflict with another activity.</p>
+<ul><li>Make the worksite safe and account for personnel before suspension.</li><li>Clearly communicate the reason for suspension and the status of equipment and isolations.</li><li>At shift handover, review active permits, outstanding hazards, test results, isolations and worksite condition.</li><li>Revalidate or reissue permits only through the site's authorized process.</li><li>Do not assume a permit automatically remains valid after an interruption or change in conditions.</li></ul>
+<div class="case"><strong>Plant example:</strong> A maintenance job remains incomplete at shift end. The outgoing and incoming teams must communicate the exact job status, temporary condition, isolation status and remaining precautions using the site's handover process.</div>
+<div class="key"><strong>Golden rule:</strong> If the work scope or conditions change, stop and reassess before restarting.</div></article>
+
+<article class="lesson module" id="m8"><h2>8. Permit Close-out, Restoration and System Audit</h2>
+<p>Closing a permit is a controlled process. It confirms that the job has ended and the equipment and area can be returned to the next authorized stage.</p>
+<ul><li>Confirm workers, tools, temporary materials and waste are removed from the worksite.</li><li>Check guards, covers, instruments and equipment condition as applicable.</li><li>Record incomplete work, defects and temporary repairs.</li><li>Close the permit through the authorized person and required signatures.</li><li>Remove locks and restore isolations only through the approved isolation and handback process.</li><li>Audit permit quality, field compliance, overdue permits, repeated deviations and lessons learned.</li></ul>
+<div class="case"><strong>Plant example:</strong> After pump maintenance, the work party reports completion, the area is inspected and the equipment is formally handed back. Operations then follows its approved pre-start and startup checks. Permit closure alone is not permission to start equipment.</div>
+<div class="key"><strong>Useful PTW audit questions:</strong> Was the job scope clear? Were hazards and SIMOPS reviewed? Were isolations verified? Did field conditions match the permit? Was handback controlled?</div></article>
+
+<article class="lesson" id="quiz"><h2>Knowledge Check</h2><p>Choose one answer for each question, then select <strong>Check Answers</strong>.</p>
+<form id="quizForm">
+<div class="quiz-question"><p>1. What is the main purpose of a Permit to Work system?</p><label><input type="radio" name="q1" value="a"> To replace all risk assessments</label><label><input type="radio" name="q1" value="b"> To formally control defined hazardous work and its precautions</label><label><input type="radio" name="q1" value="c"> To guarantee that no incident can occur</label></div>
+<div class="quiz-question"><p>2. What should happen if job conditions change significantly?</p><label><input type="radio" name="q2" value="a"> Continue if the permit is signed</label><label><input type="radio" name="q2" value="b"> Ask the contractor to decide</label><label><input type="radio" name="q2" value="c"> Stop, make safe and reassess through the site process</label></div>
+<div class="quiz-question"><p>3. SIMOPS review is important because:</p><label><input type="radio" name="q3" value="a"> Different jobs can interact and create additional risks</label><label><input type="radio" name="q3" value="b"> It reduces the number of signatures</label><label><input type="radio" name="q3" value="c"> It removes the need for supervision</label></div>
+<div class="quiz-question"><p>4. Who may authorize work?</p><label><input type="radio" name="q4" value="a"> Anyone who has access to the permit form</label><label><input type="radio" name="q4" value="b"> Only a person authorized under the site's PTW system</label><label><input type="radio" name="q4" value="c"> Any member of the work party</label></div>
+<div class="quiz-question"><p>5. Does closing a maintenance permit automatically authorize equipment startup?</p><label><input type="radio" name="q5" value="a"> Yes, always</label><label><input type="radio" name="q5" value="b"> Only during day shift</label><label><input type="radio" name="q5" value="c"> No. Separate approved handback and startup requirements apply</label></div>
+<div class="quiz-question"><p>6. What is a good shift-handover practice?</p><label><input type="radio" name="q6" value="a"> Communicate active permits, hazards, isolations and work status</label><label><input type="radio" name="q6" value="b"> Leave the permit at the worksite without discussion</label><label><input type="radio" name="q6" value="c"> Cancel every permit without checking</label></div>
+<button class="btn primary" type="submit">Check Answers</button><button class="btn secondary" type="reset">Reset Quiz</button>
+<div class="quiz-result" id="quizResult" aria-live="polite"></div>
+</form></article>
+<div class="notice"><strong>Important Safety Disclaimer</strong><p>This course is for general learning and awareness. It is not a permit, operating instruction or substitute for your organization's approved PTW, isolation, gas-testing, confined-space, hot-work or emergency procedures. Requirements vary by site, process, equipment and applicable regulations. Always follow current approved procedures and work only within your training, competence and authorization. Stop work and contact the responsible site authority if conditions are unsafe or unclear.</p></div>
+<div class="actions"><a class="btn secondary" href="courses.html">← Back to Courses</a><a class="btn secondary" href="learning.html">Learning Home</a></div>
+</section></div></main>
+<footer>© GuruRayOfHope Process Safety Academy | Learn • Stay Safe • Save Lives</footer>
+<script>
+const modules=[...document.querySelectorAll('.module')],nav=[...document.querySelectorAll('#moduleNav button')],done=new Set();
+function updateProgress(){const n=done.size;document.getElementById('progressFill').style.width=(n/8*100)+'%';document.getElementById('progressText').textContent=`${n} of 8 modules completed`;}
+nav.forEach(btn=>btn.addEventListener('click',()=>{nav.forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.getElementById(btn.dataset.target).scrollIntoView({behavior:'smooth',block:'start'});}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting&&entry.intersectionRatio>.45){const id=entry.target.id;done.add(id);updateProgress();nav.forEach(b=>b.classList.toggle('active',b.dataset.target===id));}}),{threshold:[.45]});
+modules.forEach(m=>observer.observe(m));
+document.getElementById('quizForm').addEventListener('submit',e=>{e.preventDefault();const key={q1:'b',q2:'c',q3:'a',q4:'b',q5:'c',q6:'a'};let score=0;for(const [q,a] of Object.entries(key)){if(new FormData(e.target).get(q)===a)score++;}document.getElementById('quizResult').textContent=`Your score: ${score}/6. ${score===6?'Excellent work!':score>=4?'Good effort. Review the modules for any missed answers.':'Please review the modules and try again.'}`;});
+document.getElementById('quizForm').addEventListener('reset',()=>{document.getElementById('quizResult').textContent='';});
+</script>
+</body></html>
