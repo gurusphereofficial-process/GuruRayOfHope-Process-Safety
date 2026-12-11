@@ -669,6 +669,132 @@ header {
     font-size: 20px;
   }
 }
+
+/* MASTER HEADER - GURURAYOFHOPE */
+header {
+  background: #07182d;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 15px #0002;
+}
+
+header .topbar {
+  max-width: 1600px;
+  min-height: 112px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 22px;
+}
+
+header .brand {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex-shrink: 0;
+  color: white;
+  text-decoration: none;
+}
+
+header .brand img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
+header .brand-text strong {
+  display: block;
+  color: white;
+  font-size: 26px;
+  line-height: 1.3;
+}
+
+header .brand-text span {
+  display: block;
+  color: #e5b94f;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+header .brand-text small {
+  display: block;
+  color: #dbe5ef;
+  font-size: 12px;
+}
+
+header #mainNav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  gap: 15px;
+}
+
+header #mainNav a {
+  color: #e7edf5;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 9px 0;
+  border-bottom: 2px solid transparent;
+}
+
+header #mainNav a:hover,
+header #mainNav a.active,
+header #mainNav a[aria-current="page"] {
+  color: #e5b94f;
+  border-bottom-color: #e5b94f;
+}
+
+header .menu-btn {
+  display: none;
+  background: transparent;
+  color: white;
+  border: 1px solid #e5b94f;
+  border-radius: 6px;
+  padding: 8px 13px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+@media(max-width:1200px) {
+  header .topbar { flex-wrap: wrap; }
+  header .menu-btn { display: block; }
+
+  header #mainNav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    padding: 12px 0;
+  }
+
+  header #mainNav.open { display: flex; }
+
+  header #mainNav a {
+    padding: 10px 4px;
+    font-size: 14px;
+  }
+}
+
+@media(max-width:560px) {
+  header .topbar { min-height: 82px; }
+
+  header .brand img {
+    width: 68px;
+    height: 68px;
+  }
+
+  header .brand-text strong { font-size: 20px; }
+  header .brand-text span { font-size: 10px; }
+}
 </style>
 <link rel="canonical" href="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/about.html">
 </head>
