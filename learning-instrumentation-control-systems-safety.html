@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Instrumentation and control systems safety training for chemical and pharmaceutical plants.">
+<title>Instrumentation and Control Systems Safety | GuruRayOfHope</title>
+<style>
+:root{--navy:#071a33;--navy2:#12345a;--gold:#f4c542;--ink:#18283c;--muted:#5d6d80;--bg:#f3f6fa;--white:#fff;--line:#dce4ee;--green:#16845b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(130deg,var(--navy),var(--navy2));color:#fff;padding:38px 20px}.wrap{max-width:1080px;margin:auto;padding:0 18px}
+.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:1.4px;font-size:.78rem}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin:10px 0}header p{max-width:780px;color:#dbe6f3}
+.pills{display:flex;gap:9px;flex-wrap:wrap}.pill{border:1px solid #657a96;border-radius:30px;padding:5px 12px;font-size:.85rem}
+main{padding:28px 0 55px}.layout{display:grid;grid-template-columns:270px 1fr;gap:22px;align-items:start}
+.panel,.lesson,.notice{background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 18px #0b25400a}
+.panel{padding:18px;position:sticky;top:16px}.panel h2{font-size:1.05rem;margin:0 0 12px}
+.progress-track{height:9px;background:#e8edf4;border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:var(--green);transition:width .25s}
+#progressText{font-size:.85rem;color:var(--muted);margin:7px 0 16px}.module-list{display:grid;gap:7px}
+.module-list button{border:0;background:#f1f4f8;text-align:left;padding:10px 11px;border-radius:8px;color:var(--ink);cursor:pointer;font-size:.9rem}
+.module-list button.active{background:var(--navy);color:#fff}.content{min-width:0}.intro{padding:22px;margin-bottom:18px}
+.intro h2,.lesson h2{color:var(--navy);margin-top:0}.lesson{padding:24px;margin-bottom:16px}.lesson h3{font-size:1.05rem;margin-bottom:5px}
+.lesson ul{padding-left:22px}.key{background:#fff8df;border-left:4px solid var(--gold);padding:12px 15px;border-radius:7px;margin:16px 0}
+.case{background:#edf5ff;border-left:4px solid #3b78bd;padding:13px 15px;border-radius:7px;margin:16px 0}
+.notice{padding:18px;margin-top:18px;border-left:4px solid #d69b16}.notice strong{color:var(--navy)}
+.quiz-question{padding:15px 0;border-bottom:1px solid var(--line)}.quiz-question:last-of-type{border:0}
+.quiz-question p{font-weight:700;margin:0 0 8px}.quiz-question label{display:block;margin:6px 0;cursor:pointer}
+.quiz-result{font-weight:700;margin-top:15px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-block;text-decoration:none;border:0;border-radius:8px;padding:11px 16px;font-weight:700;cursor:pointer}
+.primary{background:var(--gold);color:var(--navy)}.secondary{background:#e9eef5;color:var(--navy)}
+footer{background:var(--navy);color:#dbe6f3;padding:22px;text-align:center;font-size:.9rem}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.panel{position:static}.module-list{grid-template-columns:1fr 1fr}.lesson{padding:19px}}
+@media(max-width:430px){.module-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">GuruRayOfHope Process Safety Academy</div>
+<h1>Instrumentation and Control<br>Systems Safety</h1>
+<p>Understand field instruments, control loops, alarms, interlocks and safe maintenance practices in chemical and pharmaceutical plants.</p>
+<div class="pills"><span class="pill">8 Learning Modules</span><span class="pill">DCS & PLC examples</span><span class="pill">Interactive Quiz</span><span class="pill">Self-paced</span></div>
+</div></header>
+<main class="wrap"><div class="layout">
+<aside class="panel">
+<h2>Course Progress</h2><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><div id="progressText">0 of 8 modules completed</div>
+<h2>Modules</h2><nav class="module-list" id="moduleNav">
+<button class="active" data-target="m1">1. Instrumentation Basics</button><button data-target="m2">2. Sensors & Transmitters</button><button data-target="m3">3. Control Loops</button><button data-target="m4">4. DCS & PLC Safety</button><button data-target="m5">5. Alarms & Interlocks</button><button data-target="m6">6. SIS Fundamentals</button><button data-target="m7">7. Calibration & Maintenance</button><button data-target="m8">8. Bypass Control & Case</button>
+</nav></aside>
+<section class="content">
+<article class="lesson intro"><h2>Course Overview</h2>
+<p>Instrumentation and control systems help operators monitor and control industrial processes. They measure variables such as pressure, temperature, flow and level, and support safe operation through alarms, control logic and protective functions.</p>
+<p>This course is intended for production, instrumentation, maintenance and EHS personnel who need a practical understanding of instrumentation and control-system safety. It is an awareness course, not a substitute for instrument-specific training or authorization.</p>
+<div class="key"><strong>Learning outcome:</strong> Understand basic instruments and control loops, recognize the role of DCS, PLC, alarms, interlocks and Safety Instrumented Systems, and appreciate the importance of controlled maintenance and bypass management.</div></article>
+
+<article class="lesson module" id="m1"><h2>1. Instrumentation Basics in Process Plants</h2>
+<p>Instrumentation is used to measure, indicate, record and control process variables. Reliable measurements help operators maintain process conditions within approved operating limits.</p>
+<ul><li><strong>Pressure:</strong> Indicates pressure in vessels, pipelines and equipment.</li><li><strong>Temperature:</strong> Monitors reactor, utility, storage and process temperatures.</li><li><strong>Flow:</strong> Measures the rate of liquid, gas or steam movement.</li><li><strong>Level:</strong> Indicates the quantity or height of material in tanks and vessels.</li><li><strong>Analytical:</strong> Measures properties such as pH, conductivity, oxygen or gas concentration.</li></ul>
+<div class="case"><strong>Plant example:</strong> A reactor temperature indication helps the operator monitor the batch. If the indication becomes unreliable, the operator must follow the site's abnormal-situation procedure rather than assume the actual temperature is normal.</div>
+<div class="key"><strong>Remember:</strong> A displayed value is useful only when the instrument, signal path and configuration are suitable and functioning correctly.</div></article>
+
+<article class="lesson module" id="m2"><h2>2. Sensors, Transmitters and Final Control Elements</h2>
+<p>A typical measurement system includes a sensing element, transmitter, signal path and display or control system. A final control element, such as a control valve, changes the process in response to a control signal.</p>
+<ul><li><strong>Sensor:</strong> Detects a physical or chemical condition.</li><li><strong>Transmitter:</strong> Converts the measurement into a usable signal.</li><li><strong>Indicator:</strong> Displays the measured value locally or in the control room.</li><li><strong>Control valve:</strong> Regulates flow or pressure according to its design and control signal.</li><li><strong>Actuator:</strong> Provides movement to operate a valve or other device.</li><li>Instrument range, units, calibration status and installation location must be appropriate for the application.</li></ul>
+<div class="key"><strong>Good practice:</strong> Never change an instrument range, alarm setpoint or valve configuration without the required authorization, technical review and change-control process.</div></article>
+
+<article class="lesson module" id="m3"><h2>3. Control Loops and Process Control</h2>
+<p>A basic feedback control loop compares a measured process value with a target value called the setpoint. The controller calculates an output to help maintain the process near the target.</p>
+<ul><li><strong>Process Variable (PV):</strong> The measured value, such as reactor temperature.</li><li><strong>Setpoint (SP):</strong> The desired operating target.</li><li><strong>Controller:</strong> Compares PV with SP and calculates a control output.</li><li><strong>Output:</strong> The signal sent to a final control element.</li><li><strong>Feedback:</strong> The measurement returned to the controller.</li></ul>
+<div class="case"><strong>Plant example:</strong> In a temperature control loop, a temperature transmitter sends a measurement to the DCS controller. The controller adjusts a utility control valve according to the approved control strategy.</div>
+<div class="key"><strong>Important:</strong> Automatic control helps regulate a process, but it does not remove the need for operator monitoring, alarm response or independent protective systems.</div></article>
+
+<article class="lesson module" id="m4"><h2>4. DCS, PLC and Control-System Safety</h2>
+<p>A Distributed Control System (DCS) commonly manages continuous process control and operator interfaces. A Programmable Logic Controller (PLC) is widely used for machine, package and sequence control. Actual architecture varies by plant.</p>
+<ul><li>Use only approved user access and role-based permissions.</li><li>Protect engineering workstations, controllers and communication networks from unauthorized changes.</li><li>Follow approved procedures for configuration changes, backups, testing and restoration.</li><li>Do not connect unauthorized laptops, USB devices or network equipment to control systems.</li><li>Report abnormal indications, communication failures, unexpected mode changes or suspicious activity promptly.</li><li>Ensure control-system changes are reviewed, tested and documented by authorized personnel.</li></ul>
+<div class="case"><strong>Plant example:</strong> A DCS operator notices that a field value is frozen while the process is changing. The discrepancy should be reported and managed through the approved operating procedure. The frozen display must not be treated as a valid live measurement.</div></article>
+
+<article class="lesson module" id="m5"><h2>5. Alarms, Trips and Interlocks</h2>
+<p>These functions support safe and reliable operation, but they have different purposes.</p>
+<ul><li><strong>Alarm:</strong> Alerts the operator to an abnormal condition and indicates that action may be required.</li><li><strong>Trip:</strong> Initiates a defined action to move equipment or a process to a safer condition.</li><li><strong>Interlock:</strong> Prevents or permits an action based on defined conditions.</li><li>Alarm priorities and operator responses should be clearly defined in site procedures.</li><li>Trips and interlocks should be tested and maintained according to approved plans.</li><li>Never ignore recurring alarms, normalize alarm flooding or defeat protective logic to keep production running.</li></ul>
+<div class="key"><strong>Remember:</strong> An alarm informs. A protective trip or interlock acts according to its design. Do not assume every alarm automatically stops the process.</div></article>
+
+<article class="lesson module" id="m6"><h2>6. Safety Instrumented System (SIS) Fundamentals</h2>
+<p>A Safety Instrumented System is designed to perform specified safety functions when defined hazardous conditions occur. It typically includes sensors, a logic solver and final elements.</p>
+<ul><li><strong>Sensors:</strong> Detect the condition that requires a safety action.</li><li><strong>Logic solver:</strong> Evaluates input signals against the configured safety logic.</li><li><strong>Final elements:</strong> Carry out the required action, such as moving a valve to its defined safe state.</li><li>Safety functions should have documented requirements, design basis, testing and maintenance arrangements.</li><li>Proof testing and repair should be performed by competent, authorized personnel using approved procedures.</li><li>Do not assume a normal DCS control function is equivalent to an independent safety instrumented function.</li></ul>
+<div class="case"><strong>Plant example:</strong> A high-high level safety function may be designed to initiate a defined protective action. The actual setpoint, logic, final action and testing requirements must come from approved safety requirements and engineering documents.</div>
+<div class="key"><strong>Critical point:</strong> Never modify SIS logic, setpoints, wiring or final elements without formal authorization and management of change.</div></article>
+
+<article class="lesson module" id="m7"><h2>7. Instrument Calibration, Inspection and Maintenance</h2>
+<p>Calibration and maintenance help ensure instruments provide reliable information and perform as intended. Work must be planned to avoid introducing unsafe process conditions.</p>
+<ul><li>Confirm instrument tag, service, range, units and approved documentation before work.</li><li>Review process hazards, permit requirements and any required isolation before opening an instrument connection.</li><li>Use suitable, calibrated test equipment and approved methods.</li><li>Record as-found and as-left results, adjustments, defects and test status.</li><li>Confirm the instrument is returned to the correct operating configuration and the control room is informed.</li><li>Assess the impact of an instrument being unavailable, bypassed or under maintenance.</li></ul>
+<div class="case"><strong>Plant example:</strong> A pressure transmitter requires calibration while the process is operating. The responsible team must assess the process impact and follow the approved permit, isolation, bypass and compensating-measure arrangements before starting.</div></article>
+
+<article class="lesson module" id="m8"><h2>8. Bypass Management, Cyber Awareness and Case Study</h2>
+<p>A bypass, override, inhibit or forced signal can prevent a control or protective function from operating as intended. These actions require strict governance.</p>
+<ul><li>Use bypasses only when permitted by the approved site procedure and formally authorized.</li><li>Document the reason, affected function, start time, responsible person, risk assessment and compensating measures.</li><li>Set a defined review and removal time. Track active bypasses and overdue actions.</li><li>Communicate bypass status to operations, maintenance and relevant supervisors.</li><li>Remove the bypass through the approved process and verify normal function is restored.</li><li>Protect control-system access, credentials, configuration files and networks.</li></ul>
+<div class="case"><strong>Case study:</strong> A field instrument gives an unstable reading and a team suggests forcing a constant value in the control system. This can hide a changing process condition. Stop and use the approved fault-management and bypass authorization process, including risk review and compensating safeguards where authorized.</div>
+<div class="key"><strong>Key lesson:</strong> Never make an informal change to a control or safety system. Every change must be authorized, assessed, tested and documented.</div></article>
+
+<article class="lesson" id="quiz"><h2>Knowledge Check</h2><p>Choose one answer for each question, then select <strong>Check Answers</strong>.</p>
+<form id="quizForm">
+<div class="quiz-question"><p>1. What does a transmitter generally do?</p><label><input type="radio" name="q1" value="a"> Converts a measured condition into a usable signal</label><label><input type="radio" name="q1" value="b"> Replaces every safety device</label><label><input type="radio" name="q1" value="c"> Always operates a pump mechanically</label></div>
+<div class="quiz-question"><p>2. In a feedback control loop, what does PV mean?</p><label><input type="radio" name="q2" value="a"> Permit Verification</label><label><input type="radio" name="q2" value="b"> Process Variable</label><label><input type="radio" name="q2" value="c"> Pressure Valve</label></div>
+<div class="quiz-question"><p>3. What is the main purpose of an alarm?</p><label><input type="radio" name="q3" value="a"> Automatically replace operator judgment</label><label><input type="radio" name="q3" value="b"> Guarantee the process is safe</label><label><input type="radio" name="q3" value="c"> Alert the operator to an abnormal condition</label></div>
+<div class="quiz-question"><p>4. Which components are commonly part of an SIS?</p><label><input type="radio" name="q4" value="a"> Sensors, logic solver and final elements</label><label><input type="radio" name="q4" value="b"> Only a printer and monitor</label><label><input type="radio" name="q4" value="c"> Only a manual logbook</label></div>
+<div class="quiz-question"><p>5. What should happen before an instrument bypass is applied?</p><label><input type="radio" name="q5" value="a"> Apply it quickly to avoid delay</label><label><input type="radio" name="q5" value="b"> Obtain required authorization and follow risk assessment and site controls</label><label><input type="radio" name="q5" value="c"> Inform nobody unless an alarm occurs</label></div>
+<div class="quiz-question"><p>6. Can a DCS control function automatically be treated as an independent SIS safety function?</p><label><input type="radio" name="q6" value="a"> Yes, in every plant</label><label><input type="radio" name="q6" value="b"> Yes, if the screen is green</label><label><input type="radio" name="q6" value="c"> No. Their purposes and design requirements can be different</label></div>
+<button class="btn primary" type="submit">Check Answers</button> <button class="btn secondary" type="reset">Reset Quiz</button>
+<div class="quiz-result" id="quizResult" aria-live="polite"></div>
+</form></article>
+<div class="notice"><strong>Important Safety Disclaimer</strong><p>This course is for general learning and awareness. It is not an instrument calibration procedure, control-system configuration instruction, switching instruction or authorization to operate or modify control or safety systems. Always follow current approved site procedures, instrument and equipment manuals, engineering documents and applicable regulations. Only competent and authorized personnel may perform instrument work, configuration changes, bypasses, testing or SIS maintenance. Use formal management of change where required. Stop work and contact the responsible authority if conditions or system status are unclear.</p></div>
+<div class="actions"><a class="btn secondary" href="courses.html">← Back to Courses</a><a class="btn secondary" href="learning.html">Learning Home</a></div>
+</section></div></main>
+<footer>© GuruRayOfHope Process Safety Academy | Learn • Stay Safe • Save Lives</footer>
+<script>
+const modules=[...document.querySelectorAll('.module')],nav=[...document.querySelectorAll('#moduleNav button')],done=new Set();
+function updateProgress(){const n=done.size;document.getElementById('progressFill').style.width=(n/8*100)+'%';document.getElementById('progressText').textContent=`${n} of 8 modules completed`;}
+nav.forEach(btn=>btn.addEventListener('click',()=>{nav.forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.getElementById(btn.dataset.target).scrollIntoView({behavior:'smooth',block:'start'});}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting&&entry.intersectionRatio>.4){done.add(entry.target.id);updateProgress();nav.forEach(b=>b.classList.toggle('active',b.dataset.target===entry.target.id));}}),{threshold:[.4]});
+modules.forEach(m=>observer.observe(m));
+document.getElementById('quizForm').addEventListener('submit',e=>{e.preventDefault();const answers={q1:'a',q2:'b',q3:'c',q4:'a',q5:'b',q6:'c'};let score=0;for(const [q,a] of Object.entries(answers)){if(new FormData(e.target).get(q)===a)score++;}document.getElementById('quizResult').textContent=`Your score: ${score}/6. ${score===6?'Excellent work!':score>=4?'Good effort. Review any missed topics.':'Please review the modules and try again.'}`;});
+document.getElementById('quizForm').addEventListener('reset',()=>{document.getElementById('quizResult').textContent='';});
+</script>
+</body></html>
