@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chemical process equipment safety training for chemical and pharmaceutical industries.">
+<title>Chemical Process Equipment Safety | GuruRayOfHope</title>
+<style>
+:root{--navy:#071a33;--navy2:#12345a;--gold:#f4c542;--ink:#18283c;--muted:#5d6d80;--bg:#f3f6fa;--white:#fff;--line:#dce4ee;--green:#16845b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(130deg,var(--navy),var(--navy2));color:#fff;padding:38px 20px}.wrap{max-width:1080px;margin:auto;padding:0 18px}
+.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:1.4px;font-size:.78rem}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin:10px 0}header p{max-width:790px;color:#dbe6f3}
+.pills{display:flex;gap:9px;flex-wrap:wrap}.pill{border:1px solid #657a96;border-radius:30px;padding:5px 12px;font-size:.85rem}
+main{padding:28px 0 55px}.layout{display:grid;grid-template-columns:270px 1fr;gap:22px;align-items:start}
+.panel,.lesson,.notice{background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 18px #0b25400a}
+.panel{padding:18px;position:sticky;top:16px}.panel h2{font-size:1.05rem;margin:0 0 12px}
+.progress-track{height:9px;background:#e8edf4;border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:var(--green);transition:width .25s}
+#progressText{font-size:.85rem;color:var(--muted);margin:7px 0 16px}.module-list{display:grid;gap:7px}
+.module-list button{border:0;background:#f1f4f8;text-align:left;padding:10px 11px;border-radius:8px;color:var(--ink);cursor:pointer;font-size:.9rem}
+.module-list button.active{background:var(--navy);color:#fff}.content{min-width:0}.intro{padding:22px;margin-bottom:18px}
+.intro h2,.lesson h2{color:var(--navy);margin-top:0}.lesson{padding:24px;margin-bottom:16px}.lesson h3{font-size:1.05rem;margin-bottom:5px}
+.lesson ul{padding-left:22px}.key{background:#fff8df;border-left:4px solid var(--gold);padding:12px 15px;border-radius:7px;margin:16px 0}
+.case{background:#edf5ff;border-left:4px solid #3b78bd;padding:13px 15px;border-radius:7px;margin:16px 0}
+.notice{padding:18px;margin-top:18px;border-left:4px solid #d69b16}.notice strong{color:var(--navy)}
+.quiz-question{padding:15px 0;border-bottom:1px solid var(--line)}.quiz-question:last-of-type{border:0}
+.quiz-question p{font-weight:700;margin:0 0 8px}.quiz-question label{display:block;margin:6px 0;cursor:pointer}
+.quiz-result{font-weight:700;margin-top:15px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-block;text-decoration:none;border:0;border-radius:8px;padding:11px 16px;font-weight:700;cursor:pointer}
+.primary{background:var(--gold);color:var(--navy)}.secondary{background:#e9eef5;color:var(--navy)}
+footer{background:var(--navy);color:#dbe6f3;padding:22px;text-align:center;font-size:.9rem}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.panel{position:static}.module-list{grid-template-columns:1fr 1fr}.lesson{padding:19px}}
+@media(max-width:430px){.module-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">GuruRayOfHope Process Safety Academy</div>
+<h1>Chemical Process<br>Equipment Safety</h1>
+<p>Understand the hazards, safeguards, inspection principles and safe-work practices associated with reactors, vessels, pumps, heat exchangers, columns and storage tanks.</p>
+<div class="pills"><span class="pill">8 Learning Modules</span><span class="pill">Chemical plant examples</span><span class="pill">Interactive Quiz</span><span class="pill">Self-paced</span></div>
+</div></header>
+<main class="wrap"><div class="layout">
+<aside class="panel">
+<h2>Course Progress</h2><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><div id="progressText">0 of 8 modules completed</div>
+<h2>Modules</h2><nav class="module-list" id="moduleNav">
+<button class="active" data-target="m1">1. Equipment Hazards</button><button data-target="m2">2. Reactors & Vessels</button><button data-target="m3">3. Pumps & Rotating Equipment</button><button data-target="m4">4. Heat Exchangers</button><button data-target="m5">5. Columns & Separators</button><button data-target="m6">6. Storage Tanks</button><button data-target="m7">7. Inspection & Integrity</button><button data-target="m8">8. Safe Work & Case Study</button>
+</nav></aside>
+<section class="content">
+<article class="lesson intro"><h2>Course Overview</h2>
+<p>Chemical process equipment handles materials under different pressures, temperatures, flow conditions and chemical environments. Equipment failure can lead to loss of containment, fire, toxic exposure, environmental release or serious injury.</p>
+<p>This course introduces common process equipment and the safety principles that support its operation and maintenance. It is intended for production, maintenance, engineering and EHS personnel.</p>
+<div class="key"><strong>Learning outcome:</strong> Recognize common equipment hazards, understand key safeguards and identify the importance of operating limits, inspection, isolation and controlled maintenance.</div></article>
+
+<article class="lesson module" id="m1"><h2>1. Process Equipment Hazards and Safeguards</h2>
+<p>Process equipment hazards depend on the material handled, operating conditions, equipment design, condition and surrounding activities.</p>
+<ul><li><strong>Pressure and vacuum:</strong> Equipment may fail if operated outside its approved pressure or vacuum limits.</li><li><strong>Temperature:</strong> Hot or cold surfaces and uncontrolled temperature changes can cause injury or equipment damage.</li><li><strong>Chemical compatibility:</strong> Corrosion, erosion or unsuitable materials can weaken equipment.</li><li><strong>Loss of containment:</strong> Leaks from flanges, seals, nozzles or damaged equipment can expose people and the environment.</li><li><strong>Mechanical energy:</strong> Agitators, pumps and moving components can cause entanglement or impact injuries.</li><li><strong>Process deviations:</strong> High pressure, high temperature, blocked flow or unexpected reaction behaviour may challenge equipment safeguards.</li></ul>
+<div class="case"><strong>Plant example:</strong> A process line shows repeated leakage near a flange. Repeated tightening without investigating the cause may not address gasket selection, vibration, alignment, corrosion or operating conditions.</div>
+<div class="key"><strong>Remember:</strong> Equipment safeguards must be suitable for the process and maintained in service. Never exceed approved design or operating limits.</div></article>
+
+<article class="lesson module" id="m2"><h2>2. Reactors and Pressure Vessels</h2>
+<p>Reactors and vessels may contain hazardous chemicals and operate under controlled pressure, vacuum and temperature. Agitation, heating, cooling and reaction behaviour add further hazards.</p>
+<ul><li>Know the equipment identification, process service and approved operating envelope.</li><li>Monitor specified pressure, temperature, level, agitation and utility conditions.</li><li>Understand the purpose of alarms, trips, relief devices and other safeguards from approved documents.</li><li>Do not bypass interlocks or change operating limits without formal authorization.</li><li>Consider reaction hazards, incompatible charging, loss of cooling, blocked vents and utility failure through approved process safety reviews.</li><li>Before opening equipment, follow the approved shutdown, isolation, draining, cleaning, gas testing and line-opening requirements as applicable.</li></ul>
+<div class="case"><strong>Plant example:</strong> During a batch reaction, cooling performance becomes abnormal. The operator must follow the approved abnormal-operation procedure and notify the responsible authority. Do not improvise a cooling or quenching action.</div>
+<div class="key"><strong>Critical point:</strong> Relief devices and emergency systems must be designed, inspected and maintained for the specific service. Never isolate or modify them informally.</div></article>
+
+<article class="lesson module" id="m3"><h2>3. Pumps, Compressors and Rotating Equipment</h2>
+<p>Pumps and compressors move process fluids and gases. Their hazards include pressure, rotating parts, leakage, vibration, noise, hot surfaces and unexpected startup.</p>
+<ul><li>Check equipment condition and operating indications within the assigned role.</li><li>Report abnormal vibration, noise, temperature, seal leakage or pressure changes.</li><li>Keep coupling guards and other protective devices correctly installed.</li><li>Do not operate equipment outside its approved operating range.</li><li>Before maintenance, identify process, electrical, mechanical and stored-energy sources.</li><li>Use the approved isolation and LOTO process and verify safe conditions before work.</li></ul>
+<div class="case"><strong>Plant example:</strong> A centrifugal pump experiences repeated seal leakage. The issue should be assessed for possible causes such as dry running, cavitation, misalignment, vibration, material compatibility or operating conditions.</div>
+<div class="key"><strong>Remember:</strong> A stopped pump may still contain trapped pressure or hazardous liquid. Follow the approved line-opening and isolation procedure.</div></article>
+
+<article class="lesson module" id="m4"><h2>4. Heat Exchangers and Cooling Systems</h2>
+<p>Heat exchangers transfer heat between process and utility fluids. Their safety depends on pressure integrity, material compatibility, temperature limits and prevention of unwanted mixing.</p>
+<ul><li>Understand which fluid is on each side and the potential consequence of cross-contamination.</li><li>Monitor specified inlet and outlet temperatures, pressure and flow indications.</li><li>Report unusual pressure changes, leakage, fouling indications or unexpected temperature trends.</li><li>Consider thermal expansion, pressure differential and trapped fluid during isolation planning.</li><li>Do not open covers, channels or connections until the equipment has been made safe under the approved procedure.</li><li>Ensure inspection, cleaning and pressure testing are planned and performed by competent personnel.</li></ul>
+<div class="case"><strong>Plant example:</strong> A cooling-water return shows an unexpected process-material indication. Treat it as a potential exchanger integrity issue and follow the site's investigation and response procedure.</div></article>
+
+<article class="lesson module" id="m5"><h2>5. Distillation Columns, Separators and Filters</h2>
+<p>Columns and separators divide mixtures or remove phases. Filters and strainers retain solids. Hazards can include pressure, vacuum, temperature, flammable or toxic material, blockage and internal deposits.</p>
+<ul><li>Operate within approved pressure, temperature, level and differential-pressure limits.</li><li>Understand the function of vents, drains, relief devices and instrumentation.</li><li>Recognize that blocked filters or lines can create unexpected pressure or vacuum conditions.</li><li>Consider hazardous residues and possible exposure when opening equipment.</li><li>Use approved procedures for depressurization, draining, flushing, isolation and verification.</li><li>Confined-space entry, where needed, requires a separate approved assessment, permit and rescue arrangements.</li></ul>
+<div class="case"><strong>Plant example:</strong> Differential pressure across a filter increases. The responsible team should assess the condition and follow the approved procedure. Do not loosen a filter housing while it may be pressurized.</div>
+<div class="key"><strong>Important:</strong> Never assume a vessel or filter is pressure-free because a local gauge reads zero. Follow the site's verified isolation and pressure-release method.</div></article>
+
+<article class="lesson module" id="m6"><h2>6. Storage Tanks and Transfer Systems</h2>
+<p>Storage tanks and transfer systems may contain flammable, toxic, corrosive or environmentally hazardous materials. Hazards include overfill, leakage, static electricity, incompatible mixing and vapour release.</p>
+<ul><li>Confirm material identity, tank designation and transfer route before transfer activities.</li><li>Follow approved procedures for line-up, earthing/bonding where required, sampling and transfer monitoring.</li><li>Understand high-level alarms, overfill prevention and independent protective arrangements.</li><li>Inspect visible tank, nozzle, valve, hose and bund conditions within assigned responsibilities.</li><li>Maintain segregation of incompatible chemicals and follow approved storage requirements.</li><li>Manage tank entry, roof work and work at height under the relevant permit and risk controls.</li></ul>
+<div class="case"><strong>Plant example:</strong> Before tanker unloading, the team verifies the chemical identity, receiving tank capacity, transfer connection, route, communication and required safeguards under the approved unloading procedure.</div></article>
+
+<article class="lesson module" id="m7"><h2>7. Equipment Inspection, Corrosion and Mechanical Integrity</h2>
+<p>Mechanical integrity programs help ensure equipment remains suitable for its intended service throughout its life.</p>
+<ul><li>Follow inspection plans and statutory examination requirements applicable to the equipment.</li><li>Use competent inspectors and approved inspection methods.</li><li>Consider corrosion, erosion, fatigue, vibration, cracking, deposits and damage mechanisms relevant to the service.</li><li>Record findings, defects, repairs, thickness measurements and equipment history.</li><li>Assess defects against approved engineering acceptance criteria and repair plans.</li><li>Use Management of Change when equipment design, material, process service or operating conditions are modified.</li></ul>
+<div class="key"><strong>Good practice:</strong> Do not decide that a defect is acceptable based only on appearance. Escalate it for competent engineering assessment.</div></article>
+
+<article class="lesson module" id="m8"><h2>8. Safe Maintenance, Isolation and Case Study</h2>
+<p>Process equipment maintenance must control hazardous material, pressure, temperature, electrical energy, mechanical movement and other stored energy.</p>
+<ul><li>Define the job scope and equipment boundary accurately.</li><li>Review the required PTW, risk assessment, drawings and method statement.</li><li>Identify all connected process lines, utilities, drains, vents and energy sources.</li><li>Apply approved isolation, depressurization, draining, flushing and verification steps.</li><li>Use suitable PPE, tools, lifting arrangements and atmospheric testing where required.</li><li>Complete inspection, housekeeping, guard restoration and formal handback before restart authorization.</li></ul>
+<div class="case"><strong>Case study:</strong> A maintenance team is preparing to open a pump connected to a reactor transfer line. The team must verify the correct equipment, identify all connections and energy sources, and follow the approved isolation and line-opening process. A closed valve alone must not be assumed to provide safe isolation.</div>
+<div class="key"><strong>Key lesson:</strong> Safe equipment operation depends on process knowledge, sound engineering, operating discipline, mechanical integrity and verified work controls.</div></article>
+
+<article class="lesson" id="quiz"><h2>Knowledge Check</h2><p>Choose one answer for each question, then select <strong>Check Answers</strong>.</p>
+<form id="quizForm">
+<div class="quiz-question"><p>1. What is a major hazard associated with process equipment?</p><label><input type="radio" name="q1" value="a"> Loss of containment</label><label><input type="radio" name="q1" value="b"> Clean equipment labels</label><label><input type="radio" name="q1" value="c"> Correct documentation</label></div>
+<div class="quiz-question"><p>2. What should an operator do when reactor cooling behaves abnormally?</p><label><input type="radio" name="q2" value="a"> Improvise a new cooling method</label><label><input type="radio" name="q2" value="b"> Follow the approved abnormal-operation procedure and inform the responsible authority</label><label><input type="radio" name="q2" value="c"> Ignore the condition if the batch is nearly complete</label></div>
+<div class="quiz-question"><p>3. Before opening a pump for maintenance, what is essential?</p><label><input type="radio" name="q3" value="a"> Only stop the motor from the control room</label><label><input type="radio" name="q3" value="b"> Ask a colleague if it is safe</label><label><input type="radio" name="q3" value="c"> Follow approved isolation, depressurization and verification requirements</label></div>
+<div class="quiz-question"><p>4. What can a rising filter differential pressure indicate?</p><label><input type="radio" name="q4" value="a"> Possible filter blockage or fouling</label><label><input type="radio" name="q4" value="b"> The filter is definitely empty</label><label><input type="radio" name="q4" value="c"> The equipment no longer needs inspection</label></div>
+<div class="quiz-question"><p>5. What is an important control before tanker unloading?</p><label><input type="radio" name="q5" value="a"> Start unloading before checking the tank</label><label><input type="radio" name="q5" value="b"> Verify chemical identity, receiving tank and transfer route using the approved procedure</label><label><input type="radio" name="q5" value="c"> Rely only on the driver's statement</label></div>
+<div class="quiz-question"><p>6. Who should assess whether an equipment defect is acceptable?</p><label><input type="radio" name="q6" value="a"> Any available worker based on appearance</label><label><input type="radio" name="q6" value="b"> The person who found it, without review</label><label><input type="radio" name="q6" value="c"> A competent person using approved engineering criteria</label></div>
+<button class="btn primary" type="submit">Check Answers</button> <button class="btn secondary" type="reset">Reset Quiz</button>
+<div class="quiz-result" id="quizResult" aria-live="polite"></div>
+</form></article>
+<div class="notice"><strong>Important Safety Disclaimer</strong><p>This course is for general learning and awareness. It is not an equipment design specification, operating procedure, inspection standard, maintenance instruction or work authorization. Equipment limits, safeguards, inspection intervals and maintenance requirements are specific to the process, design and applicable regulations. Always follow current approved engineering documents, site procedures, equipment manuals and competent-person instructions. Never open, modify, isolate or operate process equipment outside your training and authorization.</p></div>
+<div class="actions"><a class="btn secondary" href="courses.html">← Back to Courses</a><a class="btn secondary" href="learning.html">Learning Home</a></div>
+</section></div></main>
+<footer>© GuruRayOfHope Process Safety Academy | Learn • Stay Safe • Save Lives</footer>
+<script>
+const modules=[...document.querySelectorAll('.module')],nav=[...document.querySelectorAll('#moduleNav button')],done=new Set();
+function updateProgress(){const n=done.size;document.getElementById('progressFill').style.width=(n/8*100)+'%';document.getElementById('progressText').textContent=`${n} of 8 modules completed`;}
+nav.forEach(btn=>btn.addEventListener('click',()=>{nav.forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.getElementById(btn.dataset.target).scrollIntoView({behavior:'smooth',block:'start'});}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting&&entry.intersectionRatio>.4){done.add(entry.target.id);updateProgress();nav.forEach(b=>b.classList.toggle('active',b.dataset.target===entry.target.id));}}),{threshold:[.4]});
+modules.forEach(m=>observer.observe(m));
+document.getElementById('quizForm').addEventListener('submit',e=>{e.preventDefault();const answers={q1:'a',q2:'b',q3:'c',q4:'a',q5:'b',q6:'c'};let score=0;for(const [q,a] of Object.entries(answers)){if(new FormData(e.target).get(q)===a)score++;}document.getElementById('quizResult').textContent=`Your score: ${score}/6. ${score===6?'Excellent work!':score>=4?'Good effort. Review any missed topics.':'Please review the modules and try again.'}`;});
+document.getElementById('quizForm').addEventListener('reset',()=>{document.getElementById('quizResult').textContent='';});
+</script>
+</body></html>
