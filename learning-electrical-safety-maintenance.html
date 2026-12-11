@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Electrical safety training for maintenance personnel in chemical and pharmaceutical industries.">
+<title>Electrical Safety for Maintenance Personnel | GuruRayOfHope</title>
+<style>
+:root{--navy:#071a33;--navy2:#12345a;--gold:#f4c542;--ink:#18283c;--muted:#5d6d80;--bg:#f3f6fa;--white:#fff;--line:#dce4ee;--green:#16845b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(130deg,var(--navy),var(--navy2));color:#fff;padding:38px 20px}.wrap{max-width:1080px;margin:auto;padding:0 18px}
+.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:1.4px;font-size:.78rem}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin:10px 0}header p{max-width:770px;color:#dbe6f3}
+.pills{display:flex;gap:9px;flex-wrap:wrap}.pill{border:1px solid #657a96;border-radius:30px;padding:5px 12px;font-size:.85rem}
+main{padding:28px 0 55px}.layout{display:grid;grid-template-columns:270px 1fr;gap:22px;align-items:start}
+.panel,.lesson,.notice{background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 18px #0b25400a}
+.panel{padding:18px;position:sticky;top:16px}.panel h2{font-size:1.05rem;margin:0 0 12px}
+.progress-track{height:9px;background:#e8edf4;border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:var(--green);transition:width .25s}
+#progressText{font-size:.85rem;color:var(--muted);margin:7px 0 16px}.module-list{display:grid;gap:7px}
+.module-list button{border:0;background:#f1f4f8;text-align:left;padding:10px 11px;border-radius:8px;color:var(--ink);cursor:pointer;font-size:.9rem}
+.module-list button.active{background:var(--navy);color:#fff}.content{min-width:0}.intro{padding:22px;margin-bottom:18px}
+.intro h2,.lesson h2{color:var(--navy);margin-top:0}.lesson{padding:24px;margin-bottom:16px}.lesson h3{font-size:1.05rem;margin-bottom:5px}
+.lesson ul{padding-left:22px}.key{background:#fff8df;border-left:4px solid var(--gold);padding:12px 15px;border-radius:7px;margin:16px 0}
+.case{background:#edf5ff;border-left:4px solid #3b78bd;padding:13px 15px;border-radius:7px;margin:16px 0}
+.notice{padding:18px;margin-top:18px;border-left:4px solid #d69b16}.notice strong{color:var(--navy)}
+.quiz-question{padding:15px 0;border-bottom:1px solid var(--line)}.quiz-question:last-of-type{border:0}
+.quiz-question p{font-weight:700;margin:0 0 8px}.quiz-question label{display:block;margin:6px 0;cursor:pointer}
+.quiz-result{font-weight:700;margin-top:15px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-block;text-decoration:none;border:0;border-radius:8px;padding:11px 16px;font-weight:700;cursor:pointer}
+.primary{background:var(--gold);color:var(--navy)}.secondary{background:#e9eef5;color:var(--navy)}
+footer{background:var(--navy);color:#dbe6f3;padding:22px;text-align:center;font-size:.9rem}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.panel{position:static}.module-list{grid-template-columns:1fr 1fr}.lesson{padding:19px}}
+@media(max-width:430px){.module-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">GuruRayOfHope Process Safety Academy</div>
+<h1>Electrical Safety for<br>Maintenance Personnel</h1>
+<p>Understand electrical hazards, safe isolation, testing practices and emergency response in chemical and pharmaceutical plants.</p>
+<div class="pills"><span class="pill">8 Learning Modules</span><span class="pill">Maintenance-focused</span><span class="pill">Interactive Quiz</span><span class="pill">Self-paced</span></div>
+</div></header>
+<main class="wrap"><div class="layout">
+<aside class="panel">
+<h2>Course Progress</h2><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><div id="progressText">0 of 8 modules completed</div>
+<h2>Modules</h2><nav class="module-list" id="moduleNav">
+<button class="active" data-target="m1">1. Electrical Hazards</button><button data-target="m2">2. Shock and Burns</button><button data-target="m3">3. Arc Flash</button><button data-target="m4">4. Protection Systems</button><button data-target="m5">5. Isolation and LOTO</button><button data-target="m6">6. Testing and Tools</button><button data-target="m7">7. Electrical Fire</button><button data-target="m8">8. Safe Work Practices</button>
+</nav></aside>
+<section class="content">
+<article class="lesson intro"><h2>Course Overview</h2>
+<p>Electrical energy can cause fatal injury, burns, fire and equipment damage. In industrial plants, electrical hazards may exist in motors, pumps, agitators, panels, cable systems, portable tools, instrumentation and temporary connections.</p>
+<p>This course introduces key electrical safety principles for maintenance personnel, production teams and supervisors. It is awareness training, not authorization to perform electrical work.</p>
+<div class="key"><strong>Learning outcome:</strong> Recognize electrical hazards, understand the purpose of protection and isolation, and know when to stop work and contact an authorized electrical person.</div></article>
+
+<article class="lesson module" id="m1"><h2>1. Introduction to Electrical Hazards</h2>
+<p>An electrical hazard is a condition involving electrical energy that can cause injury, illness, fire, explosion or equipment damage.</p>
+<ul><li><strong>Direct contact:</strong> Touching an energized conductor or exposed live part.</li><li><strong>Indirect contact:</strong> Touching a conductive enclosure that has become energized due to a fault.</li><li><strong>Electrical arc:</strong> An unintended discharge through air that can produce intense heat, light and pressure.</li><li><strong>Stored energy:</strong> Capacitors, batteries, UPS systems and other sources may retain energy after normal supply isolation.</li><li><strong>Damaged equipment:</strong> Broken insulation, loose connections, damaged plugs and unsuitable temporary wiring.</li></ul>
+<div class="case"><strong>Plant example:</strong> A portable grinder is found with a damaged cable in a maintenance area. It should be removed from service and reported. Tape repair or continued use is not an acceptable substitute for an approved repair.</div>
+<div class="key"><strong>Remember:</strong> Treat electrical equipment as energized until the authorized isolation and verification process confirms otherwise.</div></article>
+
+<article class="lesson module" id="m2"><h2>2. Electric Shock, Burns and Injury</h2>
+<p>Electric shock occurs when current passes through the body. The outcome depends on factors such as current path, magnitude, duration, frequency and the condition of the contact environment.</p>
+<ul><li>Wet skin, perspiration and damp surroundings can increase the risk of electric shock.</li><li>Contact across the chest can be especially dangerous because current may affect the heart and breathing.</li><li>Electrical burns may occur at contact points and deeper inside the body.</li><li>A person may fall or suffer secondary injuries after receiving a shock.</li><li>Do not touch a person who may still be in contact with an energized source.</li></ul>
+<div class="key"><strong>Emergency awareness:</strong> Raise the alarm, keep others away and ensure the electrical source is made safe by an authorized person. Call the site emergency response team. Provide first aid or CPR/AED support only if trained and when the scene is safe.</div></article>
+
+<article class="lesson module" id="m3"><h2>3. Arc Flash and Arc Blast</h2>
+<p>An arc flash is a release of energy caused by an electrical arc. It can produce extreme heat, intense light and molten material. An arc blast can create pressure, sound and flying debris.</p>
+<ul><li>Potential causes include equipment faults, insulation failure, contamination, loose connections and incorrect work practices.</li><li>Risk assessment should consider the equipment, available fault energy, protective-device clearing time and the task being performed.</li><li>Maintain covers, barriers and enclosures as designed. Do not defeat interlocks or protective features.</li><li>Only authorized, competent electrical personnel should assess or perform tasks that expose workers to electrical arc hazards.</li><li>Where required, arc-rated PPE and boundaries must be selected through the approved assessment and procedure.</li></ul>
+<div class="case"><strong>Plant example:</strong> A technician notices abnormal noise, smell or visible damage at a motor control centre. The correct response is to keep clear, warn others and report it for assessment, not to open the panel for an informal inspection.</div>
+<div class="key"><strong>Important:</strong> Ordinary PPE or a general-purpose face shield must not be assumed to provide arc-flash protection.</div></article>
+
+<article class="lesson module" id="m4"><h2>4. Electrical Protection and Safe Equipment</h2>
+<p>Electrical protection systems are designed to reduce the risk from faults and abnormal conditions. Their selection, settings, inspection and maintenance must be controlled by competent personnel.</p>
+<ul><li><strong>Fuse:</strong> Opens a circuit when current exceeds its designed limit.</li><li><strong>Circuit breaker:</strong> Provides switching and protective interruption according to its design and settings.</li><li><strong>RCD/RCCB:</strong> Detects residual-current imbalance and provides protection in applications where specified.</li><li><strong>Earthing/grounding:</strong> Provides a designed path for fault current and supports operation of protective devices.</li><li><strong>Enclosure and insulation:</strong> Help prevent contact with live parts and protect equipment from environmental conditions.</li></ul>
+<div class="key"><strong>Good practice:</strong> Never bypass a protective device, increase a fuse rating, alter a breaker setting or use damaged electrical equipment without formal authorization and technical approval.</div></article>
+
+<article class="lesson module" id="m5"><h2>5. Electrical Isolation and LOTO</h2>
+<p>Lockout/Tagout (LOTO) is a formal method for controlling hazardous energy during work. Electrical isolation must be performed by authorized personnel under the site's approved procedure.</p>
+<ul><li>Identify all electrical supplies, including alternate feeds, generators, UPS, control supplies and possible backfeeds.</li><li>Use the approved isolation point and apply locks and tags as required.</li><li>Control stored energy, including capacitor discharge, using the approved method.</li><li>Verify absence of voltage using suitable, correctly rated and inspected test equipment, following the site procedure.</li><li>Maintain personal protection and group-lock arrangements as defined by the site's LOTO system.</li><li>Restore supply only after personnel, tools and equipment are accounted for and formal handback is complete.</li></ul>
+<div class="key"><strong>Critical reminder:</strong> A control-room indication, selector switch position or push-button stop is not proof of electrical isolation.</div>
+<div class="case"><strong>Plant example:</strong> Before maintenance on a pump motor, the authorized electrical person checks the relevant supply sources and isolation requirements. The maintenance team follows the documented LOTO and handback process.</div></article>
+
+<article class="lesson module" id="m6"><h2>6. Inspection, Testing and Portable Tools</h2>
+<p>Electrical tools and test instruments must be suitable for the task, environment and electrical rating. Inspection and testing intervals should follow applicable requirements and the site's maintenance system.</p>
+<ul><li>Check cables, plugs, connectors, insulation, guards and equipment body before use.</li><li>Look for cuts, exposed conductors, loose parts, overheating, unusual smell or signs of moisture ingress.</li><li>Use equipment with the required industrial rating and environmental protection for the area.</li><li>Use suitable test instruments with the correct category and voltage rating for the measurement location.</li><li>Do not use damaged leads, improvised adapters or unauthorized extension arrangements.</li><li>Ensure inspection, calibration and electrical testing records are maintained where required.</li></ul>
+<div class="case"><strong>Plant example:</strong> A portable lamp is required in a potentially hazardous area. The responsible team must confirm that the equipment is approved and suitable for the area classification and site rules before use.</div></article>
+
+<article class="lesson module" id="m7"><h2>7. Electrical Fire and Emergency Response</h2>
+<p>Electrical fires may involve energized equipment, cable insulation, oils, plastics or nearby combustible materials. The response must consider the electrical status and the hazards of the materials involved.</p>
+<ul><li>Raise the alarm and follow the site's emergency notification process.</li><li>Keep people away and do not touch damaged cables, panels or equipment.</li><li>Electrical isolation should be performed only by an authorized person when safe and appropriate.</li><li>Never apply water to equipment that may remain energized.</li><li>Use only an extinguisher suitable for the fire and electrical conditions, and only if trained, the fire is small and an escape route is available.</li><li>Evacuate and allow the emergency response team to manage fires beyond incipient stage.</li></ul>
+<div class="key"><strong>Remember:</strong> Your first priority is life safety. Do not take risks to save equipment or attempt firefighting beyond your training.</div></article>
+
+<article class="lesson module" id="m8"><h2>8. Safe Electrical Work Practices and Case Study</h2>
+<p>Safe electrical work depends on competence, planning, communication and strict control of the worksite.</p>
+<ul><li>Use a permit and risk assessment when required by the site's PTW system.</li><li>Confirm equipment identity, drawings, work scope and authorization before work begins.</li><li>Maintain barriers, warning signs and controlled access around the work area.</li><li>Keep electrical panels and emergency access routes unobstructed.</li><li>Do not work alone where the site procedure requires supervision or standby support.</li><li>Stop work if the equipment identity, isolation status, test result or work conditions are uncertain.</li></ul>
+<div class="case"><strong>Case study:</strong> During routine maintenance, a worker finds that the motor tag does not match the equipment listed on the work permit. The job should stop. The team must clarify the equipment identity and correct the permit and isolation documentation through the authorized process before proceeding.</div>
+<div class="key"><strong>Key lesson:</strong> Never rely on assumptions. Correct identification, authorized isolation and verification are essential.</div></article>
+
+<article class="lesson" id="quiz"><h2>Knowledge Check</h2><p>Select one answer for each question and then choose <strong>Check Answers</strong>.</p>
+<form id="quizForm">
+<div class="quiz-question"><p>1. What should you assume about electrical equipment before approved isolation and verification?</p><label><input type="radio" name="q1" value="a"> It is safe if the switch is off</label><label><input type="radio" name="q1" value="b"> It is energized</label><label><input type="radio" name="q1" value="c"> It is safe if the motor is stopped</label></div>
+<div class="quiz-question"><p>2. What is an arc flash?</p><label><input type="radio" name="q2" value="a"> A normal motor starting condition</label><label><input type="radio" name="q2" value="b"> A harmless spark from any switch</label><label><input type="radio" name="q2" value="c"> A hazardous release of energy caused by an electrical arc</label></div>
+<div class="quiz-question"><p>3. Who should perform electrical isolation?</p><label><input type="radio" name="q3" value="a"> Any available operator</label><label><input type="radio" name="q3" value="b"> An authorized person under the approved site procedure</label><label><input type="radio" name="q3" value="c"> The contractor without coordination</label></div>
+<div class="quiz-question"><p>4. What should you do if a portable tool has a damaged cable?</p><label><input type="radio" name="q4" value="a"> Remove it from service and report it</label><label><input type="radio" name="q4" value="b"> Cover it with tape and continue</label><label><input type="radio" name="q4" value="c"> Use it only for a short time</label></div>
+<div class="quiz-question"><p>5. What is the correct response if equipment identity does not match the permit?</p><label><input type="radio" name="q5" value="a"> Continue carefully</label><label><input type="radio" name="q5" value="b"> Ask another worker to confirm verbally and continue</label><label><input type="radio" name="q5" value="c"> Stop work and resolve the discrepancy through the authorized process</label></div>
+<div class="quiz-question"><p>6. What is the safest priority during an electrical emergency?</p><label><input type="radio" name="q6" value="a"> Save the equipment first</label><label><input type="radio" name="q6" value="b"> Raise the alarm, keep people away and follow the emergency procedure</label><label><input type="radio" name="q6" value="c"> Touch the casualty to pull them away immediately</label></div>
+<button class="btn primary" type="submit">Check Answers</button> <button class="btn secondary" type="reset">Reset Quiz</button>
+<div class="quiz-result" id="quizResult" aria-live="polite"></div>
+</form></article>
+<div class="notice"><strong>Important Safety Disclaimer</strong><p>This course is for general learning and awareness. It is not an electrical work authorization, switching instruction, isolation procedure or substitute for applicable laws, electrical codes, equipment manuals or your organization's approved procedures. Electrical work, testing, switching and isolation must be performed only by competent and authorized personnel. Always follow site-specific risk assessments, PTW and LOTO requirements. Stop work and contact the responsible electrical authority if anything is unclear or unsafe.</p></div>
+<div class="actions"><a class="btn secondary" href="courses.html">← Back to Courses</a><a class="btn secondary" href="learning.html">Learning Home</a></div>
+</section></div></main>
+<footer>© GuruRayOfHope Process Safety Academy | Learn • Stay Safe • Save Lives</footer>
+<script>
+const modules=[...document.querySelectorAll('.module')],nav=[...document.querySelectorAll('#moduleNav button')],done=new Set();
+function updateProgress(){const n=done.size;document.getElementById('progressFill').style.width=(n/8*100)+'%';document.getElementById('progressText').textContent=`${n} of 8 modules completed`;}
+nav.forEach(btn=>btn.addEventListener('click',()=>{nav.forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.getElementById(btn.dataset.target).scrollIntoView({behavior:'smooth',block:'start'});}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting&&entry.intersectionRatio>.4){done.add(entry.target.id);updateProgress();nav.forEach(b=>b.classList.toggle('active',b.dataset.target===entry.target.id));}}),{threshold:[.4]});
+modules.forEach(m=>observer.observe(m));
+document.getElementById('quizForm').addEventListener('submit',e=>{e.preventDefault();const answers={q1:'b',q2:'c',q3:'b',q4:'a',q5:'c',q6:'b'};let score=0;for(const [q,a] of Object.entries(answers)){if(new FormData(e.target).get(q)===a)score++;}document.getElementById('quizResult').textContent=`Your score: ${score}/6. ${score===6?'Excellent work!':score>=4?'Good effort. Review any missed topics.':'Please review the modules and try again.'}`;});
+document.getElementById('quizForm').addEventListener('reset',()=>{document.getElementById('quizResult').textContent='';});
+</script>
+</body></html>
