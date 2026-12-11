@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free Fire Safety Fundamentals course covering fire science, prevention, flammable materials, hot work, detection, firefighting equipment, evacuation and emergency preparedness.">
+<title>Fire Safety Fundamentals | GuruRayOfHope</title>
+<style>
+:root{--navy:#101d36;--navy2:#1b3155;--gold:#f2bd4a;--ink:#172033;--muted:#5c687b;--paper:#f4f6fa;--line:#dce2ec;--green:#16794b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+.wrap{max-width:1050px;margin:auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:46px 20px 42px;border-bottom:5px solid var(--gold)}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:1.4px;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;margin:10px 0 14px}header p{max-width:760px;color:#e2e9f5;margin:0;font-size:1.08rem}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.pill{background:#ffffff18;border:1px solid #ffffff40;border-radius:30px;padding:6px 12px;font-size:.9rem}
+main{padding:28px 0 55px}.panel,.lesson,.quiz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin:0 0 20px;box-shadow:0 5px 18px rgba(18,34,61,.045)}
+h2{color:var(--navy);margin:0 0 12px;font-size:1.55rem}h3{color:var(--navy2);margin:18px 0 7px;font-size:1.12rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.tile{background:#f7f9fc;border:1px solid var(--line);padding:14px;border-radius:10px}.tile strong{display:block;color:var(--navy)}
+.lesson{scroll-margin-top:18px}.lesson-number{color:#946300;font-weight:700;font-size:.82rem;letter-spacing:1px;text-transform:uppercase}
+.callout{background:#fff8e7;border-left:4px solid var(--gold);padding:13px 16px;border-radius:7px;margin:14px 0}
+.note{background:#edf5ff;border-left:4px solid #4b83c4;padding:13px 16px;border-radius:7px;margin:14px 0}
+ul{padding-left:22px}li{margin:5px 0}.diagram{background:var(--navy);color:#fff;padding:16px;border-radius:10px;text-align:center;font-weight:700}
+button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:11px 17px;font-weight:700;cursor:pointer}button:hover{background:#29466f}
+.question{padding:15px 0;border-top:1px solid var(--line)}.question:first-of-type{border-top:0}.question p{font-weight:700;margin:0 0 8px}.question label{display:block;padding:5px 0;cursor:pointer}.result{font-weight:700;margin-top:14px}
+.links{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px}.links a,footer a{color:var(--gold);font-weight:700;text-decoration:none}
+.small{font-size:.92rem;color:var(--muted)}.progress{height:8px;background:#e7ebf2;border-radius:20px;overflow:hidden;margin-top:10px}.progress span{display:block;height:100%;width:0;background:var(--gold)}
+footer{background:var(--navy);color:#dce5f3;padding:24px 20px;text-align:center}
+@media(max-width:600px){.panel,.lesson,.quiz{padding:18px}.wrap{padding:0 14px}header{padding:36px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Free Professional Learning Course</div>
+<h1>Fire Safety Fundamentals</h1>
+<p>Understand how fires start, how to prevent ignition, how fire protection systems work and how to respond safely to fire emergencies in industrial workplaces.</p>
+<div class="meta"><span class="pill">8 Learning Modules</span><span class="pill">Industrial Examples</span><span class="pill">Interactive Quiz</span><span class="pill">Beginner Friendly</span></div>
+</div></header>
+<main class="wrap">
+<section class="panel">
+<h2>Course Overview</h2>
+<p>Fire safety combines prevention, early detection, suitable protection systems, emergency planning and trained response. In chemical and pharmaceutical plants, fire hazards may involve flammable liquids, gases, dusts, hot surfaces, electrical faults and hot work.</p>
+<div class="grid">
+<div class="tile"><strong>Who should attend?</strong>Production, maintenance, warehouse, engineering, EHS staff, supervisors and contractors.</div>
+<div class="tile"><strong>What you will learn</strong>Fire fundamentals, prevention controls, protection equipment and safe emergency actions.</div>
+<div class="tile"><strong>Learning approach</strong>Simple explanations, plant examples and a short knowledge check.</div>
+</div>
+<div class="callout"><strong>Learning objective:</strong> Recognize common fire hazards, understand basic prevention measures and know when to evacuate and leave firefighting to trained responders.</div>
+</section>
+<section class="panel">
+<h2>Course Modules</h2>
+<ol>
+<li>Introduction to Fire Science</li>
+<li>Fire Classes and Combustion Hazards</li>
+<li>Flammable Liquids, Gases and Dusts</li>
+<li>Fire Prevention and Hot Work Safety</li>
+<li>Fire Detection and Protection Systems</li>
+<li>Portable Fire Extinguishers and Their Limitations</li>
+<li>Emergency Response and Evacuation</li>
+<li>Fire Safety Management and Practical Case Study</li>
+</ol>
+<div class="progress"><span id="progressBar"></span></div>
+<p class="small" id="progressText">Start learning to track your module progress on this page.</p>
+</section>
+
+<section class="lesson" id="m1">
+<div class="lesson-number">Module 01</div><h2>Introduction to Fire Science</h2>
+<p>Fire is a combustion process that releases heat and often light. A common way to explain the conditions needed for fire is the <strong>fire triangle</strong>.</p>
+<div class="diagram">FUEL + OXYGEN + HEAT = FIRE</div>
+<ul><li><strong>Fuel:</strong> A combustible material such as solvent vapour, gas, paper, packaging or dust.</li><li><strong>Oxygen:</strong> Usually supplied by air, although some chemicals can release or supply oxygen.</li><li><strong>Heat:</strong> Energy sufficient to bring the fuel and oxidizer to ignition conditions.</li></ul>
+<p>The <strong>fire tetrahedron</strong> adds the chemical chain reaction that sustains many fires. Fire prevention can involve controlling fuel, oxygen, heat or the chain reaction, using methods suitable for the actual hazard.</p>
+<div class="callout"><strong>Plant example:</strong> A solvent leak can release flammable vapour. If the vapour reaches an ignition source at a suitable concentration, a fire may occur. Preventing leaks and controlling ignition sources are important safeguards.</div>
+</section>
+
+<section class="lesson" id="m2">
+<div class="lesson-number">Module 02</div><h2>Fire Classes and Combustion Hazards</h2>
+<p>Fire classification systems differ between countries and standards. Always use the fire classes and extinguisher markings recognized by your local regulations and site emergency plan.</p>
+<h3>Common fire categories in many industrial training systems</h3><ul><li><strong>Class A:</strong> Ordinary solid combustibles such as wood, paper and some textiles.</li><li><strong>Class B:</strong> Flammable liquids and, in some classification systems, flammable gases.</li><li><strong>Class C:</strong> Energized electrical equipment in systems that use this class designation. In other systems, electrical equipment is treated as a hazard requiring a suitable non-conductive agent rather than a separate fire class.</li><li><strong>Class D:</strong> Combustible metals, requiring special extinguishing agents.</li><li><strong>Class F/K:</strong> Cooking oils and fats, depending on the classification system.</li></ul>
+<div class="note"><strong>Important:</strong> Do not select an extinguisher by colour alone. Check its label, rating, suitability for the burning material and the site's approved guidance.</div>
+<div class="callout"><strong>Plant example:</strong> A solvent fire and a combustible metal fire require different extinguishing approaches. Using the wrong agent can make the incident worse.</div>
+</section>
+
+<section class="lesson" id="m3">
+<div class="lesson-number">Module 03</div><h2>Flammable Liquids, Gases and Dusts</h2>
+<p>Flammable materials can ignite when a suitable fuel-air mixture encounters an ignition source. The hazard depends on the material properties, release conditions, ventilation, temperature, confinement and ignition sources.</p>
+<h3>Key terms</h3><ul><li><strong>Flash point:</strong> The lowest temperature, under a specified test method, at which a liquid gives off enough vapour to form an ignitable mixture near its surface.</li><li><strong>Flammable range:</strong> The concentration range in air within which a flammable gas or vapour can burn, under specified conditions.</li><li><strong>Autoignition temperature:</strong> A temperature at which a substance can ignite without an external spark or flame under specified conditions.</li><li><strong>Dust explosion:</strong> A rapid combustion event involving dispersed combustible dust, which can become severe in an enclosure.</li></ul>
+<h3>Prevention principles</h3><ul><li>Prevent releases and maintain closed systems where practicable.</li><li>Provide suitable ventilation and gas or vapour detection where required by risk assessment.</li><li>Control ignition sources and use equipment suitable for the hazardous area classification.</li><li>Manage static electricity through engineered bonding and grounding arrangements where required.</li><li>Control combustible dust accumulation and use suitable dust control systems.</li></ul>
+<div class="callout"><strong>Plant example:</strong> Solvent charging can create flammable vapour hazards. Use the approved closed-transfer method, suitable equipment and site-specific ignition-control measures.</div>
+</section>
+
+<section class="lesson" id="m4">
+<div class="lesson-number">Module 04</div><h2>Fire Prevention and Hot Work Safety</h2>
+<p>Hot work includes activities such as welding, cutting, grinding and other tasks that generate flames, sparks or sufficient heat to ignite combustible materials.</p>
+<h3>Hot work control principles</h3><ul><li>Assess whether hot work can be avoided or performed in a designated safe area.</li><li>Use the site's hot work permit and risk assessment process.</li><li>Identify and control flammable materials, vapours and combustible dust in the work area and connected spaces.</li><li>Isolate equipment and lines as required by the approved procedure.</li><li>Provide suitable fire protection and a trained fire watch where required.</li><li>Inspect the area during and after the work for signs of fire or smouldering material.</li><li>Stop work if conditions change or required controls are lost.</li></ul>
+<h3>Other fire prevention measures</h3><p>Maintain good housekeeping, control smoking and ignition sources, inspect electrical systems, manage flammable-liquid storage and keep emergency routes clear.</p>
+<div class="callout"><strong>Plant example:</strong> Grinding near process equipment may create sparks that travel beyond the immediate work spot. The permit assessment must consider adjacent areas, drains, openings and connected equipment.</div>
+<div class="note"><strong>Remember:</strong> A hot work permit is not a guarantee of safety. The specified precautions must be verified and maintained throughout the job.</div>
+</section>
+
+<section class="lesson" id="m5">
+<div class="lesson-number">Module 05</div><h2>Fire Detection and Protection Systems</h2>
+<p>Fire protection systems are designed to detect, control, suppress or mitigate fire depending on the facility's hazards and engineering design.</p>
+<h3>Examples of systems</h3><ul><li><strong>Fire detection:</strong> Smoke, heat or flame detectors and manual call points.</li><li><strong>Alarm systems:</strong> Audible and visual notification to warn people and initiate response.</li><li><strong>Fire water systems:</strong> Pumps, tanks, hydrants, monitors and hose arrangements designed for the site.</li><li><strong>Sprinkler systems:</strong> Automatic systems designed to control or suppress fires in specified applications.</li><li><strong>Fixed suppression:</strong> Systems such as foam, gas or other agents selected for particular hazards and spaces.</li><li><strong>Passive protection:</strong> Fire-rated walls, doors, separation distances and fireproofing where designed.</li></ul>
+<h3>System reliability</h3><p>Detection and protection systems need inspection, testing and maintenance according to approved schedules. Impairments must be reported, assessed, authorized and managed using the site's impairment procedure.</p>
+<div class="callout"><strong>Plant example:</strong> If a fire pump or detector is unavailable, do not assume normal protection remains. Notify the responsible team and follow the formal impairment and compensating-measure process.</div>
+</section>
+
+<section class="lesson" id="m6">
+<div class="lesson-number">Module 06</div><h2>Portable Fire Extinguishers and Their Limitations</h2>
+<p>Portable extinguishers are intended for small, developing fires and must be suitable for the burning material and the environment. They are not a substitute for evacuation or fixed fire protection.</p>
+<h3>Common extinguisher agent types</h3><ul><li><strong>Water:</strong> Used for suitable ordinary combustible materials; not for energized electrical equipment or materials that react dangerously with water.</li><li><strong>Foam:</strong> Used for certain flammable-liquid and solid-fuel fires, subject to agent rating and compatibility.</li><li><strong>Carbon dioxide (CO₂):</strong> Used for certain flammable-liquid and energized electrical equipment fires; effectiveness can be limited outdoors and re-ignition may occur.</li><li><strong>Dry chemical powder:</strong> Available in different formulations for different fire hazards. Check the extinguisher rating.</li><li><strong>Specialist metal-fire agents:</strong> Required for specific combustible metal hazards.</li></ul>
+<h3>Before attempting to use an extinguisher</h3><ul><li>Raise the alarm and ensure the emergency response is activated.</li><li>Only act if trained and authorized, the fire is small and the correct extinguisher is available.</li><li>Keep a clear escape route behind you and stop if smoke, heat or fire increases.</li><li>Never use an extinguisher on a fire for which it is not rated.</li></ul>
+<div class="note"><strong>Safety first:</strong> If you are unsure, evacuate. Do not delay escape or put yourself at risk to protect property.</div>
+</section>
+
+<section class="lesson" id="m7">
+<div class="lesson-number">Module 07</div><h2>Emergency Response and Evacuation</h2>
+<p>A clear emergency plan helps people respond quickly, communicate effectively and reach a safe location. Every worker should know the site's alarm signals, escape routes, assembly points and reporting arrangements.</p>
+<h3>General response sequence</h3><ol><li>Raise the alarm using the approved site method.</li><li>Inform the control room or emergency response team from a safe location.</li><li>Stop work and shut down equipment only if the emergency plan instructs you to do so and it is safe.</li><li>Evacuate by the designated route. Do not use lifts where prohibited by the plan.</li><li>Proceed to the assembly point and report for personnel accountability.</li><li>Do not re-enter until authorized by the incident controller or designated authority.</li></ol>
+<h3>Emergency readiness</h3><ul><li>Participate in drills and understand your assigned role.</li><li>Keep exits, fire doors and access routes unobstructed.</li><li>Know how to raise the alarm and contact emergency services through site channels.</li><li>Report missing, damaged or obstructed emergency equipment.</li></ul>
+<div class="callout"><strong>Plant example:</strong> During a fire alarm in a production block, personnel should follow the designated evacuation route, avoid smoke-affected areas and report to the assigned assembly point.</div>
+</section>
+
+<section class="lesson" id="m8">
+<div class="lesson-number">Module 08</div><h2>Fire Safety Management and Practical Case Study</h2>
+<p><strong>Scenario:</strong> A small solvent leak is identified near a production area where maintenance work is also planned.</p>
+<h3>Questions for the team</h3><ul><li>What is the chemical and what do its SDS and process documents say about fire hazards?</li><li>Has the leak source been safely isolated by authorized personnel?</li><li>Could vapour travel to drains, low points, adjacent rooms or ignition sources?</li><li>Are detection, ventilation and hazardous-area controls suitable and available?</li><li>Is maintenance work involving sparks or heat planned nearby?</li><li>Are emergency alarms, escape routes and fire protection systems available?</li><li>Have impairment controls, permit requirements and communication arrangements been addressed?</li></ul>
+<h3>Fire safety management essentials</h3><p>Maintain fire risk assessments, hazardous-area controls, hot work management, inspection and maintenance programmes, emergency plans, training, drills and incident learning. Review the system after process changes, incidents or identified protection-system gaps.</p>
+<div class="callout"><strong>Takeaway:</strong> Fire safety is not only about extinguishers. It starts with preventing releases and ignition, maintaining engineered protection and preparing people to respond safely.</div>
+</section>
+
+<section class="quiz" id="quiz">
+<div class="lesson-number">Knowledge Check</div><h2>Test Your Understanding</h2>
+<form id="quizForm">
+<div class="question"><p>1. What three elements are shown in the fire triangle?</p><label><input type="radio" name="q1" value="a"> Fuel, oxygen and heat</label><label><input type="radio" name="q1" value="b"> Water, smoke and air</label><label><input type="radio" name="q1" value="c"> Fuel, water and pressure</label></div>
+<div class="question"><p>2. What should guide extinguisher selection?</p><label><input type="radio" name="q2" value="a"> The extinguisher's colour alone</label><label><input type="radio" name="q2" value="b"> Fire hazard, extinguisher rating and site guidance</label><label><input type="radio" name="q2" value="c"> The nearest extinguisher, whatever its type</label></div>
+<div class="question"><p>3. What is a key purpose of a hot work permit?</p><label><input type="radio" name="q3" value="a"> To avoid task planning</label><label><input type="radio" name="q3" value="b"> To authorize work without precautions</label><label><input type="radio" name="q3" value="c"> To ensure hazards and required precautions are assessed and controlled</label></div>
+<div class="question"><p>4. What should you do if a fire grows beyond your safe capability?</p><label><input type="radio" name="q4" value="a"> Continue fighting it</label><label><input type="radio" name="q4" value="b"> Evacuate and follow the emergency plan</label><label><input type="radio" name="q4" value="c"> Hide the incident</label></div>
+<div class="question"><p>5. What should happen when a fire protection system is impaired?</p><label><input type="radio" name="q5" value="a"> Ignore it until the next inspection</label><label><input type="radio" name="q5" value="b"> Follow the formal impairment process and approved compensating measures</label><label><input type="radio" name="q5" value="c"> Disable other alarms</label></div>
+<div class="question"><p>6. When is it safe to re-enter an evacuated area?</p><label><input type="radio" name="q6" value="a"> When smoke is no longer visible</label><label><input type="radio" name="q6" value="b"> Whenever a colleague says it is safe</label><label><input type="radio" name="q6" value="c"> Only after authorization from the designated authority</label></div>
+<button type="submit">Check My Answers</button><div class="result" id="quizResult" aria-live="polite"></div>
+</form>
+</section>
+
+<section class="panel">
+<h2>Important Safety Disclaimer</h2>
+<p class="small">This course is for general learning and awareness. It is not a fire engineering design, emergency response plan, hot work permit or authorization to fight a fire. Fire classes, extinguisher selection, hazardous-area controls, fire protection design and emergency actions must follow current local regulations, applicable standards and approved site procedures. Only trained and authorized personnel should undertake firefighting or specialist response. Evacuate whenever conditions are unsafe or uncertain.</p>
+<div class="links"><a href="courses.html">← Back to Free Courses</a><a href="learning.html">Learning Centre</a><a href="index.html">Home</a></div>
+</section>
+</main>
+<footer><div class="wrap">GuruRayOfHope Process Safety Academy<br><span class="small" style="color:#dce5f3">Learn • Stay Safe • Save Lives</span></div></footer>
+<script>
+const answers={q1:"a",q2:"b",q3:"c",q4:"b",q5:"b",q6:"c"};
+document.getElementById("quizForm").addEventListener("submit",function(e){
+ e.preventDefault();let score=0;const total=Object.keys(answers).length;
+ for(const [q,a] of Object.entries(answers)){const selected=this.querySelector('input[name="'+q+'"]:checked');if(selected&&selected.value===a)score++;}
+ const result=document.getElementById("quizResult");
+ result.textContent="Your score: "+score+" / "+total+". "+(score>=5?"Excellent work!":"Review the modules and try again.");
+ result.style.color=score>=5?"#16794b":"#9a5b00";
+});
+const modules=[...document.querySelectorAll(".lesson")],seen=new Set();
+const bar=document.getElementById("progressBar"),txt=document.getElementById("progressText");
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){seen.add(entry.target.id);bar.style.width=(seen.size/modules.length*100)+"%";txt.textContent=seen.size+" of "+modules.length+" modules visited.";}});},{threshold:.35});
+modules.forEach(m=>observer.observe(m));
+</script>
+</body>
+</html>
