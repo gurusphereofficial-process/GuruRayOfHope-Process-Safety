@@ -25,14 +25,166 @@ p,li{color:#405168}ul{padding-left:23px}li{margin:6px 0}
 .notice{background:#fff7e3;border-left:4px solid var(--gold);padding:14px 17px;border-radius:7px;margin:20px 0;color:#5a4a22}
 a{color:#174e7a}footer{background:#061222;color:#d3dce7;text-align:center;padding:25px 18px;font-size:13px}footer a{color:var(--gold)}
 @media(max-width:650px){.nav{align-items:flex-start}nav{gap:11px}.brand img{width:46px;height:46px}}
+
+/* MASTER HEADER - GURURAYOFHOPE */
+.site-header {
+  background: #07182d;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 15px #0002;
+}
+
+.site-header .topbar {
+  max-width: 1600px;
+  min-height: 112px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 22px;
+}
+
+.site-header .brand-link {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex-shrink: 0;
+  color: white;
+  text-decoration: none;
+}
+
+.site-header .brand-link img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
+.site-header .brand-text strong {
+  display: block;
+  color: white;
+  font-size: 26px;
+  line-height: 1.3;
+}
+
+.site-header .brand-text span {
+  display: block;
+  color: #e5b94f;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.site-header .brand-text small {
+  display: block;
+  color: #dbe5ef;
+  font-size: 12px;
+}
+
+.site-header #mainNav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  gap: 15px;
+}
+
+.site-header #mainNav a {
+  color: #e7edf5;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 9px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.site-header #mainNav a:hover,
+.site-header #mainNav a.active,
+.site-header #mainNav a[aria-current="page"] {
+  color: #e5b94f;
+  border-bottom-color: #e5b94f;
+}
+
+.site-header .menu-btn {
+  display: none;
+  background: transparent;
+  color: white;
+  border: 1px solid #e5b94f;
+  border-radius: 6px;
+  padding: 8px 13px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+@media(max-width:1200px) {
+  .site-header .topbar { flex-wrap: wrap; }
+  .site-header .menu-btn { display: block; }
+
+  .site-header #mainNav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    padding: 12px 0;
+  }
+
+  .site-header #mainNav.open { display: flex; }
+
+  .site-header #mainNav a {
+    padding: 10px 4px;
+    font-size: 14px;
+  }
+}
+
+@media(max-width:560px) {
+  .site-header .topbar { min-height: 82px; }
+
+  .site-header .brand-link img {
+    width: 68px;
+    height: 68px;
+  }
+
+  .site-header .brand-text strong { font-size: 20px; }
+  .site-header .brand-text span { font-size: 10px; }
+}
 </style>
   <link rel="canonical" href="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/privacy.html">
 </head>
 <body>
-<header><div class="nav">
-<a class="brand" href="index.html"><img src="logo.png" alt="GuruRayOfHope logo"><span>GURURAYOFHOPE<small>PROCESS SAFETY ACADEMY</small></span></a>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="courses.html">Courses</a><a href="resources.html">Resources</a><a href="downloads.html">Free Downloads</a><a href="contact.html">Contact</a></nav>
-</div></header>
+<header class="site-header">
+  <div class="topbar">
+    <a class="brand-link" href="index.html">
+      <img src="logo.png" alt="GuruRayOfHope Process Safety Academy Logo">
+      <div class="brand-text">
+        <strong>GURURAYOFHOPE</strong>
+        <span>PROCESS SAFETY ACADEMY</span>
+        <small>Learn • Stay Safe • Save Lives</small>
+      </div>
+    </a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="process-safety.html">Process Safety</a>
+      <a href="industrial-safety.html">Industrial Safety</a>
+      <a href="production.html">Production</a>
+      <a href="quality-management.html">Quality Management</a>
+      <a href="courses.html">Online Courses</a>
+      <a href="learning.html">Learning</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="resources.html">Resources</a>
+      <a href="downloads.html">Free Downloads</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
 <section class="hero"><div class="hero-inner"><div class="eyebrow">Academy Information</div><h1>Privacy Policy</h1><p>GuruRayOfHope Process Safety Academy</p></div></section>
 <main><article>
 <p><strong>Effective date:</strong> 11 December 2026</p>
@@ -78,4 +230,27 @@ a{color:#174e7a}footer{background:#061222;color:#d3dce7;text-align:center;paddin
 <p><strong>GuruRayOfHope Process Safety Academy</strong><br>Learn • Stay Safe • Save Lives</p>
 </article></main>
 <footer><strong>GuruRayOfHope Process Safety Academy</strong><br>Learn • Stay Safe • Save Lives<br><a href="index.html">Home</a> · <a href="contact.html">Contact</a> · <a href="terms.html">Terms &amp; Conditions</a> · <a href="privacy.html">Privacy Policy</a></footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mainNav = document.getElementById("mainNav");
+
+menuBtn.addEventListener("click", () => {
+  const isOpen = mainNav.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", String(isOpen));
+  menuBtn.textContent = isOpen ? "✕" : "☰";
+});
+
+const currentPage =
+  window.location.pathname.split("/").pop() || "index.html";
+
+mainNav.querySelectorAll("a").forEach(link => {
+  const linkPage = link.getAttribute("href").split("/").pop();
+
+  if (linkPage === currentPage) {
+    link.classList.add("active");
+    link.setAttribute("aria-current", "page");
+  }
+});
+</script>
 </body></html>
