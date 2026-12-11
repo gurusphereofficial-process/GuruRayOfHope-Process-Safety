@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mechanical safety training for maintenance personnel in chemical and pharmaceutical industries.">
+<title>Mechanical Safety for Maintenance Personnel | GuruRayOfHope</title>
+<style>
+:root{--navy:#071a33;--navy2:#12345a;--gold:#f4c542;--ink:#18283c;--muted:#5d6d80;--bg:#f3f6fa;--white:#fff;--line:#dce4ee;--green:#16845b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(130deg,var(--navy),var(--navy2));color:#fff;padding:38px 20px}.wrap{max-width:1080px;margin:auto;padding:0 18px}
+.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:1.4px;font-size:.78rem}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin:10px 0}header p{max-width:770px;color:#dbe6f3}
+.pills{display:flex;gap:9px;flex-wrap:wrap}.pill{border:1px solid #657a96;border-radius:30px;padding:5px 12px;font-size:.85rem}
+main{padding:28px 0 55px}.layout{display:grid;grid-template-columns:270px 1fr;gap:22px;align-items:start}
+.panel,.lesson,.notice{background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 18px #0b25400a}
+.panel{padding:18px;position:sticky;top:16px}.panel h2{font-size:1.05rem;margin:0 0 12px}
+.progress-track{height:9px;background:#e8edf4;border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:var(--green);transition:width .25s}
+#progressText{font-size:.85rem;color:var(--muted);margin:7px 0 16px}.module-list{display:grid;gap:7px}
+.module-list button{border:0;background:#f1f4f8;text-align:left;padding:10px 11px;border-radius:8px;color:var(--ink);cursor:pointer;font-size:.9rem}
+.module-list button.active{background:var(--navy);color:#fff}.content{min-width:0}.intro{padding:22px;margin-bottom:18px}
+.intro h2,.lesson h2{color:var(--navy);margin-top:0}.lesson{padding:24px;margin-bottom:16px}.lesson h3{font-size:1.05rem;margin-bottom:5px}
+.lesson ul{padding-left:22px}.key{background:#fff8df;border-left:4px solid var(--gold);padding:12px 15px;border-radius:7px;margin:16px 0}
+.case{background:#edf5ff;border-left:4px solid #3b78bd;padding:13px 15px;border-radius:7px;margin:16px 0}
+.notice{padding:18px;margin-top:18px;border-left:4px solid #d69b16}.notice strong{color:var(--navy)}
+.quiz-question{padding:15px 0;border-bottom:1px solid var(--line)}.quiz-question:last-of-type{border:0}
+.quiz-question p{font-weight:700;margin:0 0 8px}.quiz-question label{display:block;margin:6px 0;cursor:pointer}
+.quiz-result{font-weight:700;margin-top:15px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-block;text-decoration:none;border:0;border-radius:8px;padding:11px 16px;font-weight:700;cursor:pointer}
+.primary{background:var(--gold);color:var(--navy)}.secondary{background:#e9eef5;color:var(--navy)}
+footer{background:var(--navy);color:#dbe6f3;padding:22px;text-align:center;font-size:.9rem}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.panel{position:static}.module-list{grid-template-columns:1fr 1fr}.lesson{padding:19px}}
+@media(max-width:430px){.module-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">GuruRayOfHope Process Safety Academy</div>
+<h1>Mechanical Safety for<br>Maintenance Personnel</h1>
+<p>Learn to recognize mechanical hazards and understand safe practices for rotating equipment, machinery maintenance, lifting operations and stored energy in industrial plants.</p>
+<div class="pills"><span class="pill">8 Learning Modules</span><span class="pill">Plant-based examples</span><span class="pill">Interactive Quiz</span><span class="pill">Self-paced</span></div>
+</div></header>
+<main class="wrap"><div class="layout">
+<aside class="panel">
+<h2>Course Progress</h2><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><div id="progressText">0 of 8 modules completed</div>
+<h2>Modules</h2><nav class="module-list" id="moduleNav">
+<button class="active" data-target="m1">1. Mechanical Hazards</button><button data-target="m2">2. Rotating Equipment</button><button data-target="m3">3. Machine Guarding</button><button data-target="m4">4. Stored Energy</button><button data-target="m5">5. Maintenance Safety</button><button data-target="m6">6. Lifting Operations</button><button data-target="m7">7. Hand Tools & Workshop</button><button data-target="m8">8. Inspection & Case Study</button>
+</nav></aside>
+<section class="content">
+<article class="lesson intro"><h2>Course Overview</h2>
+<p>Mechanical hazards arise from moving parts, rotating equipment, stored energy, pressure, gravity, sharp edges and equipment failure. In chemical and pharmaceutical plants, these hazards can be present around pumps, agitators, compressors, conveyors, centrifuges, gearboxes, fans and lifting equipment.</p>
+<p>This course is designed for maintenance technicians, engineers, production personnel and supervisors. It explains hazard recognition and safe-work principles. It does not authorize anyone to operate, dismantle or repair equipment.</p>
+<div class="key"><strong>Learning outcome:</strong> Identify common mechanical hazards, understand the importance of guarding and isolation, and recognize when work must stop for competent-person review.</div></article>
+
+<article class="lesson module" id="m1"><h2>1. Introduction to Mechanical Hazards</h2>
+<p>A mechanical hazard is a physical condition created by machinery, equipment or moving parts that can cause injury or damage.</p>
+<ul><li><strong>Entanglement:</strong> Clothing, gloves, hair or body parts can become caught in rotating shafts or couplings.</li><li><strong>Crushing:</strong> A person can be trapped between moving and fixed parts.</li><li><strong>Shearing:</strong> Two edges or moving parts pass close to each other and cut or sever material.</li><li><strong>Impact:</strong> A moving or falling object strikes a person.</li><li><strong>Drawing-in:</strong> Rollers, belts or nip points pull a person or object into machinery.</li><li><strong>Stored energy:</strong> Springs, pressure, gravity or rotating inertia can cause unexpected movement.</li></ul>
+<div class="case"><strong>Plant example:</strong> A worker notices a missing coupling guard on a process pump. The pump should not be operated until the issue is assessed and corrected through the approved maintenance and operational process.</div>
+<div class="key"><strong>Remember:</strong> Never assume a machine is safe because it is stationary. It may restart or contain stored energy.</div></article>
+
+<article class="lesson module" id="m2"><h2>2. Rotating Equipment Safety</h2>
+<p>Rotating equipment includes pumps, agitators, compressors, fans, centrifuges, mixers and gear-driven machinery. Shafts, couplings, belts and exposed rotating parts can create severe entanglement hazards.</p>
+<ul><li>Keep guards and covers installed and secured during operation.</li><li>Do not wear loose clothing, dangling accessories or unsecured hair near rotating machinery.</li><li>Never reach across or near moving parts to clean, adjust or inspect equipment.</li><li>Do not remove a guard while equipment is running.</li><li>Before maintenance, use the approved shutdown, isolation, LOTO and verification process.</li><li>After maintenance, confirm guards are correctly refitted and the area is clear before formal handback.</li></ul>
+<div class="case"><strong>Plant example:</strong> A pump coupling is vibrating abnormally. Do not attempt to touch, tighten or inspect it while running. Inform operations and arrange an assessment under the approved procedure.</div>
+<div class="key"><strong>Critical point:</strong> A stop command is not an energy isolation. Prevent unexpected startup before maintenance.</div></article>
+
+<article class="lesson module" id="m3"><h2>3. Machine Guarding and Safety Devices</h2>
+<p>Machine guards and safety devices reduce access to dangerous moving parts. They should be selected and maintained according to the machine design and risk assessment.</p>
+<ul><li><strong>Fixed guard:</strong> A physical barrier secured in place to prevent access to a hazard.</li><li><strong>Interlocked guard:</strong> A guard connected to a safety function that controls hazardous movement when opened.</li><li><strong>Adjustable guard:</strong> A guard that can be adjusted for a particular operation while maintaining protection.</li><li><strong>Emergency stop:</strong> A device intended to stop hazardous movement in an emergency. It is not a substitute for isolation.</li><li>Inspect guards for damage, missing fasteners, gaps or unauthorized modifications.</li><li>Never bypass, defeat or wedge an interlock or safety device.</li></ul>
+<div class="key"><strong>Good practice:</strong> If a guard is damaged or a safety device does not work correctly, stop and report it. Do not improvise a repair or continue operation.</div></article>
+
+<article class="lesson module" id="m4"><h2>4. Stored Energy and Unexpected Movement</h2>
+<p>Equipment can move or release energy even after its normal power source has been switched off. Stored energy must be identified and controlled before work.</p>
+<ul><li><strong>Mechanical:</strong> Rotating inertia, flywheels, springs and counterweights.</li><li><strong>Pressure:</strong> Compressed air, hydraulic systems, process pressure and trapped fluid.</li><li><strong>Gravity:</strong> Raised loads, suspended components and elevated machine parts.</li><li><strong>Thermal:</strong> Hot surfaces, steam and heated equipment.</li><li><strong>Electrical:</strong> Motor supplies, control supplies and stored electrical energy.</li><li>Use the site-approved isolation and LOTO procedure, including methods to secure, release or restrain stored energy.</li><li>Verify safe condition before work begins. Verification methods must suit the equipment and hazard.</li></ul>
+<div class="case"><strong>Plant example:</strong> A pneumatic actuator may move when trapped air is released or reintroduced. Maintenance planning must identify the energy source and ensure the equipment is made safe under the approved isolation procedure.</div>
+<div class="key"><strong>Remember:</strong> Zero energy must be established and verified using the approved method, not assumed.</div></article>
+
+<article class="lesson module" id="m5"><h2>5. Safe Mechanical Maintenance</h2>
+<p>Mechanical maintenance may involve dismantling, alignment, lubrication, cleaning, inspection, replacement and testing. Each task needs a clear scope and suitable controls.</p>
+<ul><li>Review the work order, equipment identity, drawings and manufacturer's instructions.</li><li>Complete the required risk assessment, toolbox talk and permit approvals.</li><li>Confirm process, electrical, mechanical, hydraulic, pneumatic and other relevant isolations.</li><li>Use suitable tools and lifting aids. Inspect them before use.</li><li>Control line-of-fire hazards and keep hands away from pinch points.</li><li>Use correct lifting posture and team lifting or mechanical aids where appropriate.</li><li>After work, account for tools and parts, refit guards and complete formal handback.</li></ul>
+<div class="case"><strong>Plant example:</strong> During a gearbox replacement, the team should consider the weight and stability of the gearbox, shaft movement, coupling alignment, lifting arrangement and isolation of all connected energy sources.</div></article>
+
+<article class="lesson module" id="m6"><h2>6. Lifting Operations and Suspended Loads</h2>
+<p>Lifting operations can create crushing, falling-object and struck-by hazards. They require suitable equipment, competent people and a planned lifting method appropriate to the load and location.</p>
+<ul><li>Confirm load weight, centre of gravity, lifting points and travel path.</li><li>Use lifting accessories with suitable capacity and valid inspection status.</li><li>Inspect slings, shackles, hooks and other accessories before use.</li><li>Ensure the crane, hoist or lifting device is suitable and operated by authorized personnel.</li><li>Establish an exclusion zone and keep people clear of suspended loads.</li><li>Never stand or walk under a suspended load, and never use damaged or unidentified lifting accessories.</li><li>Use a lift plan and permit when required by site rules and the complexity of the lift.</li></ul>
+<div class="key"><strong>Important:</strong> Do not exceed the rated capacity of lifting equipment or accessories. Follow the approved lifting plan and competent-person instructions.</div></article>
+
+<article class="lesson module" id="m7"><h2>7. Hand Tools, Workshop and Housekeeping Safety</h2>
+<p>Hand tools and workshop equipment can cause cuts, punctures, eye injuries, impact injuries and ergonomic strain when selected or used incorrectly.</p>
+<ul><li>Select the correct tool for the job and use it as designed.</li><li>Inspect handles, jaws, striking faces, insulation and moving parts before use.</li><li>Do not use damaged tools, makeshift extensions or tools with unauthorized modifications.</li><li>Secure the workpiece using an appropriate vice or fixture when required.</li><li>Wear task-appropriate eye, hand, foot and hearing protection.</li><li>Keep floors, walkways and emergency access clear. Store tools safely after use.</li><li>Use workshop machines only when trained and authorized, with guards and safety devices in place.</li></ul>
+<div class="case"><strong>Plant example:</strong> A spanner with a cracked handle is found during pump maintenance. Remove it from service and replace it with a suitable inspected tool rather than using it for a final tightening operation.</div></article>
+
+<article class="lesson module" id="m8"><h2>8. Inspection, Safe Restart and Case Study</h2>
+<p>Inspection and controlled handback help confirm that equipment is ready for the next authorized step. Maintenance completion does not automatically mean equipment is ready to run.</p>
+<ul><li>Check that tools, loose parts, temporary supports and waste are removed.</li><li>Confirm guards, covers, couplings and safety devices are correctly installed.</li><li>Ensure personnel are clear and the worksite is handed back through the approved process.</li><li>Resolve defects and record incomplete work or temporary conditions.</li><li>Restore isolations only through the authorized process and after required checks.</li><li>Operations should complete applicable pre-start checks and authorize startup under site procedures.</li></ul>
+<div class="case"><strong>Case study:</strong> Following agitator maintenance, a worker notices that one coupling guard fastener is missing. The equipment must not be treated as ready for operation. Report the defect and complete the approved correction and verification process before handback.</div>
+<div class="key"><strong>Key lesson:</strong> Correct equipment identification, guarding, isolation, inspection and communication are essential parts of mechanical safety.</div></article>
+
+<article class="lesson" id="quiz"><h2>Knowledge Check</h2><p>Choose one answer for each question, then select <strong>Check Answers</strong>.</p>
+<form id="quizForm">
+<div class="quiz-question"><p>1. What is a common hazard around an exposed rotating coupling?</p><label><input type="radio" name="q1" value="a"> Entanglement</label><label><input type="radio" name="q1" value="b"> Sunburn</label><label><input type="radio" name="q1" value="c"> Noise-free operation</label></div>
+<div class="quiz-question"><p>2. Is an emergency stop button a substitute for LOTO?</p><label><input type="radio" name="q2" value="a"> Yes</label><label><input type="radio" name="q2" value="b"> No</label><label><input type="radio" name="q2" value="c"> Only during day shift</label></div>
+<div class="quiz-question"><p>3. What should you do if a machine guard is missing?</p><label><input type="radio" name="q3" value="a"> Operate at reduced speed</label><label><input type="radio" name="q3" value="b"> Use a temporary improvised cover</label><label><input type="radio" name="q3" value="c"> Stop or prevent operation and report it for correction</label></div>
+<div class="quiz-question"><p>4. Which is an example of stored mechanical energy?</p><label><input type="radio" name="q4" value="a"> A stationary label</label><label><input type="radio" name="q4" value="b"> A rotating flywheel that can continue moving</label><label><input type="radio" name="q4" value="c"> A painted floor line</label></div>
+<div class="quiz-question"><p>5. What is a key control during lifting operations?</p><label><input type="radio" name="q5" value="a"> Keep people clear of suspended loads</label><label><input type="radio" name="q5" value="b"> Stand below the load to guide it</label><label><input type="radio" name="q5" value="c"> Use any sling that looks suitable</label></div>
+<div class="quiz-question"><p>6. Does maintenance completion automatically authorize equipment startup?</p><label><input type="radio" name="q6" value="a"> Yes, if the job took less than one hour</label><label><input type="radio" name="q6" value="b"> Yes, after tools are removed</label><label><input type="radio" name="q6" value="c"> No. Formal handback and approved pre-start requirements apply</label></div>
+<button class="btn primary" type="submit">Check Answers</button> <button class="btn secondary" type="reset">Reset Quiz</button>
+<div class="quiz-result" id="quizResult" aria-live="polite"></div>
+</form></article>
+<div class="notice"><strong>Important Safety Disclaimer</strong><p>This course is for general learning and awareness. It is not an equipment-specific maintenance instruction, lifting plan, isolation certificate or work authorization. Always follow current site-approved procedures, equipment manuals, applicable regulations and competent-person instructions. Machinery maintenance, lifting, isolation and testing must be performed only by trained and authorized personnel. Stop work and contact the responsible supervisor if equipment condition, isolation or work scope is uncertain.</p></div>
+<div class="actions"><a class="btn secondary" href="courses.html">← Back to Courses</a><a class="btn secondary" href="learning.html">Learning Home</a></div>
+</section></div></main>
+<footer>© GuruRayOfHope Process Safety Academy | Learn • Stay Safe • Save Lives</footer>
+<script>
+const modules=[...document.querySelectorAll('.module')],nav=[...document.querySelectorAll('#moduleNav button')],done=new Set();
+function updateProgress(){const n=done.size;document.getElementById('progressFill').style.width=(n/8*100)+'%';document.getElementById('progressText').textContent=`${n} of 8 modules completed`;}
+nav.forEach(btn=>btn.addEventListener('click',()=>{nav.forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.getElementById(btn.dataset.target).scrollIntoView({behavior:'smooth',block:'start'});}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting&&entry.intersectionRatio>.4){done.add(entry.target.id);updateProgress();nav.forEach(b=>b.classList.toggle('active',b.dataset.target===entry.target.id));}}),{threshold:[.4]});
+modules.forEach(m=>observer.observe(m));
+document.getElementById('quizForm').addEventListener('submit',e=>{e.preventDefault();const answers={q1:'a',q2:'b',q3:'c',q4:'b',q5:'a',q6:'c'};let score=0;for(const [q,a] of Object.entries(answers)){if(new FormData(e.target).get(q)===a)score++;}document.getElementById('quizResult').textContent=`Your score: ${score}/6. ${score===6?'Excellent work!':score>=4?'Good effort. Review any missed topics.':'Please review the modules and try again.'}`;});
+document.getElementById('quizForm').addEventListener('reset',()=>{document.getElementById('quizResult').textContent='';});
+</script>
+</body></html>
