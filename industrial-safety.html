@@ -80,24 +80,177 @@ footer a{color:var(--gold)}
 @media(max-width:980px){.topbar{flex-wrap:wrap}.menu-btn{display:block}#mainNav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:12px 0 5px}#mainNav.open{display:flex}.quick-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.topic-grid{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}.check-grid{grid-template-columns:1fr}.hero{padding:52px 22px}.container{padding:43px 18px}}
 @media(max-width:480px){.topic-grid{grid-template-columns:1fr}.quick-grid{grid-template-columns:repeat(2,1fr)}.brand-link img{width:56px;height:56px}.brand-text strong{font-size:17px}.brand-text span{font-size:9px}.brand-text small{font-size:10px}}
+
+/* COMMON ACADEMY HEADER */
+.site-header {
+  background: #07182d;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 18px rgba(0,0,0,.18);
+}
+
+.site-header .topbar {
+  max-width: 1550px;
+  min-height: 112px;
+  margin: auto;
+  padding: 12px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.site-header .brand-link {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex-shrink: 0;
+}
+
+.site-header .brand-link img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
+.site-header .brand-text strong {
+  display: block;
+  color: white;
+  font-size: 26px;
+  line-height: 1.3;
+}
+
+.site-header .brand-text span {
+  display: block;
+  color: #e5b94f;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.site-header .brand-text small {
+  color: #dbe5ef;
+  font-size: 12px;
+}
+
+.site-header #mainNav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}
+
+.site-header #mainNav a {
+  color: #e7edf5;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 9px 0;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+
+.site-header #mainNav a:hover,
+.site-header #mainNav a.active {
+  color: #e5b94f;
+  border-bottom-color: #e5b94f;
+}
+
+.site-header .menu-btn {
+  display: none;
+  background: transparent;
+  color: white;
+  border: 1px solid #e5b94f;
+  border-radius: 6px;
+  padding: 7px 12px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+@media(max-width:1100px) {
+  .site-header .topbar {
+    flex-wrap: wrap;
+  }
+}
+
+@media(max-width:850px) {
+  .site-header .menu-btn {
+    display: block;
+  }
+
+  .site-header #mainNav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 0;
+  }
+
+  .site-header #mainNav.open {
+    display: flex;
+  }
+
+  .site-header #mainNav a {
+    padding: 11px 5px;
+    border-bottom: 1px solid #ffffff25;
+  }
+}
+
+@media(max-width:560px) {
+  .site-header .topbar {
+    padding: 9px 14px;
+    min-height: 82px;
+  }
+
+  .site-header .brand-link img {
+    width: 68px;
+    height: 68px;
+  }
+
+  .site-header .brand-text strong {
+    font-size: 20px;
+  }
+
+  .site-header .brand-text span {
+    font-size: 10px;
+  }
+}
 </style>
 <link rel="canonical" href="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/industrial-safety.html">
 </head>
 <body>
-<header class="topbar">
-  <a class="brand-link" href="index.html">
-    <img src="logo.png" alt="GuruRayOfHope Process Safety Academy Logo">
-    <span class="brand-text"><strong>GURURAYOFHOPE</strong><span>PROCESS SAFETY ACADEMY</span><small>Learn • Stay Safe • Save Lives</small></span>
-  </a>
-  <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
-  <nav id="mainNav" aria-label="Main navigation">
-    <a href="index.html">Home</a><a href="about.html">About Us</a><a href="process-safety.html">Process Safety</a>
-    <a href="industrial-safety.html">Industrial Safety</a>
-<a href="production.html">Production</a>
-<a href="quality-management.html">Quality Management</a>
-<a href="learning.html">Learning</a>
-    <a href="quiz.html">Quiz</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a>
-  </nav>
+<header class="site-header">
+  <div class="topbar">
+    <a class="brand-link" href="index.html">
+      <img src="logo.png" alt="GuruRayOfHope Process Safety Academy Logo">
+      <div class="brand-text">
+        <strong>GURURAYOFHOPE</strong>
+        <span>PROCESS SAFETY ACADEMY</span>
+        <small>Learn • Stay Safe • Save Lives</small>
+      </div>
+    </a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="process-safety.html">Process Safety</a>
+      <a href="industrial-safety.html">Industrial Safety</a>
+      <a href="production.html">Production</a>
+      <a href="quality-management.html">Quality Management</a>
+      <a href="courses.html">Online Courses</a>
+      <a href="learning.html">Learning</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="resources.html">Resources</a>
+      <a href="downloads.html">Free Downloads</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
 </header>
 <section class="hero">
   <small>INDUSTRIAL SAFETY KNOWLEDGE HUB</small>
@@ -195,6 +348,17 @@ if (menuBtn && mainNav) {
     });
   });
 }
+  
+const currentPage = window.location.pathname.split("/").pop() || "index.html";
+
+mainNav.querySelectorAll("a").forEach(link => {
+  const linkPage = link.getAttribute("href").split("/").pop();
+
+  if (linkPage === currentPage) {
+    link.classList.add("active");
+    link.setAttribute("aria-current", "page");
+  }
+});
 </script>
 </body>
 </html>
