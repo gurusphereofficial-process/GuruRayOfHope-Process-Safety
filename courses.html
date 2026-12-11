@@ -62,22 +62,162 @@
       .grid { grid-template-columns: 1fr; }
       .course { min-height: auto; }
     }
+    
+/* Homepage-style branded header */
+header {
+  background: #07182d;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 18px #0002;
+}
+
+.nav-wrap {
+  max-width: 1250px;
+  margin: auto;
+  min-height: 82px;
+  padding: 10px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 260px;
+  color: white;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.brand-text strong {
+  display: block;
+  color: white;
+  font-size: 21px;
+}
+
+.brand-text span {
+  display: block;
+  color: #e5b94f;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.brand-text small {
+  color: #dbe5ef;
+  font-size: 10px;
+}
+
+#mainNav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+#mainNav a {
+  color: #e7edf5;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+#mainNav a:hover,
+#mainNav a[aria-current="page"] {
+  color: #e5b94f;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  color: white;
+  border: 1px solid #52657a;
+  border-radius: 7px;
+  padding: 7px 12px;
+  font-size: 22px;
+}
+
+@media(max-width:1050px) {
+  #mainNav { gap: 10px; }
+  #mainNav a { font-size: 11px; }
+}
+
+@media(max-width:850px) {
+  .nav-wrap { min-height: 72px; }
+  .menu-btn { display: block; }
+
+  #mainNav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #07182d;
+    padding: 12px 22px 20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  #mainNav.open { display: flex; }
+
+  #mainNav a {
+    padding: 11px 4px;
+    border-bottom: 1px solid #ffffff18;
+    font-size: 14px;
+  }
+}
+
+@media(max-width:560px) {
+  .brand img { width: 58px; height: 58px; }
+  .brand-text strong { font-size: 17px; }
+  .brand-text span { font-size: 9px; }
+}
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="nav-wrap">
-      <a class="brand" href="index.html">GuruRayOfHope <span>Process Safety Academy</span></a>
-      <nav aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="learning.html">Learning</a>
-        <a href="courses.html" aria-current="page">Online Courses</a>
-        <a href="quiz.html">Quiz</a>
-        <a href="resources.html">Resources</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
-  </header>
+  
+<header>
+  <div class="topbar">
+    <a class="brand" href="index.html">
+      <img src="/GuruRayOfHope-Process-Safety/logo.png"
+           alt="GuruRayOfHope Process Safety Academy Logo">
+      <div class="brand-text">
+        <strong>GURURAYOFHOPE</strong>
+        <span>PROCESS SAFETY ACADEMY</span>
+        <small>Learn • Stay Safe • Save Lives</small>
+      </div>
+    </a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="process-safety.html">Process Safety</a>
+      <a href="industrial-safety.html">Industrial Safety</a>
+      <a href="production.html">Production</a>
+      <a href="quality-management.html">Quality Management</a>
+      <a href="courses.html" aria-current="page">Online Courses</a>
+      <a href="learning.html">Learning</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="resources.html">Resources</a>
+      <a href="downloads.html">Free Downloads</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
 
   <section class="hero">
     <div class="hero-inner">
