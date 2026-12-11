@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free Process Safety Engineering Fundamentals course covering PFDs, P&IDs, pressure protection, SIS, alarms, interlocks and LOPA.">
+<title>Process Safety Engineering Fundamentals | GuruRayOfHope</title>
+<style>
+:root{--navy:#101d36;--navy2:#172b4d;--gold:#f3bd45;--ink:#172033;--muted:#5d687b;--paper:#f4f6fa;--white:#fff;--line:#dce2ec;--green:#16794b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:white;padding:48px 20px 42px;border-bottom:5px solid var(--gold)}
+.wrap{max-width:1050px;margin:auto;padding:0 20px}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;margin:10px 0 14px}header p{max-width:760px;color:#e2e9f5;margin:0;font-size:1.08rem}
+main{padding:28px 0 55px}.panel,.lesson,.quiz{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;margin:0 0 20px;box-shadow:0 5px 18px rgba(18,34,61,.045)}
+h2{color:var(--navy);margin:0 0 12px;font-size:1.55rem}h3{color:var(--navy2);margin:18px 0 7px;font-size:1.12rem}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.pill{background:#ffffff18;border:1px solid #ffffff40;border-radius:30px;padding:6px 12px;font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.tile{background:#f7f9fc;border:1px solid var(--line);padding:14px;border-radius:10px}.tile strong{display:block;color:var(--navy)}
+.lesson{scroll-margin-top:18px}.lesson-number{color:#946300;font-weight:700;font-size:.82rem;letter-spacing:1px;text-transform:uppercase}
+.callout{background:#fff8e7;border-left:4px solid var(--gold);padding:13px 16px;border-radius:7px;margin:14px 0}
+.note{background:#edf5ff;border-left:4px solid #4b83c4;padding:13px 16px;border-radius:7px;margin:14px 0}
+ul{padding-left:22px}li{margin:5px 0}.diagram{background:var(--navy);color:#fff;padding:16px;border-radius:10px;overflow-wrap:anywhere;text-align:center;font-weight:700;letter-spacing:.2px}
+button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:11px 17px;font-weight:700;cursor:pointer}button:hover{background:#29466f}
+.question{padding:15px 0;border-top:1px solid var(--line)}.question:first-of-type{border-top:0}.question p{font-weight:700;margin:0 0 8px}.question label{display:block;padding:5px 0;cursor:pointer}.result{font-weight:700;margin-top:14px}
+footer{background:var(--navy);color:#dce5f3;padding:24px 20px;text-align:center}footer a,.links a{color:var(--gold);font-weight:700;text-decoration:none}.links{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px}
+.small{font-size:.92rem;color:var(--muted)}.progress{height:8px;background:#e7ebf2;border-radius:20px;overflow:hidden;margin-top:10px}.progress span{display:block;height:100%;width:0;background:var(--gold)}
+@media(max-width:600px){.panel,.lesson,.quiz{padding:18px}.wrap{padding:0 14px}header{padding:36px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Free Professional Learning Course</div>
+<h1>Process Safety Engineering Fundamentals</h1>
+<p>Understand the engineering systems and design concepts that help prevent loss of containment, control hazardous energy and reduce major accident risks in chemical and pharmaceutical plants.</p>
+<div class="meta"><span class="pill">8 Learning Modules</span><span class="pill">Practical Plant Examples</span><span class="pill">Knowledge Check</span><span class="pill">Beginner Friendly</span></div>
+</div></header>
+<main class="wrap">
+<section class="panel">
+<h2>Course Overview</h2>
+<p>Process Safety Engineering uses sound design, instrumentation, equipment protection and risk assessment to keep a process within safe operating limits. This course introduces important concepts used by production, engineering, maintenance and process safety teams.</p>
+<div class="grid">
+<div class="tile"><strong>Who should attend?</strong>Production, process, maintenance, instrumentation, engineering and EHS professionals.</div>
+<div class="tile"><strong>What you will learn</strong>How drawings, safeguards, alarms, trips and protection layers work together.</div>
+<div class="tile"><strong>Learning approach</strong>Simple explanations, practical examples and a short quiz.</div>
+</div>
+<div class="callout"><strong>Learning objective:</strong> By the end, you should be able to explain the purpose of key process safety engineering systems and recognize when specialist review is required.</div>
+</section>
+
+<section class="panel">
+<h2>Course Modules</h2>
+<ol>
+<li>Process Flow Diagrams (PFD) and Piping & Instrumentation Diagrams (P&ID)</li>
+<li>Process Design Basis and Safe Operating Envelope</li>
+<li>Pressure Relief Valves and Pressure Protection</li>
+<li>Safety Instrumented Systems (SIS)</li>
+<li>Alarms, Trips and Interlocks</li>
+<li>Layers of Protection Analysis (LOPA)</li>
+<li>Process Safety Barriers and Barrier Health</li>
+<li>Practical Plant Case Study and Engineering Review</li>
+</ol>
+<div class="progress" aria-label="Course progress"><span id="progressBar"></span></div>
+<p class="small" id="progressText">Start learning to track your module progress on this page.</p>
+</section>
+
+<section class="lesson" id="m1">
+<div class="lesson-number">Module 01</div><h2>PFD and P&ID: Understanding Process Drawings</h2>
+<p>A <strong>Process Flow Diagram (PFD)</strong> gives a simplified view of the process. It normally shows major equipment, process streams and important operating information. A <strong>Piping and Instrumentation Diagram (P&ID)</strong> gives more detailed information about piping, valves, instruments, control loops and safety-related devices.</p>
+<h3>What does a PFD help us understand?</h3><ul><li>Major equipment such as reactors, columns, heat exchangers and tanks.</li><li>How material moves from one process step to another.</li><li>Important process conditions such as flow, temperature and pressure, where shown.</li></ul>
+<h3>What does a P&ID help us understand?</h3><ul><li>Line connections, line identification, valves and equipment tags.</li><li>Instruments such as pressure, temperature and level transmitters.</li><li>Control valves, alarms, trips, interlocks and selected safeguards.</li></ul>
+<div class="diagram">PFD: Process overview → P&ID: Detailed piping, instrumentation and control information</div>
+<div class="callout"><strong>Plant example:</strong> Before maintenance opens a reactor line, the team should use the current approved P&ID and site isolation procedure to identify connected lines, drains, vents and possible sources of hazardous material or pressure.</div>
+<div class="note"><strong>Remember:</strong> Drawings must be current, approved and verified in the field. A drawing alone does not authorize line opening or equipment isolation.</div>
+</section>
+
+<section class="lesson" id="m2">
+<div class="lesson-number">Module 02</div><h2>Process Design Basis and Safe Operating Envelope</h2>
+<p>The <strong>process design basis</strong> records the assumptions and requirements used to design a process. It can include material properties, design capacity, operating conditions, equipment design limits, utility requirements and applicable codes.</p>
+<h3>Safe operating envelope</h3><p>The safe operating envelope is the defined range of process conditions within which the plant is intended to operate safely. Parameters may include temperature, pressure, level, flow, concentration and reaction time.</p>
+<ul><li><strong>Normal operating range:</strong> The expected range during routine operation.</li><li><strong>Alarm limit:</strong> A point that alerts the operator to investigate and respond.</li><li><strong>Trip or shutdown limit:</strong> A defined point where an automatic protective action may be initiated.</li><li><strong>Design limit:</strong> An engineering limit established for equipment or the process.</li></ul>
+<div class="callout"><strong>Plant example:</strong> If a reactor has a defined maximum allowable operating pressure, operators must understand the normal pressure range, alarm response and approved shutdown actions. Never treat an alarm limit as permission to operate continuously near the equipment design limit.</div>
+<p class="small">Operating limits and response instructions must come from approved engineering documents and site procedures, not from assumptions or this learning page.</p>
+</section>
+
+<section class="lesson" id="m3">
+<div class="lesson-number">Module 03</div><h2>Pressure Relief Valves and Pressure Protection</h2>
+<p>A <strong>Pressure Relief Valve (PRV)</strong> or <strong>Pressure Safety Valve (PSV)</strong> is a mechanical protection device designed to relieve pressure when specified conditions are reached. Its purpose is to help protect equipment from overpressure.</p>
+<h3>Important concepts</h3><ul><li><strong>Set pressure:</strong> The pressure at which the device is set to begin its specified relieving action, subject to the applicable design and code requirements.</li><li><strong>Overpressure:</strong> Pressure increase above the set pressure during relieving conditions, as defined by the applicable standard.</li><li><strong>Relief scenario:</strong> A credible condition that can cause pressure to rise, such as blocked outlet, external fire, thermal expansion or a process upset.</li><li><strong>Discharge destination:</strong> The relief stream must be routed to a system designed to handle the released material safely.</li></ul>
+<h3>Why relief devices need engineering review</h3><p>Relief sizing and selection depend on credible scenarios, fluid properties, required relieving rate, backpressure, materials, installation and applicable standards. A device that is incorrectly selected, isolated or discharged to an unsuitable location may not provide the intended protection.</p>
+<div class="callout"><strong>Plant example:</strong> A blocked outlet can cause pressure to rise in a vessel. The engineering study must determine whether a relief device is required and verify its capacity and safe discharge arrangement.</div>
+<div class="note"><strong>Never:</strong> Do not gag, isolate, adjust, remove or test a relief device unless authorized under the approved site procedure by competent personnel.</div>
+</section>
+
+<section class="lesson" id="m4">
+<div class="lesson-number">Module 04</div><h2>Safety Instrumented Systems (SIS)</h2>
+<p>A <strong>Safety Instrumented System (SIS)</strong> is an instrumented system designed to implement one or more safety instrumented functions. It typically includes sensors, a logic solver and final elements.</p>
+<div class="diagram">Sensor → Safety Logic Solver → Final Element</div>
+<ul><li><strong>Sensor:</strong> Detects a process condition, such as high pressure or high temperature.</li><li><strong>Logic solver:</strong> Evaluates the input and determines whether the safety action is required.</li><li><strong>Final element:</strong> Takes the required action, for example closing a shutdown valve or stopping a feed pump.</li></ul>
+<h3>Safety Instrumented Function (SIF)</h3><p>A SIF is a specific safety function designed to achieve or maintain a safe state when its defined conditions occur. Each SIF has defined requirements, including its safety function, response and required integrity level where applicable.</p>
+<h3>Lifecycle matters</h3><p>SIS safety depends on the full lifecycle: hazard and risk assessment, specification, design, installation, validation, operation, proof testing, maintenance, modification and decommissioning.</p>
+<div class="callout"><strong>Plant example:</strong> A high-high reactor temperature condition may initiate a defined safety action. The actual setpoint, logic, final action and reset conditions must be established through approved engineering and safety lifecycle documents.</div>
+<div class="note"><strong>Important:</strong> Do not bypass or force SIS inputs or outputs without formal authorization, risk review, compensating measures and the site's approved bypass management process.</div>
+</section>
+
+<section class="lesson" id="m5">
+<div class="lesson-number">Module 05</div><h2>Alarms, Trips and Interlocks</h2>
+<p>These functions are related, but they are not the same.</p>
+<ul><li><strong>Alarm:</strong> Alerts the operator that attention or action is required.</li><li><strong>Trip:</strong> Initiates a defined shutdown or protective action when a specified condition occurs.</li><li><strong>Interlock:</strong> Prevents an action or permits it only when specified conditions are satisfied. Interlocks may be used for process control or safety, depending on their design and classification.</li></ul>
+<h3>Good alarm management</h3><ul><li>Each alarm should have a clear purpose and an understandable operator response.</li><li>Alarm priorities should reflect consequence and response time.</li><li>Alarm floods should be investigated because they can hide important warnings.</li><li>Alarm setpoints and logic changes require the proper management-of-change process.</li></ul>
+<div class="callout"><strong>Plant example:</strong> A low cooling-water flow alarm may alert an operator to investigate. A separately engineered protective function may stop a process feed if a defined unsafe condition develops. The alarm and trip should not be assumed to be interchangeable.</div>
+</section>
+
+<section class="lesson" id="m6">
+<div class="lesson-number">Module 06</div><h2>Layers of Protection Analysis (LOPA)</h2>
+<p><strong>LOPA</strong> is a semi-quantitative risk assessment method. It examines an initiating event, the possible consequence and the effectiveness of independent protection layers (IPLs) to judge whether the remaining risk is tolerable against the organization's criteria.</p>
+<h3>Basic LOPA thinking</h3><ol><li>Define a specific accident scenario.</li><li>Identify a credible initiating event and estimate its frequency using suitable data.</li><li>Identify safeguards that may qualify as independent protection layers.</li><li>Check whether each claimed IPL is effective, independent, auditable and reliable enough for the assessment.</li><li>Compare the mitigated scenario frequency with the organization's risk tolerance criteria.</li><li>Identify any additional risk reduction required.</li></ol>
+<div class="diagram">Initiating Event → Prevention / Protection Layers → Consequence</div>
+<h3>Examples of potential protection layers</h3><p>Depending on the scenario and assessment criteria, examples may include a basic process control function, a properly designed and independent SIS function, a pressure relief system or a physical mitigation system. Not every safeguard automatically qualifies as an IPL.</p>
+<div class="note"><strong>Key point:</strong> LOPA is not simply counting safeguards. Independence, effectiveness, reliability and the scenario-specific requirements must be evaluated by a competent multidisciplinary team.</div>
+</section>
+
+<section class="lesson" id="m7">
+<div class="lesson-number">Module 07</div><h2>Process Safety Barriers and Barrier Health</h2>
+<p>A <strong>process safety barrier</strong> is a measure intended to prevent an unwanted event or reduce its consequences. Barriers may be physical, engineered, procedural or organizational.</p>
+<div class="grid">
+<div class="tile"><strong>Preventive barriers</strong>Help stop an incident from occurring, such as sound design, corrosion control, operating limits and suitable interlocks.</div>
+<div class="tile"><strong>Mitigative barriers</strong>Help reduce consequences, such as emergency isolation, fire protection, gas detection and emergency response systems.</div>
+</div>
+<h3>Barrier health questions</h3><ul><li>Is the barrier available when required?</li><li>Has it been inspected, tested and maintained at the required interval?</li><li>Are impairments identified, assessed, approved and communicated?</li><li>Are overdue actions or recurring failures being escalated?</li><li>Are temporary changes controlled and removed when no longer needed?</li></ul>
+<div class="callout"><strong>Plant example:</strong> If a gas detector is unavailable, the site should follow its impairment process, assess the risk, define approved compensating measures and restore the detector within the required timeframe.</div>
+</section>
+
+<section class="lesson" id="m8">
+<div class="lesson-number">Module 08</div><h2>Practical Plant Case Study and Engineering Review</h2>
+<p><strong>Scenario:</strong> A batch reactor uses a cooling system to control an exothermic reaction. During an upset, cooling performance reduces and reactor temperature begins to increase.</p>
+<h3>Questions for the multidisciplinary team</h3><ul><li>What process information and design limits are documented in the design basis?</li><li>Which PFD and P&ID revisions are current and available?</li><li>What credible causes could reduce cooling performance?</li><li>Which alarms are provided, and what is the approved operator response?</li><li>Is there a defined independent safety function? What safe action does it take?</li><li>Have relief scenarios been assessed by qualified engineers?</li><li>Are utilities, instruments, final elements and emergency systems tested and maintained?</li><li>Have operating procedures, training and management of change addressed the scenario?</li></ul>
+<h3>What should the review produce?</h3><p>A documented understanding of the scenario, verified safeguards, identified gaps, assigned actions, responsible owners and completion dates. Any required design or operating change must pass the site's formal review and approval process before implementation.</p>
+<div class="callout"><strong>Learning takeaway:</strong> No single device or procedure should be assumed to make a hazardous process safe. Risk reduction depends on suitable, independent and maintained layers of protection working together.</div>
+</section>
+
+<section class="quiz" id="quiz">
+<div class="lesson-number">Knowledge Check</div><h2>Test Your Understanding</h2>
+<form id="quizForm">
+<div class="question"><p>1. Which drawing normally provides detailed piping, valves and instrumentation information?</p>
+<label><input type="radio" name="q1" value="a"> PFD</label><label><input type="radio" name="q1" value="b"> P&amp;ID</label><label><input type="radio" name="q1" value="c"> Organization chart</label></div>
+<div class="question"><p>2. What is the main purpose of a pressure relief device?</p>
+<label><input type="radio" name="q2" value="a"> Increase production rate</label><label><input type="radio" name="q2" value="b"> Control product quality</label><label><input type="radio" name="q2" value="c"> Protect equipment against specified overpressure conditions</label></div>
+<div class="question"><p>3. Which set best represents the typical SIS architecture?</p>
+<label><input type="radio" name="q3" value="a"> Sensor, logic solver, final element</label><label><input type="radio" name="q3" value="b"> Pump, filter, tank</label><label><input type="radio" name="q3" value="c"> Alarm, report, meeting</label></div>
+<div class="question"><p>4. What does an alarm primarily do?</p>
+<label><input type="radio" name="q4" value="a"> Automatically replace all operator actions</label><label><input type="radio" name="q4" value="b"> Alert the operator that attention or action is required</label><label><input type="radio" name="q4" value="c"> Prove that equipment is safe</label></div>
+<div class="question"><p>5. What is LOPA used for?</p>
+<label><input type="radio" name="q5" value="a"> Preparing a production roster</label><label><input type="radio" name="q5" value="b"> Measuring product colour</label><label><input type="radio" name="q5" value="c"> Evaluating a scenario and its independent protection layers</label></div>
+<div class="question"><p>6. Does every safeguard automatically qualify as an IPL?</p>
+<label><input type="radio" name="q6" value="a"> Yes</label><label><input type="radio" name="q6" value="b"> No, it must meet defined criteria such as independence and effectiveness</label></div>
+<button type="submit">Check My Answers</button><div class="result" id="quizResult" aria-live="polite"></div>
+</form>
+</section>
+
+<section class="panel">
+<h2>Important Safety Disclaimer</h2>
+<p class="small">This course is for general learning and awareness. It is not a design standard, engineering specification, operating procedure or authorization to perform plant work. Actual design, setpoints, relief calculations, SIS functions, proof-test intervals, bypasses and operating actions must be established and approved by competent personnel using current applicable codes, standards, site procedures and engineering documents. Always follow your site's permit-to-work, isolation, management-of-change and process safety requirements.</p>
+<div class="links"><a href="courses.html">← Back to Free Courses</a><a href="learning.html">Learning Centre</a><a href="index.html">Home</a></div>
+</section>
+</main>
+<footer><div class="wrap">GuruRayOfHope Process Safety Academy<br><span class="small" style="color:#dce5f3">Learn • Stay Safe • Save Lives</span></div></footer>
+<script>
+const answers={q1:"b",q2:"c",q3:"a",q4:"b",q5:"c",q6:"b"};
+document.getElementById("quizForm").addEventListener("submit",function(e){
+ e.preventDefault();let score=0;const total=Object.keys(answers).length;
+ for(const [q,a] of Object.entries(answers)){const selected=this.querySelector('input[name="'+q+'"]:checked');if(selected&&selected.value===a)score++;}
+ const result=document.getElementById("quizResult");
+ result.textContent="Your score: "+score+" / "+total+". "+(score>=5?"Excellent work!":"Review the modules and try again.");
+ result.style.color=score>=5?"#16794b":"#9a5b00";
+});
+const modules=[...document.querySelectorAll(".lesson")];
+const bar=document.getElementById("progressBar"),txt=document.getElementById("progressText");
+const seen=new Set();
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){seen.add(entry.target.id);bar.style.width=(seen.size/modules.length*100)+"%";txt.textContent=seen.size+" of "+modules.length+" modules visited.";}});},{threshold:.35});
+modules.forEach(m=>observer.observe(m));
+</script>
+</body>
+</html>
