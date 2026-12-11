@@ -599,13 +599,80 @@ header {
     font-size: 9px;
   }
 }
+    
+/* Larger and more readable academy header */
+header {
+  padding: 12px 28px;
+}
+
+.topbar {
+  max-width: 1550px;
+  min-height: 112px;
+  gap: 30px;
+}
+
+.brand {
+  gap: 17px;
+}
+
+.brand img {
+  width: 88px;
+  height: 88px;
+}
+
+.brand-text strong {
+  font-size: 26px;
+  letter-spacing: .3px;
+}
+
+.brand-text span {
+  font-size: 13px;
+  letter-spacing: 2.2px;
+}
+
+.brand-text small {
+  font-size: 12px;
+}
+
+#mainNav {
+  gap: 17px;
+  max-width: 950px;
+}
+
+#mainNav a {
+  font-size: 13px;
+  padding: 9px 0;
+}
+
+@media(max-width:1200px) {
+  .topbar {
+    flex-wrap: wrap;
+  }
+
+  #mainNav {
+    max-width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media(max-width:850px) {
+  .topbar {
+    min-height: 82px;
+  }
+
+  .brand img {
+    width: 68px;
+    height: 68px;
+  }
+
+  .brand-text strong {
+    font-size: 20px;
+  }
+}
 </style>
 <link rel="canonical" href="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/about.html">
 </head>
-
 <body>
-
-
 <header>
   <div class="topbar">
     <a class="brand" href="index.html">
