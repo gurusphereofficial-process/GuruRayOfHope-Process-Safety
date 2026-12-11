@@ -183,20 +183,146 @@ header {
   .brand-text strong { font-size: 17px; }
   .brand-text span { font-size: 9px; }
 }
+  
+/* Common academy header */
+.site-header {
+  background: #07182d;
+  border-bottom: 3px solid #e5b94f;
+  padding: 12px 28px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.site-header .topbar {
+  max-width: 1550px;
+  min-height: 112px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  background: transparent;
+}
+
+.site-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  color: white;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.site-header .brand img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
+.site-header .brand-text strong {
+  display: block;
+  color: white;
+  font-size: 26px;
+}
+
+.site-header .brand-text span {
+  display: block;
+  color: #e5b94f;
+  font-size: 13px;
+  letter-spacing: 2.2px;
+  font-weight: bold;
+}
+
+.site-header .brand-text small {
+  display: block;
+  color: #dbe5ef;
+  font-size: 12px;
+}
+
+.site-header #mainNav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  max-width: 950px;
+}
+
+.site-header #mainNav a {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 9px 0;
+  white-space: nowrap;
+}
+
+.site-header #mainNav a:hover,
+.site-header #mainNav a.active,
+.site-header #mainNav a[aria-current="page"] {
+  color: #e5b94f;
+  border-bottom: 2px solid #e5b94f;
+}
+
+.site-header .menu-btn {
+  display: none;
+  background: transparent;
+  color: white;
+  border: 1px solid #e5b94f;
+  border-radius: 6px;
+  padding: 8px 13px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+@media(max-width:850px) {
+  .site-header .topbar {
+    min-height: 82px;
+  }
+
+  .site-header .brand img {
+    width: 68px;
+    height: 68px;
+  }
+
+  .site-header .brand-text strong {
+    font-size: 20px;
+  }
+
+  .site-header .menu-btn {
+    display: block;
+  }
+
+  .site-header #mainNav {
+    display: none;
+    width: 100%;
+    max-width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .site-header #mainNav.open {
+    display: flex;
+  }
+}
   </style>
 </head>
 <body>
   
-<header>
+
+<header class="site-header">
   <div class="topbar">
     <a class="brand" href="index.html">
       <img src="/GuruRayOfHope-Process-Safety/logo.png"
            alt="GuruRayOfHope Process Safety Academy Logo">
-      <div class="brand-text">
+      <span class="brand-text">
         <strong>GURURAYOFHOPE</strong>
         <span>PROCESS SAFETY ACADEMY</span>
         <small>Learn • Stay Safe • Save Lives</small>
-      </div>
+      </span>
     </a>
 
     <button class="menu-btn" id="menuBtn"
@@ -209,7 +335,7 @@ header {
       <a href="industrial-safety.html">Industrial Safety</a>
       <a href="production.html">Production</a>
       <a href="quality-management.html">Quality Management</a>
-      <a href="courses.html" aria-current="page">Online Courses</a>
+      <a href="courses.html">Online Courses</a>
       <a href="learning.html">Learning</a>
       <a href="quiz.html">Quiz</a>
       <a href="resources.html">Resources</a>
@@ -218,7 +344,6 @@ header {
     </nav>
   </div>
 </header>
-
   <section class="hero">
     <div class="hero-inner">
       <span class="eyebrow">Learn • Stay Safe • Save Lives</span>
@@ -495,14 +620,27 @@ header {
     Learn • Stay Safe • Save Lives
   </footer>
   
+
 <script>
 const menuBtn = document.getElementById("menuBtn");
 const mainNav = document.getElementById("mainNav");
 
 menuBtn.addEventListener("click", function () {
   const isOpen = mainNav.classList.toggle("open");
-  menuBtn.setAttribute("aria-expanded", isOpen);
+  menuBtn.setAttribute("aria-expanded", String(isOpen));
   menuBtn.textContent = isOpen ? "✕" : "☰";
+});
+
+const currentPage =
+  window.location.pathname.split("/").pop() || "index.html";
+
+mainNav.querySelectorAll("a").forEach(link => {
+  const linkPage = link.getAttribute("href").split("/").pop();
+
+  if (linkPage === currentPage) {
+    link.classList.add("active");
+    link.setAttribute("aria-current", "page");
+  }
 });
 </script>
 </body>
