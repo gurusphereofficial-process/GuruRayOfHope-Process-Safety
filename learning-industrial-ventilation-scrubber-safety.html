@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Industrial ventilation and scrubber safety training for chemical and pharmaceutical plants.">
+<title>Industrial Ventilation and Scrubber Safety | GuruRayOfHope</title>
+<style>
+:root{--navy:#071a33;--navy2:#12345a;--gold:#f4c542;--ink:#18283c;--muted:#5d6d80;--bg:#f3f6fa;--white:#fff;--line:#dce4ee;--green:#16845b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(130deg,var(--navy),var(--navy2));color:#fff;padding:38px 20px}.wrap{max-width:1080px;margin:auto;padding:0 18px}
+.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:1.4px;font-size:.78rem}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin:10px 0}header p{max-width:790px;color:#dbe6f3}
+.pills{display:flex;gap:9px;flex-wrap:wrap}.pill{border:1px solid #657a96;border-radius:30px;padding:5px 12px;font-size:.85rem}
+main{padding:28px 0 55px}.layout{display:grid;grid-template-columns:270px 1fr;gap:22px;align-items:start}
+.panel,.lesson,.notice{background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 18px #0b25400a}
+.panel{padding:18px;position:sticky;top:16px}.panel h2{font-size:1.05rem;margin:0 0 12px}
+.progress-track{height:9px;background:#e8edf4;border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:var(--green);transition:width .25s}
+#progressText{font-size:.85rem;color:var(--muted);margin:7px 0 16px}.module-list{display:grid;gap:7px}
+.module-list button{border:0;background:#f1f4f8;text-align:left;padding:10px 11px;border-radius:8px;color:var(--ink);cursor:pointer;font-size:.9rem}
+.module-list button.active{background:var(--navy);color:#fff}.content{min-width:0}.intro{padding:22px;margin-bottom:18px}
+.intro h2,.lesson h2{color:var(--navy);margin-top:0}.lesson{padding:24px;margin-bottom:16px}.lesson h3{font-size:1.05rem;margin-bottom:5px}
+.lesson ul{padding-left:22px}.key{background:#fff8df;border-left:4px solid var(--gold);padding:12px 15px;border-radius:7px;margin:16px 0}
+.case{background:#edf5ff;border-left:4px solid #3b78bd;padding:13px 15px;border-radius:7px;margin:16px 0}
+.notice{padding:18px;margin-top:18px;border-left:4px solid #d69b16}.notice strong{color:var(--navy)}
+.quiz-question{padding:15px 0;border-bottom:1px solid var(--line)}.quiz-question:last-of-type{border:0}
+.quiz-question p{font-weight:700;margin:0 0 8px}.quiz-question label{display:block;margin:6px 0;cursor:pointer}
+.quiz-result{font-weight:700;margin-top:15px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-block;text-decoration:none;border:0;border-radius:8px;padding:11px 16px;font-weight:700;cursor:pointer}
+.primary{background:var(--gold);color:var(--navy)}.secondary{background:#e9eef5;color:var(--navy)}
+footer{background:var(--navy);color:#dbe6f3;padding:22px;text-align:center;font-size:.9rem}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.panel{position:static}.module-list{grid-template-columns:1fr 1fr}.lesson{padding:19px}}
+@media(max-width:430px){.module-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">GuruRayOfHope Process Safety Academy</div>
+<h1>Industrial Ventilation and<br>Scrubber Safety</h1>
+<p>Understand local exhaust ventilation, gas scrubbing systems, operating safeguards, routine monitoring and safe maintenance practices in chemical and pharmaceutical plants.</p>
+<div class="pills"><span class="pill">8 Learning Modules</span><span class="pill">Chemical plant examples</span><span class="pill">Interactive Quiz</span><span class="pill">Self-paced</span></div>
+</div></header>
+<main class="wrap"><div class="layout">
+<aside class="panel">
+<h2>Course Progress</h2><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><div id="progressText">0 of 8 modules completed</div>
+<h2>Modules</h2><nav class="module-list" id="moduleNav">
+<button class="active" data-target="m1">1. Ventilation Basics</button><button data-target="m2">2. LEV & Fume Hoods</button><button data-target="m3">3. Scrubber Principles</button><button data-target="m4">4. Scrubber Components</button><button data-target="m5">5. Operation & Monitoring</button><button data-target="m6">6. Chemical & Process Risks</button><button data-target="m7">7. Maintenance Safety</button><button data-target="m8">8. Emergency Response & Case</button>
+</nav></aside>
+<section class="content">
+<article class="lesson intro"><h2>Course Overview</h2>
+<p>Industrial ventilation helps control airborne contaminants by capturing, containing, diluting or removing them from the workplace. A wet scrubber is one type of air-pollution-control equipment that uses a liquid to remove selected contaminants from a gas stream.</p>
+<p>These systems are important in chemical and pharmaceutical plants where operations may generate corrosive vapours, acid gases, solvent vapours, dust or process fumes. The correct system depends on the contaminant, process conditions and engineered design.</p>
+<div class="key"><strong>Learning outcome:</strong> Understand basic ventilation concepts, the purpose and main parts of a scrubber, routine operating indicators, common failure modes and safe work expectations.</div></article>
+
+<article class="lesson module" id="m1"><h2>1. Industrial Ventilation Basics</h2>
+<p>Industrial ventilation is used to maintain acceptable workplace air conditions and control airborne contaminants. It generally includes supply-air systems and exhaust-air systems.</p>
+<ul><li><strong>General ventilation:</strong> Supplies and removes air to help control heat, odours or lower-level contaminants.</li><li><strong>Local Exhaust Ventilation (LEV):</strong> Captures contaminants close to the point where they are generated.</li><li><strong>Make-up air:</strong> Replacement air supplied to compensate for extracted air.</li><li><strong>Airflow path:</strong> The direction and movement of air through a room, hood, duct and treatment system.</li><li><strong>Containment:</strong> Prevents contaminants from spreading into occupied areas.</li></ul>
+<div class="case"><strong>Plant example:</strong> During chemical charging, a correctly designed extraction hood can capture fumes near the charging point and convey them to a suitable treatment system.</div>
+<div class="key"><strong>Remember:</strong> A fan running does not prove that effective capture is taking place. Airflow performance must be checked using the approved monitoring and testing method.</div></article>
+
+<article class="lesson module" id="m2"><h2>2. Local Exhaust Ventilation and Fume Hoods</h2>
+<p>LEV systems capture contaminants near their source before they spread into the work area. A typical system may include a hood, ductwork, air mover, air cleaner and discharge stack.</p>
+<ul><li>Position the hood close enough to the contaminant source according to its design.</li><li>Avoid blocking the hood opening or disrupting the intended airflow with equipment or body position.</li><li>Keep doors, windows and nearby fans from creating harmful cross-drafts where practicable.</li><li>Inspect flexible ducts, joints, access doors and hood condition for damage or leakage.</li><li>Use airflow indicators or scheduled performance testing as specified by the system design.</li><li>Report weak capture, unusual noise, vibration or visible leakage promptly.</li></ul>
+<div class="key"><strong>Good practice:</strong> Do not modify ductwork, fan settings or hood geometry without an engineering review. Small changes can significantly affect capture performance.</div></article>
+
+<article class="lesson module" id="m3"><h2>3. Wet Scrubber: Working Principles</h2>
+<p>A wet scrubber brings a gas stream into contact with a scrubbing liquid so that selected contaminants transfer from the gas into the liquid. The exact removal mechanism depends on the contaminant and scrubber design.</p>
+<ul><li><strong>Absorption:</strong> A contaminant transfers from the gas phase into the liquid phase.</li><li><strong>Neutralization:</strong> A suitable reagent reacts with an acidic or alkaline contaminant.</li><li><strong>Gas-liquid contact:</strong> Packing, spray nozzles or other internals help create contact between gas and liquid.</li><li><strong>Mass transfer:</strong> Removal depends on factors such as contact area, residence time, temperature, concentration and chemistry.</li><li><strong>Gas outlet:</strong> Treated gas leaves through the designed outlet and discharge system.</li></ul>
+<div class="case"><strong>Plant example:</strong> An alkaline scrubber may be designed to treat a specific acidic gas stream. The reagent type, concentration, pH operating window and design capacity must be taken from the approved engineering documents and operating procedure.</div>
+<div class="key"><strong>Important:</strong> A scrubber is not universally effective for every gas. Confirm contaminant compatibility and system design before relying on it as a control measure.</div></article>
+
+<article class="lesson module" id="m4"><h2>4. Main Scrubber Components</h2>
+<p>Scrubber arrangements vary, but many wet systems contain common equipment and instruments.</p>
+<ul><li><strong>Scrubber vessel:</strong> Provides the space for gas-liquid contact.</li><li><strong>Circulation pump:</strong> Moves scrubbing liquid through the system.</li><li><strong>Spray nozzles or packing:</strong> Improve gas-liquid contact, depending on design.</li><li><strong>Mist eliminator:</strong> Removes entrained liquid droplets from the outgoing gas stream.</li><li><strong>Make-up and drain connections:</strong> Support liquid inventory management.</li><li><strong>Instruments:</strong> May monitor pH, temperature, pressure drop, flow, level or other design parameters.</li><li><strong>Fan and ductwork:</strong> Move the gas stream through the system where the design uses induced or forced draft.</li></ul>
+<div class="key"><strong>Remember:</strong> The presence of an instrument or alarm does not guarantee protection unless it is correctly selected, maintained, tested and acted upon.</div></article>
+
+<article class="lesson module" id="m5"><h2>5. Scrubber Operation and Routine Monitoring</h2>
+<p>Operators should monitor the parameters specified in the approved operating procedure and compare readings with the engineered operating limits.</p>
+<ul><li>Check circulation pump status and the specified liquid circulation indication.</li><li>Monitor scrubbing-liquid pH or reagent condition when required by the process design.</li><li>Observe liquid level, temperature and pressure drop against approved limits.</li><li>Check for unusual vibration, noise, leakage, corrosion or visible mist carryover.</li><li>Review alarms, trends and abnormal readings rather than relying on a single observation.</li><li>Record readings and actions in the operating log as required.</li><li>Escalate deviations and follow the approved abnormal-operation procedure.</li></ul>
+<div class="case"><strong>Plant example:</strong> If scrubber circulation flow falls below its approved operating range, do not assume the treatment system is still effective. Inform the responsible control-room or area authority and follow the site's response procedure.</div>
+<div class="key"><strong>Critical point:</strong> Never invent or copy operating setpoints from another plant. Use the limits approved for the specific system.</div></article>
+
+<article class="lesson module" id="m6"><h2>6. Chemical Compatibility and Process Risks</h2>
+<p>Scrubber performance and integrity depend on chemical compatibility, operating conditions and the properties of the incoming gas and scrubbing liquid.</p>
+<ul><li>Review the process design basis and chemical compatibility information.</li><li>Consider corrosivity, reaction heat, gas solubility, reagent consumption and possible by-products.</li><li>Prevent incompatible chemicals from being mixed in storage, transfer or waste handling.</li><li>Consider the risks of loss of circulation, blocked nozzles, high pressure drop, foaming, scaling and corrosion.</li><li>Assess the hazards of spent scrubbing liquid and manage it through the approved waste system.</li><li>Use Management of Change for modifications to chemicals, concentration, flow, equipment or process conditions where required.</li></ul>
+<div class="case"><strong>Plant example:</strong> Changing the reagent concentration may affect reaction chemistry, heat generation, materials compatibility and waste characteristics. It requires technical review and formal approval, not an informal operator adjustment.</div></article>
+
+<article class="lesson module" id="m7"><h2>7. Inspection and Maintenance Safety</h2>
+<p>Scrubber maintenance can expose workers to corrosive liquid, toxic residues, pressure, rotating equipment, electrical energy and confined-space hazards.</p>
+<ul><li>Plan work using the approved risk assessment and Permit to Work process.</li><li>Identify process connections, electrical supplies, rotating equipment and stored energy.</li><li>Apply isolation, draining, depressurization, flushing and verification only as specified by the approved procedure.</li><li>Assess whether vessel entry is required. If so, follow the site's confined-space entry and rescue requirements.</li><li>Use chemical-resistant PPE selected through the task risk assessment and chemical information.</li><li>Inspect pumps, seals, nozzles, packing, mist eliminators, ducts and corrosion-prone areas according to the maintenance plan.</li><li>After maintenance, complete inspection, handback and approved restart checks.</li></ul>
+<div class="key"><strong>Important:</strong> Never open a scrubber, line or pump based only on an assumption that it is empty, clean or pressure-free. Follow verified isolation and line-opening procedures.</div></article>
+
+<article class="lesson module" id="m8"><h2>8. Abnormal Conditions, Emergency Response and Case Study</h2>
+<p>Loss of scrubber performance may allow contaminants to escape from the treatment system or process capture point. Treat abnormal conditions seriously and follow site emergency arrangements.</p>
+<ul><li>Recognize warning signs such as abnormal pH, low circulation, unusual pressure drop, high temperature, leakage or unexpected odour.</li><li>Raise the alarm and inform the responsible control-room or area authority.</li><li>Follow the approved procedure for reducing, stopping or safely managing the source process. Do not improvise actions.</li><li>Keep people away from suspected release areas and use designated escape routes.</li><li>Do not approach a suspected toxic or corrosive release without the required training, equipment and authorization.</li><li>Use emergency response teams and respiratory protection arrangements as specified by the site plan.</li></ul>
+<div class="case"><strong>Case study:</strong> During a shift, an operator observes low scrubber circulation and an abnormal pressure-drop trend. The operator reports the condition, follows the approved response procedure and ensures the process risk is assessed by the responsible team. The team investigates the cause before returning the system to normal service.</div>
+<div class="key"><strong>Key lesson:</strong> A scrubber is part of a larger control system. Safe performance depends on source capture, correct operation, maintenance, monitoring and emergency preparedness.</div></article>
+
+<article class="lesson" id="quiz"><h2>Knowledge Check</h2><p>Choose one answer for each question, then select <strong>Check Answers</strong>.</p>
+<form id="quizForm">
+<div class="quiz-question"><p>1. What is the main purpose of Local Exhaust Ventilation?</p><label><input type="radio" name="q1" value="a"> To capture contaminants near their source</label><label><input type="radio" name="q1" value="b"> To increase process temperature</label><label><input type="radio" name="q1" value="c"> To replace all PPE requirements</label></div>
+<div class="quiz-question"><p>2. What does a wet scrubber generally use to treat a gas stream?</p><label><input type="radio" name="q2" value="a"> Dry compressed air only</label><label><input type="radio" name="q2" value="b"> Contact between the gas and a suitable liquid</label><label><input type="radio" name="q2" value="c"> A standard water hose in every application</label></div>
+<div class="quiz-question"><p>3. Which parameter may be monitored in a wet scrubber?</p><label><input type="radio" name="q3" value="a"> Office attendance</label><label><input type="radio" name="q3" value="b"> Vehicle mileage</label><label><input type="radio" name="q3" value="c"> Scrubbing-liquid pH or circulation flow</label></div>
+<div class="quiz-question"><p>4. Does a fan running prove that effective contaminant capture is taking place?</p><label><input type="radio" name="q4" value="a"> Yes, always</label><label><input type="radio" name="q4" value="b"> No. Airflow performance must be checked</label><label><input type="radio" name="q4" value="c"> Only if the fan is noisy</label></div>
+<div class="quiz-question"><p>5. What should happen before opening scrubber equipment for maintenance?</p><label><input type="radio" name="q5" value="a"> Follow approved PTW, isolation, draining and verification requirements</label><label><input type="radio" name="q5" value="b"> Open the nearest drain and start work immediately</label><label><input type="radio" name="q5" value="c"> Rely only on the operator's verbal confirmation</label></div>
+<div class="quiz-question"><p>6. What is the correct response to a suspected toxic or corrosive release?</p><label><input type="radio" name="q6" value="a"> Approach closely to identify the smell</label><label><input type="radio" name="q6" value="b"> Continue work if the fan is running</label><label><input type="radio" name="q6" value="c"> Raise the alarm, keep clear and follow the site emergency plan</label></div>
+<button class="btn primary" type="submit">Check Answers</button> <button class="btn secondary" type="reset">Reset Quiz</button>
+<div class="quiz-result" id="quizResult" aria-live="polite"></div>
+</form></article>
+<div class="notice"><strong>Important Safety Disclaimer</strong><p>This course is for general learning and awareness. It is not a scrubber design specification, operating procedure, chemical handling instruction or maintenance authorization. Scrubber design, reagent selection, operating limits, emission requirements and emergency actions are site- and process-specific. Always follow approved engineering documents, current site procedures, chemical safety information, applicable environmental requirements and competent-person instructions. Maintenance, confined-space entry and response to toxic or corrosive releases must be performed only by trained and authorized personnel.</p></div>
+<div class="actions"><a class="btn secondary" href="courses.html">← Back to Courses</a><a class="btn secondary" href="learning.html">Learning Home</a></div>
+</section></div></main>
+<footer>© GuruRayOfHope Process Safety Academy | Learn • Stay Safe • Save Lives</footer>
+<script>
+const modules=[...document.querySelectorAll('.module')],nav=[...document.querySelectorAll('#moduleNav button')],done=new Set();
+function updateProgress(){const n=done.size;document.getElementById('progressFill').style.width=(n/8*100)+'%';document.getElementById('progressText').textContent=`${n} of 8 modules completed`;}
+nav.forEach(btn=>btn.addEventListener('click',()=>{nav.forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.getElementById(btn.dataset.target).scrollIntoView({behavior:'smooth',block:'start'});}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting&&entry.intersectionRatio>.4){done.add(entry.target.id);updateProgress();nav.forEach(b=>b.classList.toggle('active',b.dataset.target===entry.target.id));}}),{threshold:[.4]});
+modules.forEach(m=>observer.observe(m));
+document.getElementById('quizForm').addEventListener('submit',e=>{e.preventDefault();const answers={q1:'a',q2:'b',q3:'c',q4:'b',q5:'a',q6:'c'};let score=0;for(const [q,a] of Object.entries(answers)){if(new FormData(e.target).get(q)===a)score++;}document.getElementById('quizResult').textContent=`Your score: ${score}/6. ${score===6?'Excellent work!':score>=4?'Good effort. Review any missed topics.':'Please review the modules and try again.'}`;});
+document.getElementById('quizForm').addEventListener('reset',()=>{document.getElementById('quizResult').textContent='';});
+</script>
+</body></html>
