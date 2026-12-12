@@ -34,7 +34,19 @@ button,input{font:inherit}
 .main-nav{display:flex;align-items:center;gap:16px}
 .main-nav a{color:#fff;font-size:13px;text-decoration:none;white-space:nowrap;padding:8px 0}
 .main-nav a:hover,.main-nav a[aria-current=page]{color:var(--gold)}
-.hero{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;padding:58px 7% 52px}
+.hero{
+ background:
+  linear-gradient(90deg,rgba(7,24,45,.97) 0%,rgba(7,24,45,.88) 42%,rgba(7,24,45,.25) 100%),
+  url('https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/homepage-hero.png')
+  center top / cover no-repeat;
+ color:#fff;
+ padding:76px 6% 68px;
+ min-height:595px;
+ display:flex;
+ align-items:center;
+}
+.hero-inner{width:100%}
+
 .hero-inner{max-width:1160px;margin:auto}
 .eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase}
 .hero h1{font-size:clamp(32px,5vw,49px);line-height:1.13;margin:13px 0 12px;max-width:850px}
@@ -104,7 +116,7 @@ footer .tagline{color:var(--gold);margin:3px 0}
 }
 @media(max-width:650px){
  .brand{min-width:0}.brand img{width:56px;height:56px}.brand strong{font-size:17px}.brand span{font-size:9px;letter-spacing:1.1px}.brand small{font-size:10px}
- .hero{padding:43px 21px}.hero p{font-size:15px}.container{padding:32px 15px 44px}
+ .hero{padding:55px 22px;min-height:460px}.hero p{font-size:15px}.container{padding:32px 15px 44px}
  .stats{gap:8px}.stat{padding:11px 5px}.stat strong{font-size:17px}.stat span{font-size:10px}
  .resource-grid{grid-template-columns:1fr;gap:13px}.resource-card{min-height:0;padding:20px}
  .pathway-grid{grid-template-columns:1fr}.request-panel{align-items:flex-start;flex-direction:column}
