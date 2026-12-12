@@ -958,56 +958,54 @@ header.site-header {
     font-size: 10px;
   }
 }
-  @media(max-width:1450px) and (min-width:1101px){
+@media(min-width:1101px){
+  .site-header{padding:10px 18px}
   .site-header .menu-btn{display:none}
-  .site-header .topbar{flex-wrap:nowrap}
-  .site-header #mainNav{
-    display:flex;
-    flex-direction:row;
-    flex-wrap:wrap;
-    justify-content:flex-end;
-    align-items:center;
-    width:auto;
-    max-width:720px;
-    gap:4px 14px;
-    padding:0;
-    white-space:nowrap;
+  .site-header .topbar{
+    flex-wrap:nowrap;
+    gap:16px;
+    max-width:100%;
   }
-  .site-header #mainNav a{font-size:12px;padding:6px 0}
-  }
-@media(max-width:1450px) and (min-width:1101px){
-  .site-header{padding:10px 14px}
-  .site-header .menu-btn{display:none}
-  .site-header .topbar{flex-wrap:nowrap;gap:12px}
 
-  .site-header .brand-link img{width:70px;height:70px}
-  .site-header .brand-text strong{font-size:21px}
-  .site-header .brand-text span{font-size:10px;letter-spacing:1.5px}
-  .site-header .brand-text small{font-size:10px}
+  .site-header .brand-link img{width:72px;height:72px}
+  .site-header .brand-text strong{font-size:22px}
+  .site-header .brand-text span{font-size:11px;letter-spacing:1.6px}
+  .site-header .brand-text small{font-size:11px}
 
   .site-header #mainNav{
     display:flex;
+    flex:1;
     flex-direction:row;
     flex-wrap:nowrap;
-    justify-content:flex-end;
+    justify-content:space-between;
     align-items:center;
     width:auto;
     max-width:none;
-    gap:9px;
+    gap:2px;
     padding:0;
     white-space:nowrap;
   }
+
   .site-header #mainNav a{
-    font-size:11px;
+    font-size:clamp(12px,1.05vw,15.5px);
     font-weight:800;
-    padding:6px 0;
+    letter-spacing:.2px;
+    padding:9px 10px;
+    border-radius:6px;
+    border-bottom:none;
+    transition:background .2s, color .2s;
+  }
+
+  .site-header #mainNav a:hover{
+    background:rgba(229,185,79,.15);
+    color:#e5b94f;
+  }
+
+  .site-header #mainNav a.active{
+    background:#e5b94f;
+    color:#07182d;
   }
 }
-.site-header #mainNav a{
-  font-weight:800;
-  letter-spacing:.2px;
-}
-</style>
 </style>
 <link rel="canonical" href="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/about.html">
 </head>
