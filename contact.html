@@ -29,6 +29,8 @@ header{background:#07182d;color:white;padding:0 3%}
 .hero small{color:#e5b94f;font-weight:bold;letter-spacing:3px}
 .hero h1{font-size:clamp(34px,5vw,48px);margin:14px 0}
 .hero p{max-width:760px;color:#dbe5ef;font-size:17px}
+.contact-banner{width:100%;background:#07182d;line-height:0;overflow:hidden}
+.contact-banner img{display:block;width:100%;height:auto;object-fit:contain}
 
 .container{max-width:1100px;margin:auto;padding:55px 22px}
 .heading{text-align:center;margin-bottom:32px}
@@ -392,11 +394,7 @@ footer a{color:#e5b94f}
     </nav>
   </div>
 </header>
-<section class="hero">
-<small>WE WOULD LOVE TO HEAR FROM YOU</small>
-<h1>Contact Us</h1>
-<p>Have a question, suggestion or learning enquiry? Connect with GuruRayOfHope Process Safety Academy.</p>
-</section>
+<section class="contact-banner" aria-label="Contact GuruRayOfHope Process Safety Academy"><img src="contact-banner.png" alt="GuruRayOfHope Process Safety Academy Contact Us banner"></section>
 
 <main class="container">
 
@@ -546,10 +544,7 @@ menuBtn.setAttribute("aria-expanded",isOpen);
 });
 }
 
-document.getElementById("contactForm").addEventListener("submit",function(event){
-event.preventDefault();
-alert("Thank you. The contact form is currently a demonstration and is not connected to a message service.");
-});
+
 
 const currentPage =
   window.location.pathname.split("/").pop() || "index.html";
