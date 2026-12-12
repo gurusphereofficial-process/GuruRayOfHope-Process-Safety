@@ -13,20 +13,10 @@
 <style>
 :root{--navy:#07182d;--navy2:#12395d;--gold:#e5b94f;--ink:#24364b;--muted:#607086;--pale:#f3f6fa;--line:#dfe6ee;--white:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{overflow-x:hidden}
 body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.72;background:#fff}
 a{color:inherit;text-decoration:none}
-.topbar{background:var(--navy);color:#fff;padding:12px 4%;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:94px}
-.brand-link{display:flex;align-items:center;gap:13px;flex-shrink:0}
-.brand-link img{width:68px;height:68px;object-fit:contain}
-.brand-text{display:flex;flex-direction:column;gap:2px}
-.brand-text strong{font-size:21px;letter-spacing:.5px}
-.brand-text span{font-size:11px;color:var(--gold);letter-spacing:2px;font-weight:bold}
-.brand-text small{font-size:11px;color:#dbe5ef}
-#mainNav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:15px}
-#mainNav a{font-size:12px;color:#fff}
-#mainNav a:hover{color:var(--gold)}
-.menu-btn{display:none;background:transparent;color:#fff;border:1px solid #718096;border-radius:6px;padding:7px 11px;font-size:22px}
 .hero {
     background-image:
         linear-gradient(
@@ -69,6 +59,9 @@ a{color:inherit;text-decoration:none}
 .card{border:1px solid var(--line);border-radius:12px;padding:22px;background:#fff;transition:.2s}
 .card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 9px 22px #10243b12}
 .icon{font-size:26px;margin-bottom:8px}
+.card{overflow:hidden}
+.card .card-img{display:block;width:calc(100% + 44px);height:170px;object-fit:cover;margin:-22px -22px 16px;background:#dfe6ee}
+.card:hover .card-img{filter:brightness(1.05)}
 .card h3{font-size:17px;color:var(--navy2);margin-bottom:7px;line-height:1.35}
 .card p{font-size:13px;color:var(--muted);margin-bottom:12px}
 .card a,.text-link{font-size:13px;font-weight:bold;color:#956d13}.card .topic-button{display:inline-block;background:var(--navy2);color:#fff;padding:9px 15px;border-radius:6px;margin-top:4px}.card .topic-button:hover{background:#1b527f}
@@ -98,148 +91,112 @@ tr:nth-child(even) td{background:#f8fafc}
 footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px;font-size:13px}
 footer a{color:var(--gold)}
 .backtop{display:inline-block;margin-top:18px;color:#956d13;font-weight:bold;font-size:13px}
-@media(max-width:980px){.topbar{flex-wrap:wrap}.menu-btn{display:block}#mainNav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:12px 0 5px}#mainNav.open{display:flex}.quick-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:980px){.quick-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.topic-grid{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}.check-grid{grid-template-columns:1fr}.hero{padding:52px 22px}.container{padding:43px 18px}}
-@media(max-width:480px){.topic-grid{grid-template-columns:1fr}.quick-grid{grid-template-columns:repeat(2,1fr)}.brand-link img{width:56px;height:56px}.brand-text strong{font-size:17px}.brand-text span{font-size:9px}.brand-text small{font-size:10px}}
+@media(max-width:480px){.topic-grid{grid-template-columns:1fr}.quick-grid{grid-template-columns:repeat(2,1fr)}}
 
-/* COMMON ACADEMY HEADER */
-.site-header {
-  background: #07182d;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  box-shadow: 0 4px 18px rgba(0,0,0,.18);
+/* ===== GURURAYOFHOPE HEADER (single clean block) ===== */
+.site-header{
+  background:#07182d;
+  color:#fff;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  padding:8px 14px;
+  box-shadow:0 4px 18px rgba(0,0,0,.15);
+}
+.site-header .topbar{
+  width:100%;
+  max-width:1750px;
+  min-height:90px;
+  margin:auto;
+  padding:0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:nowrap;
+  gap:14px;
+}
+.site-header .brand-link{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-shrink:0;
+  min-width:0;
+  color:#fff;
+  text-decoration:none;
+}
+.site-header .brand-link img{width:62px;height:62px;object-fit:contain}
+.site-header .brand-text{display:flex;flex-direction:column;line-height:1.35}
+.site-header .brand-text strong{display:block;color:#fff;font-size:19px;letter-spacing:0}
+.site-header .brand-text span{display:block;color:#e5b94f;font-size:9.5px;font-weight:bold;letter-spacing:1.3px}
+.site-header .brand-text small{display:block;color:#dbe5ef;font-size:10px}
+
+.site-header #mainNav{
+  display:flex;
+  flex:1 1 auto;
+  min-width:0;
+  flex-direction:row;
+  flex-wrap:nowrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:0;
+  white-space:nowrap;
+}
+.site-header #mainNav a{
+  color:#e7edf5;
+  font-size:clamp(10.5px,.9vw,15px);
+  font-weight:800;
+  text-decoration:none;
+  padding:8px clamp(4px,.5vw,9px);
+  border-radius:6px;
+  white-space:nowrap;
+  transition:background .2s,color .2s;
+}
+.site-header #mainNav a:hover{background:rgba(229,185,79,.15);color:#e5b94f}
+.site-header #mainNav a.active,
+.site-header #mainNav a[aria-current="page"]{background:#e5b94f;color:#07182d}
+
+.site-header .menu-btn{
+  display:none;
+  background:transparent;
+  color:#fff;
+  border:1px solid #e5b94f;
+  border-radius:6px;
+  padding:7px 12px;
+  font-size:23px;
+  cursor:pointer;
 }
 
-.site-header .topbar {
-  max-width: 1550px;
-  min-height: 112px;
-  margin: auto;
-  padding: 12px 28px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 25px;
-  flex-wrap: wrap;
-}
-
-.site-header .brand-link {
-  display: flex;
-  align-items: center;
-  gap: 17px;
-  flex-shrink: 0;
-}
-
-.site-header .brand-link img {
-  width: 88px;
-  height: 88px;
-  object-fit: contain;
-}
-
-.site-header .brand-text strong {
-  display: block;
-  color: white;
-  font-size: 26px;
-  line-height: 1.3;
-}
-
-.site-header .brand-text span {
-  display: block;
-  color: #e5b94f;
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.site-header .brand-text small {
-  color: #dbe5ef;
-  font-size: 12px;
-}
-
-.site-header #mainNav {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  flex-wrap: wrap;
-  gap: 10px 18px;
-}
-
-.site-header #mainNav a {
-  color: #e7edf5;
-  font-size: 13px;
-  font-weight: bold;
-  padding: 9px 0;
-  white-space: nowrap;
-  border-bottom: 2px solid transparent;
-}
-
-.site-header #mainNav a:hover,
-.site-header #mainNav a.active {
-  color: #e5b94f;
-  border-bottom-color: #e5b94f;
-}
-
-.site-header .menu-btn {
-  display: none;
-  background: transparent;
-  color: white;
-  border: 1px solid #e5b94f;
-  border-radius: 6px;
-  padding: 7px 12px;
-  font-size: 23px;
-  cursor: pointer;
-}
-
-@media(max-width:1100px) {
-  .site-header .topbar {
-    flex-wrap: wrap;
+/* Tablet / phone: hamburger menu */
+@media(max-width:1100px){
+  .site-header .topbar{flex-wrap:wrap}
+  .site-header .menu-btn{display:block}
+  .site-header #mainNav{
+    display:none;
+    flex:none;
+    width:100%;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    padding:12px 0 18px;
+    white-space:normal;
+  }
+  .site-header #mainNav.open{display:flex}
+  .site-header #mainNav a{
+    font-size:14px;
+    padding:11px 5px;
+    border-radius:0;
+    border-bottom:1px solid #ffffff25;
   }
 }
-
-@media(max-width:850px) {
-  .site-header .menu-btn {
-    display: block;
-  }
-
-  .site-header #mainNav {
-    display: none;
-    width: 100%;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0;
-    padding: 12px 0;
-  }
-
-  .site-header #mainNav.open {
-    display: flex;
-  }
-
-  .site-header #mainNav a {
-    padding: 11px 5px;
-    border-bottom: 1px solid #ffffff25;
-  }
+@media(max-width:560px){
+  .site-header .topbar{min-height:78px}
+  .site-header .brand-link img{width:56px;height:56px}
+  .site-header .brand-text strong{font-size:17px}
+  .site-header .brand-text span{font-size:9px}
 }
 
-@media(max-width:560px) {
-  .site-header .topbar {
-    padding: 9px 14px;
-    min-height: 82px;
-  }
-
-  .site-header .brand-link img {
-    width: 68px;
-    height: 68px;
-  }
-
-  .site-header .brand-text strong {
-    font-size: 20px;
-  }
-
-  .site-header .brand-text span {
-    font-size: 10px;
-  }
-}
-  
 .hero {
     background:
         linear-gradient(rgba(5, 22, 42, 0.72),
@@ -329,61 +286,7 @@ footer a{color:var(--gold)}
 .hero p {
     max-width: 800px;
 }
-  /* ===== MENU: एक लाइन, पूरी चौड़ाई में फिट, कटेगा नहीं ===== */
-@media(min-width:1101px){
-  html,body{overflow-x:hidden}
-
-  .site-header{padding:8px 14px}
-  .site-header .menu-btn{display:none}
-  .site-header .topbar{
-    flex-wrap:nowrap;
-    gap:14px;
-    max-width:100%;
-    min-height:90px;
-  }
-
-  .site-header .brand-link{flex-shrink:0;gap:12px}
-  .site-header .brand-link img{width:62px;height:62px}
-  .site-header .brand-text strong{font-size:19px}
-  .site-header .brand-text span{font-size:9.5px;letter-spacing:1.3px}
-  .site-header .brand-text small{font-size:10px}
-
-  .site-header #mainNav{
-    display:flex;
-    flex:1 1 auto;
-    min-width:0;
-    flex-direction:row;
-    flex-wrap:nowrap;
-    justify-content:space-between;
-    align-items:center;
-    width:auto;
-    max-width:none;
-    gap:0;
-    padding:0;
-    white-space:nowrap;
-  }
-
-  .site-header #mainNav a{
-    font-size:clamp(10.5px,0.9vw,15px);
-    font-weight:800;
-    letter-spacing:0;
-    padding:8px clamp(4px,.5vw,9px);
-    border-radius:6px;
-    border-bottom:none;
-    transition:background .2s,color .2s;
-  }
-
-  .site-header #mainNav a:hover{
-    background:rgba(229,185,79,.15);
-    color:#e5b94f;
-  }
-
-  .site-header #mainNav a.active{
-    background:#e5b94f;
-    color:#07182d;
-  }
-}  
-</style>
+  </style>
 <link rel="canonical" href="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/industrial-safety.html">
 </head>
 <body>
@@ -447,21 +350,21 @@ footer a{color:var(--gold)}
 <section class="container" id="topics">
   <div class="section-heading"><h2>Explore Industrial Safety Topics</h2><p>Choose a topic to open its dedicated learning page with practical guidance, field checks and a knowledge review.</p></div>
   <div class="topic-grid">
-    <article class="card"><div class="icon">🧭</div><h3>Safety Fundamentals & Culture</h3><p>Safety principles, responsibilities, leadership, worker participation and learning culture.</p><a class="topic-button" href="industrial-safety-fundamentals.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">⚠️</div><h3>Hazard Identification & Risk Assessment</h3><p>Hazard spotting, risk ranking, hierarchy of controls, JSA and dynamic risk review.</p><a class="topic-button" href="industrial-safety-risk.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">📋</div><h3>Permit to Work System</h3><p>Work authorization, permit coordination, isolation checks, handover and closure.</p><a class="topic-button" href="industrial-safety-ptw.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">🔒</div><h3>LOTO & Energy Isolation</h3><p>Electrical, mechanical, hydraulic, pneumatic, thermal and stored-energy control.</p><a class="topic-button" href="industrial-safety-loto.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">🧑‍🚒</div><h3>Confined Space Safety</h3><p>Entry assessment, atmospheric testing, attendant duties and rescue readiness.</p><a class="topic-button" href="industrial-safety-confined.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">🪜</div><h3>Work at Height</h3><p>Fall prevention, access systems, fall protection, dropped objects and rescue plans.</p><a class="topic-button" href="industrial-safety-height.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">🔥</div><h3>Fire & Hot Work Safety</h3><p>Ignition control, fire watch, hot-work authorization and emergency readiness.</p><a class="topic-button" href="industrial-safety-fire.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">☣️</div><h3>Chemical Handling & Storage</h3><p>SDS, compatibility, transfer operations, exposure prevention and spill control.</p><a class="topic-button" href="industrial-safety-chemical.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">⚙️</div><h3>Machine & Equipment Safety</h3><p>Machine guarding, rotating equipment, lifting tools and safe maintenance.</p><a class="topic-button" href="industrial-safety-machine.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">🦺</div><h3>PPE & Occupational Hygiene</h3><p>PPE selection, exposure assessment, ergonomics, noise, heat and health protection.</p><a class="topic-button" href="industrial-safety-ppe.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">🚨</div><h3>Emergency Response</h3><p>Alarm response, evacuation, communication, drills, first aid and incident command.</p><a class="topic-button" href="industrial-safety-emergency.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">🔍</div><h3>Inspection & Incident Learning</h3><p>Safety observations, near misses, investigations, corrective actions and audits.</p><a class="topic-button" href="industrial-safety-inspection.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">⚡</div><h3>Electrical Safety</h3><p>Electrical isolation, inspection, temporary supplies and shock prevention.</p><a class="topic-button" href="industrial-safety-electrical.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">🏗️</div><h3>Lifting & Material Handling</h3><p>Lifting plans, rigging checks, load control and manual handling ergonomics.</p><a class="topic-button" href="industrial-safety-lifting.html">Explore Topic →</a></article>
-    <article class="card"><div class="icon">📊</div><h3>Safety Management & KPIs</h3><p>Training, contractor safety, audit systems, leading and lagging indicators.</p><a class="topic-button" href="industrial-safety-management.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-fundamentals.png" alt="" width="800" height="450" loading="lazy"><h3>Safety Fundamentals & Culture</h3><p>Safety principles, responsibilities, leadership, worker participation and learning culture.</p><a class="topic-button" href="industrial-safety-fundamentals.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-hazard.png" alt="" width="800" height="450" loading="lazy"><h3>Hazard Identification & Risk Assessment</h3><p>Hazard spotting, risk ranking, hierarchy of controls, JSA and dynamic risk review.</p><a class="topic-button" href="industrial-safety-risk.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-ptw.png" alt="" width="800" height="450" loading="lazy"><h3>Permit to Work System</h3><p>Work authorization, permit coordination, isolation checks, handover and closure.</p><a class="topic-button" href="industrial-safety-ptw.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-loto.png" alt="" width="800" height="450" loading="lazy"><h3>LOTO & Energy Isolation</h3><p>Electrical, mechanical, hydraulic, pneumatic, thermal and stored-energy control.</p><a class="topic-button" href="industrial-safety-loto.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-confined-space.png" alt="" width="800" height="450" loading="lazy"><h3>Confined Space Safety</h3><p>Entry assessment, atmospheric testing, attendant duties and rescue readiness.</p><a class="topic-button" href="industrial-safety-confined.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-height.png" alt="" width="800" height="450" loading="lazy"><h3>Work at Height</h3><p>Fall prevention, access systems, fall protection, dropped objects and rescue plans.</p><a class="topic-button" href="industrial-safety-height.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-fire-hotwork.png" alt="" width="800" height="450" loading="lazy"><h3>Fire & Hot Work Safety</h3><p>Ignition control, fire watch, hot-work authorization and emergency readiness.</p><a class="topic-button" href="industrial-safety-fire.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-chemical.png" alt="" width="800" height="450" loading="lazy"><h3>Chemical Handling & Storage</h3><p>SDS, compatibility, transfer operations, exposure prevention and spill control.</p><a class="topic-button" href="industrial-safety-chemical.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-machine.png" alt="" width="800" height="450" loading="lazy"><h3>Machine & Equipment Safety</h3><p>Machine guarding, rotating equipment, lifting tools and safe maintenance.</p><a class="topic-button" href="industrial-safety-machine.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-ppe.png" alt="" width="800" height="450" loading="lazy"><h3>PPE & Occupational Hygiene</h3><p>PPE selection, exposure assessment, ergonomics, noise, heat and health protection.</p><a class="topic-button" href="industrial-safety-ppe.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-emergency.png" alt="" width="800" height="450" loading="lazy"><h3>Emergency Response</h3><p>Alarm response, evacuation, communication, drills, first aid and incident command.</p><a class="topic-button" href="industrial-safety-emergency.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-inspection.png" alt="" width="800" height="450" loading="lazy"><h3>Inspection & Incident Learning</h3><p>Safety observations, near misses, investigations, corrective actions and audits.</p><a class="topic-button" href="industrial-safety-inspection.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-electrical.png" alt="" width="800" height="450" loading="lazy"><h3>Electrical Safety</h3><p>Electrical isolation, inspection, temporary supplies and shock prevention.</p><a class="topic-button" href="industrial-safety-electrical.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-lifting.png" alt="" width="800" height="450" loading="lazy"><h3>Lifting & Material Handling</h3><p>Lifting plans, rigging checks, load control and manual handling ergonomics.</p><a class="topic-button" href="industrial-safety-lifting.html">Explore Topic →</a></article>
+    <article class="card"><img class="card-img" src="ind-management.png" alt="" width="800" height="450" loading="lazy"><h3>Safety Management & KPIs</h3><p>Training, contractor safety, audit systems, leading and lagging indicators.</p><a class="topic-button" href="industrial-safety-management.html">Explore Topic →</a></article>
   </div>
 </section>
     
