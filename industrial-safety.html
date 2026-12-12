@@ -253,6 +253,58 @@ footer a{color:var(--gold)}
     background-repeat: no-repeat;
     min-height: 500px;
 }
+    
+.hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0;
+    min-height: 0;
+    overflow: hidden;
+    background: none;
+    color: white;
+}
+
+.hero-background,
+.hero-overlay,
+.hero-content {
+    grid-area: 1 / 1;
+}
+
+.hero-background {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hero-overlay {
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        rgba(7,24,45,.78),
+        rgba(7,24,45,.30)
+    );
+}
+
+.hero-content {
+    z-index: 2;
+    align-self: center;
+    padding: 65px max(7%, calc((100% - 1120px)/2));
+}
+
+@media(max-width:700px) {
+    .hero-content {
+        padding: 25px 18px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+}
 </style>
 <link rel="canonical" href="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/industrial-safety.html">
 </head>
