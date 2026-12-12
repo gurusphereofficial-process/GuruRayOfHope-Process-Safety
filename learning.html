@@ -8,10 +8,7 @@
 <meta name="theme-color" content="#07182d">
 <title>Free Safety Learning Courses & Training | GuruRayOfHope</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial,sans-serif;color:#26364a;line-height:1.7}a{text-decoration:none;color:inherit}
-header{background:#07182d;color:white;padding:0 3%}.topbar{max-width:1250px;min-height:92px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand-link{display:flex;align-items:center;gap:12px;min-width:230px}.brand-link img{width:85px;height:85px;object-fit:contain}.brand-text strong{display:block;color:white;font-size:23px}.brand-text span{display:block;color:#e5b94f;font-size:12px;font-weight:bold;letter-spacing:2px}.brand-text small{color:#dbe5ef;font-size:11px}
-#mainNav{display:flex;align-items:center;gap:18px}#mainNav a{color:white;font-size:14px}#mainNav a:hover{color:#e5b94f}.menu-btn{display:none}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-padding-top:110px}body{overflow-x:hidden;font-family:Arial,sans-serif;color:#26364a;line-height:1.7}a{text-decoration:none;color:inherit}
 .hero{
   background:
     linear-gradient(90deg,rgba(7,24,45,.97) 0%,rgba(7,24,45,.88) 42%,rgba(7,24,45,.25) 100%),
@@ -31,147 +28,108 @@ header{background:#07182d;color:white;padding:0 3%}.topbar{max-width:1250px;min-
 .topic-button:hover{background:#e5b94f;color:#10243b!important;transform:translateY(-2px);box-shadow:0 5px 14px #10243b22}
 .info{background:#f3f6fa}.info h2{color:#102b49;margin-bottom:15px}.info p{margin-bottom:12px}.cta{background:#102b49;color:white;text-align:center;padding:55px 20px}.cta h2{color:white;font-size:29px;margin-bottom:12px}.cta p{color:#d3dfeb;margin-bottom:20px}.btn{display:inline-block;background:#e5b94f;color:#10243b;padding:12px 23px;border-radius:6px;font-weight:bold}
 footer{background:#061222;color:#cbd5e1;text-align:center;padding:28px 15px;font-size:13px}footer a{color:#e5b94f}
-@media(max-width:900px){.topbar{flex-wrap:wrap;padding:12px 0}.menu-btn{display:block;background:#e5b94f;border:0;border-radius:6px;padding:8px 12px;font-size:20px}#mainNav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:12px 0;gap:14px}#mainNav.open{display:flex}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.cards{grid-template-columns:1fr}.hero{padding:55px 22px}.brand-link img{width:65px;height:65px}.brand-text strong{font-size:19px}}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.hero{padding:55px 22px}}
 
-/* MASTER HEADER - GURURAYOFHOPE */
-.site-header {
-  background: #07182d;
-  padding: 12px 20px;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  box-shadow: 0 4px 15px #0002;
+/* ===== GURURAYOFHOPE HEADER (single clean block) ===== */
+.site-header{
+  background:#07182d;
+  color:#fff;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  padding:8px 14px;
+  box-shadow:0 4px 18px rgba(0,0,0,.15);
 }
-
-.site-header .topbar {
-  max-width: 1600px;
-  min-height: 112px;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: nowrap;
-  gap: 22px;
+.site-header .topbar{
+  width:100%;
+  max-width:1750px;
+  min-height:90px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:nowrap;
+  gap:14px;
 }
-
-.site-header .brand-link {
-  display: flex;
-  align-items: center;
-  gap: 17px;
-  flex-shrink: 0;
-  color: white;
-  text-decoration: none;
+.site-header .brand-link{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-shrink:0;
+  min-width:0;
+  color:#fff;
+  text-decoration:none;
 }
+.site-header .brand-link img{width:62px;height:62px;object-fit:contain}
+.site-header .brand-text{display:flex;flex-direction:column;line-height:1.35}
+.site-header .brand-text strong{display:block;color:#fff;font-size:19px}
+.site-header .brand-text span{display:block;color:#e5b94f;font-size:9.5px;font-weight:bold;letter-spacing:1.3px}
+.site-header .brand-text small{display:block;color:#dbe5ef;font-size:10px}
 
-.site-header .brand-link img {
-  width: 88px;
-  height: 88px;
-  object-fit: contain;
+.site-header #mainNav{
+  display:flex;
+  flex:1 1 auto;
+  min-width:0;
+  flex-direction:row;
+  flex-wrap:nowrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:0;
+  white-space:nowrap;
 }
-
-.site-header .brand-text strong {
-  display: block;
-  color: white;
-  font-size: 26px;
-  line-height: 1.3;
+.site-header #mainNav a{
+  color:#e7edf5;
+  font-size:clamp(10.5px,.9vw,15px);
+  font-weight:800;
+  text-decoration:none;
+  padding:8px clamp(4px,.5vw,9px);
+  border-radius:6px;
+  white-space:nowrap;
+  transition:background .2s,color .2s;
 }
-
-.site-header .brand-text span {
-  display: block;
-  color: #e5b94f;
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.site-header .brand-text small {
-  display: block;
-  color: #dbe5ef;
-  font-size: 12px;
-}
-
-.site-header #mainNav {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  flex-wrap: nowrap;
-  gap: 15px;
-}
-
-.site-header #mainNav a {
-  color: #e7edf5;
-  font-size: 13px;
-  font-weight: bold;
-  text-decoration: none;
-  white-space: nowrap;
-  padding: 9px 0;
-  border-bottom: 2px solid transparent;
-}
-
-.site-header #mainNav a:hover,
+.site-header #mainNav a:hover{background:rgba(229,185,79,.15);color:#e5b94f}
 .site-header #mainNav a.active,
-.site-header #mainNav a[aria-current="page"] {
-  color: #e5b94f;
-  border-bottom-color: #e5b94f;
+.site-header #mainNav a[aria-current="page"]{background:#e5b94f;color:#07182d}
+
+.site-header .menu-btn{
+  display:none;
+  background:transparent;
+  color:#fff;
+  border:1px solid #e5b94f;
+  border-radius:6px;
+  padding:7px 12px;
+  font-size:23px;
+  cursor:pointer;
 }
 
-.site-header .menu-btn {
-  display: none;
-  background: transparent;
-  color: white;
-  border: 1px solid #e5b94f;
-  border-radius: 6px;
-  padding: 8px 13px;
-  font-size: 23px;
-  cursor: pointer;
-}
-
-@media(max-width:1200px) {
-  .site-header .topbar {
-    flex-wrap: wrap;
+/* Tablet / phone: hamburger menu */
+@media(max-width:1100px){
+  .site-header .topbar{flex-wrap:wrap}
+  .site-header .menu-btn{display:block}
+  .site-header #mainNav{
+    display:none;
+    flex:none;
+    width:100%;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    padding:12px 0 18px;
+    white-space:normal;
   }
-
-  .site-header .menu-btn {
-    display: block;
-  }
-
-  .site-header #mainNav {
-    display: none;
-    width: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 5px;
-    padding: 12px 0;
-  }
-
-  .site-header #mainNav.open {
-    display: flex;
-  }
-
-  .site-header #mainNav a {
-    padding: 10px 4px;
-    font-size: 14px;
+  .site-header #mainNav.open{display:flex}
+  .site-header #mainNav a{
+    font-size:14px;
+    padding:11px 5px;
+    border-radius:0;
+    border-bottom:1px solid #ffffff25;
   }
 }
-
-@media(max-width:560px) {
-  .site-header .topbar {
-    min-height: 82px;
-  }
-
-  .site-header .brand-link img {
-    width: 68px;
-    height: 68px;
-  }
-
-  .site-header .brand-text strong {
-    font-size: 20px;
-  }
-
-  .site-header .brand-text span {
-    font-size: 10px;
-  }
+@media(max-width:560px){
+  .site-header .topbar{min-height:78px}
+  .site-header .brand-link img{width:56px;height:56px}
+  .site-header .brand-text strong{font-size:17px}
+  .site-header .brand-text span{font-size:9px}
 }
 </style>
 <link rel="canonical" href="https://gurusphereofficial-process.github.io/GuruRayOfHope-Process-Safety/learning.html">
